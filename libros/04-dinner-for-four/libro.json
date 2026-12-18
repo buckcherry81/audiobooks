@@ -1,0 +1,172 @@
+{
+  "id": "04-dinner-for-four",
+  "titulo": "Dinner for Four",
+  "nivel": "B1+ / B2",
+  "descripcion": "Una cena entre amigos en un bistró de Londres: confirmación de reserva, recomendaciones del camarero, gestión de una alergia alimentaria y petición de la cuenta dividida.",
+  "voces": {
+    "Waiter": {
+      "lang": "en-GB",
+      "pitch": 1.0,
+      "prefer": "male"
+    },
+    "Customer": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "At the Bistro",
+      "nivel": "B1+ / B2",
+      "escenario": "Un viernes por la noche en un bistró concurrido. Una clienta llega con tres amigos, pide recomendaciones, avisa de una alergia a los frutos secos y al final solicita dividir la cuenta.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Waiter",
+          "text": "Good evening! Welcome to The Olive Branch. Do you have a reservation with us tonight?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Good evening. Yes, we have a table for four at eight o'clock under the name Morales."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Let me check the list... Yes, right here. Follow me, please. I've got a nice corner table by the window for you. Here are the menus, and I'll bring over some tap water for the table while you decide on drinks."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Thank you, this table is lovely. Could we actually start with a bottle of sparkling water and a jug of tap water, please?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Of course. Are you ready to order drinks, or would you like a few minutes to look through the wine list?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "We'll need a couple of minutes for the wine, thanks. Also, before we order food, I should mention that one of my friends has a severe nut allergy. Could you let us know which dishes are safe?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Thank you for letting me know straight away. We take allergies very seriously here. All our grilled meats and fish are completely nut-free, though our pesto pasta and two of the salads contain pine nuts or walnuts. Once you choose, I'll double-check with the chef to make sure there's no cross-contamination."
+        },
+        {
+          "speaker": "Customer",
+          "text": "That's very reassuring, thank you. What would you recommend for starters to share?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "The garlic prawns and the baked goat's cheese are our most popular starters. Tonight we also have a special: homemade mushroom soup served with warm sourdough bread."
+        },
+        {
+          "speaker": "Customer",
+          "text": "That all sounds delicious. Let's order the garlic prawns and two portions of the sourdough bread with olive oil to share. For the main courses, we'll have two grilled sea bass fillets with roasted vegetables, one rib-eye steak cooked medium-rare, and the wild mushroom risotto."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Excellent choices. And which one of those is for your friend with the nut allergy?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "She's having the grilled sea bass. Does the sauce on the fish have any nuts in it?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "No, it's just a light lemon and herb butter, so it's completely safe. I'll mark the order clearly for the kitchen anyway. Would you like any side dishes with the steak?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, a portion of triple-cooked chips and a mixed green salad with the dressing on the side, please."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Got it. And for drinks, have you decided on a wine?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, we'll take a bottle of the house Rioja, please, and four glasses."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Lovely. I'll bring your drinks out shortly and get your order straight to the kitchen."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Excuse me, everything was fantastic, especially the sea bass. We're too full for dessert, so could we have the bill when you get a moment?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "I'm so glad you enjoyed it! I'll bring the bill right over. Would you like any coffees or teas before you go?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "No, we're fine, thank you. Actually, would it be possible to split the bill four ways?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "No problem at all. I'll bring the card machine over so you can each pay your share. Just to let you know, an optional twelve-and-a-half percent service charge is already included on the bill."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Thanks for letting us know. Everything was great tonight, so we're happy to leave the service charge on."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Thank you very much! I'll be right back with the card reader."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Tap water / Sparkling water",
+          "meaning": "Agua del grifo / Agua con gas."
+        },
+        {
+          "term": "Severe nut allergy",
+          "meaning": "Alergia grave a los frutos secos."
+        },
+        {
+          "term": "Cross-contamination",
+          "meaning": "Contaminación cruzada (en cocina)."
+        },
+        {
+          "term": "Reassuring",
+          "meaning": "Tranquilizador / que da confianza."
+        },
+        {
+          "term": "Starters to share",
+          "meaning": "Entrantes para compartir."
+        },
+        {
+          "term": "Sourdough bread",
+          "meaning": "Pan de masa madre."
+        },
+        {
+          "term": "Medium-rare",
+          "meaning": "Al punto menos / poco hecho (carne)."
+        },
+        {
+          "term": "Side dishes",
+          "meaning": "Guarniciones / acompañamientos."
+        },
+        {
+          "term": "On the side",
+          "meaning": "Aparte (por ejemplo, el aliño o la salsa)."
+        },
+        {
+          "term": "Split the bill",
+          "meaning": "Dividir la cuenta."
+        },
+        {
+          "term": "Pay your share",
+          "meaning": "Pagar tu parte."
+        },
+        {
+          "term": "Service charge",
+          "meaning": "Cargo por servicio (propina incluida en Reino Unido)."
+        }
+      ]
+    }
+  ]
+}

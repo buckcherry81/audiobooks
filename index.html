@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>AudioRead Studio — Biblioteca de Audiolibros</title>
   <style>
     :root {
@@ -23,6 +23,7 @@
       background: var(--bg);
       color: var(--text);
       height: 100vh;
+      height: 100dvh;
       display: flex;
       flex-direction: column;
       overflow: hidden;
@@ -37,8 +38,11 @@
       padding: 0 20px;
       flex-shrink: 0;
       gap: 12px;
+      position: relative;
+      z-index: 20;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; min-width: 0; }
+    .brand-title { white-space: nowrap; }
     .badge-mode {
       font-size: 12px;
       padding: 4px 10px;
@@ -47,6 +51,7 @@
       background: var(--accent-soft);
       color: #93c5fd;
       border: 1px solid rgba(59,130,246,0.35);
+      white-space: nowrap;
     }
     .badge-mode.mp3 {
       background: rgba(16, 185, 129, 0.15);
@@ -85,8 +90,12 @@
       border-radius: 50%;
       display: inline-block;
       background: #93c5fd;
+      flex-shrink: 0;
     }
     .dot.alt { background: #6ee7b7; }
+    .mobile-only { display: none; }
+    .mobile-tabs { display: none; }
+
     button {
       background: #334155;
       color: var(--text);
@@ -99,17 +108,20 @@
     }
     button:hover { background: #475569; }
     button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
     .layout {
       flex: 1;
       display: grid;
       grid-template-columns: 300px 1fr 320px;
       overflow: hidden;
+      min-height: 0;
     }
     aside {
       background: var(--panel-soft);
       border-right: 1px solid var(--border);
       overflow-y: auto;
       padding: 16px;
+      -webkit-overflow-scrolling: touch;
     }
     aside.right {
       border-right: none;
@@ -171,6 +183,7 @@
       overflow-y: auto;
       padding: 28px 40px 40px;
       scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
     }
     .chapter-header { margin-bottom: 22px; }
     .chapter-header h1 { font-size: 24px; margin-bottom: 6px; }
@@ -205,7 +218,8 @@
       transition: filter 0.2s;
     }
     body.blur-mode .line-text { filter: blur(6px); user-select: none; }
-    body.blur-mode .line-card:hover .line-text { filter: none; }
+    body.blur-mode .line-card:hover .line-text,
+    body.blur-mode .line-card.revealed .line-text { filter: none; }
     .vocab-item {
       background: rgba(255,255,255,0.03);
       border: 1px solid var(--border);
@@ -249,33 +263,175 @@
     .speed-group { display: flex; align-items: center; gap: 4px; }
     .speed-btn { padding: 4px 8px; font-size: 12px; }
     .empty-state { color: var(--muted); font-size: 14px; padding: 12px 0; }
+
+    /* ================= RESPONSIVE MÓVIL / PANTALLA VERTICAL ================= */
+    @media (max-width: 900px) {
+      header {
+        height: auto;
+        min-height: 52px;
+        padding: 8px 12px;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .brand { font-size: 15px; gap: 8px; }
+      .badge-mode { font-size: 11px; padding: 3px 8px; }
+      .header-actions { gap: 6px; }
+      .mobile-only { display: inline-flex; align-items: center; justify-content: center; }
+
+      #blurBtn { padding: 6px 10px; font-size: 12px; }
+      #blurBtn .desktop-label { display: none; }
+
+      /* Panel desplegable de voces en móvil */
+      .voice-controls {
+        display: none;
+        width: 100%;
+        order: 10;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding-top: 8px;
+        border-top: 1px solid var(--border);
+      }
+      .voice-controls.mobile-open {
+        display: flex;
+      }
+      .voice-controls.hidden {
+        display: none !important;
+      }
+      .voice-picker {
+        justify-content: space-between;
+        width: 100%;
+      }
+      .voice-picker select {
+        flex: 1;
+        max-width: none;
+        padding: 8px 10px;
+        font-size: 13px;
+      }
+
+      /* Barra de pestañas móvil */
+      .mobile-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background: var(--panel-soft);
+        border-bottom: 1px solid var(--border);
+        flex-shrink: 0;
+      }
+      .mobile-tab {
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid transparent;
+        border-radius: 0;
+        padding: 10px 6px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--muted);
+        text-align: center;
+      }
+      .mobile-tab:hover { background: rgba(255,255,255,0.03); }
+      .mobile-tab.active {
+        background: transparent;
+        color: #93c5fd;
+        border-bottom-color: var(--accent);
+      }
+
+      /* Una sola columna visible según pestaña activa */
+      .layout {
+        display: block;
+        position: relative;
+        overflow: hidden;
+      }
+      .layout > aside,
+      .layout > main {
+        display: none;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+      .layout > .mobile-active {
+        display: block;
+      }
+
+      aside { padding: 14px 12px 24px; }
+      main { padding: 16px 14px 28px; }
+      .chapter-header { margin-bottom: 16px; }
+      .chapter-header h1 { font-size: 20px; }
+      .chapter-header p { font-size: 13px; }
+      .line-card { padding: 12px 14px; }
+      .line-text { font-size: 16px; line-height: 1.55; }
+
+      /* Reproductor compacto en 2 filas */
+      footer.player {
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+        gap: 10px;
+      }
+      .progress-wrap {
+        width: 100%;
+        order: 1;
+        gap: 10px;
+      }
+      .progress-bar { height: 8px; }
+      .time-label { min-width: 78px; font-size: 11px; }
+      .player-bottom-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        order: 2;
+      }
+      .controls { gap: 6px; }
+      .play-btn { min-width: 96px; padding: 8px 10px; font-size: 13px; }
+      #prevBtn, #nextBtn { padding: 8px 10px; }
+      .speed-group { gap: 3px; }
+      .speed-btn { padding: 6px 7px; font-size: 11px; }
+    }
+
+    @media (min-width: 901px) {
+      .player-bottom-row {
+        display: contents;
+      }
+      #blurBtn .mobile-label { display: none; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="brand">
-      <span>🎧 AudioRead Studio</span>
+      <span class="brand-title">🎧 AudioRead Studio</span>
       <span id="modeBadge" class="badge-mode">Cargando...</span>
     </div>
     <div class="header-actions">
-      <div id="voiceControls" class="voice-controls">
-        <label class="voice-picker" title="Voz para el primer personaje del diálogo">
-          <span class="dot"></span>
-          <span>Voz 1:</span>
-          <select id="voice1Select"></select>
-        </label>
-        <label class="voice-picker" title="Voz para el segundo personaje del diálogo">
-          <span class="dot alt"></span>
-          <span>Voz 2:</span>
-          <select id="voice2Select"></select>
-        </label>
-      </div>
-      <button id="blurBtn" title="Atajo: tecla B">Modo solo escucha (B)</button>
+      <button id="mobileVoicesBtn" class="mobile-only" title="Seleccionar voces">🎙️ Voces</button>
+      <button id="blurBtn" title="Atajo: tecla B">
+        <span class="desktop-label">Modo solo escucha (B)</span>
+        <span class="mobile-label">👁️ Ocultar</span>
+      </button>
+    </div>
+    <div id="voiceControls" class="voice-controls">
+      <label class="voice-picker" title="Voz para el primer personaje del diálogo">
+        <span class="dot"></span>
+        <span>Voz 1:</span>
+        <select id="voice1Select"></select>
+      </label>
+      <label class="voice-picker" title="Voz para el segundo personaje del diálogo">
+        <span class="dot alt"></span>
+        <span>Voz 2:</span>
+        <select id="voice2Select"></select>
+      </label>
     </div>
   </header>
 
+  <nav class="mobile-tabs" aria-label="Navegación móvil">
+    <button class="mobile-tab" data-panel="library">📚 Biblioteca</button>
+    <button class="mobile-tab active" data-panel="reader">📖 Lectura</button>
+    <button class="mobile-tab" data-panel="vocab">📝 Vocabulario</button>
+  </nav>
+
   <div class="layout">
-    <aside>
+    <aside id="libraryPanel">
       <div class="section-title">Filtros</div>
       <div class="filters">
         <select id="catFilter" aria-label="Filtrar por categoría">
@@ -293,21 +449,30 @@
       <div id="chapterList"></div>
     </aside>
 
-    <main id="reader">
+    <main id="reader" class="mobile-active">
       <div class="empty-state">Cargando catálogo...</div>
     </main>
 
-    <aside class="right">
+    <aside id="vocabPanel" class="right">
       <div class="section-title">Vocabulario clave</div>
       <div id="vocabList"></div>
     </aside>
   </div>
 
   <footer class="player">
-    <div class="controls">
-      <button id="prevBtn" title="Anterior (←)">⏮</button>
-      <button id="playBtn" class="play-btn" title="Reproducir / Pausar (Espacio)">▶ Reproducir</button>
-      <button id="nextBtn" title="Siguiente (→)">⏭</button>
+    <div class="player-bottom-row">
+      <div class="controls">
+        <button id="prevBtn" title="Anterior (←)">⏮</button>
+        <button id="playBtn" class="play-btn" title="Reproducir / Pausar (Espacio)">▶ Reproducir</button>
+        <button id="nextBtn" title="Siguiente (→)">⏭</button>
+      </div>
+
+      <div class="speed-group">
+        <button class="speed-btn" data-rate="0.75">0.75x</button>
+        <button class="speed-btn active" data-rate="1">1x</button>
+        <button class="speed-btn" data-rate="1.25">1.25x</button>
+        <button class="speed-btn" data-rate="1.5">1.5x</button>
+      </div>
     </div>
 
     <div class="progress-wrap">
@@ -315,13 +480,6 @@
         <div class="progress-fill" id="progressFill"></div>
       </div>
       <div class="time-label" id="timeLabel">0 / 0</div>
-    </div>
-
-    <div class="speed-group">
-      <button class="speed-btn" data-rate="0.75">0.75x</button>
-      <button class="speed-btn active" data-rate="1">1x</button>
-      <button class="speed-btn" data-rate="1.25">1.25x</button>
-      <button class="speed-btn" data-rate="1.5">1.5x</button>
     </div>
   </footer>
 
@@ -349,12 +507,15 @@
       levelFilter: document.getElementById('levelFilter'),
       bookList: document.getElementById('bookList'),
       chapterList: document.getElementById('chapterList'),
+      libraryPanel: document.getElementById('libraryPanel'),
       reader: document.getElementById('reader'),
+      vocabPanel: document.getElementById('vocabPanel'),
       vocabList: document.getElementById('vocabList'),
       playBtn: document.getElementById('playBtn'),
       prevBtn: document.getElementById('prevBtn'),
       nextBtn: document.getElementById('nextBtn'),
       blurBtn: document.getElementById('blurBtn'),
+      mobileVoicesBtn: document.getElementById('mobileVoicesBtn'),
       modeBadge: document.getElementById('modeBadge'),
       voiceControls: document.getElementById('voiceControls'),
       voice1Select: document.getElementById('voice1Select'),
@@ -363,6 +524,48 @@
       progressFill: document.getElementById('progressFill'),
       timeLabel: document.getElementById('timeLabel'),
       audio: document.getElementById('audioEl')
+    };
+
+    // En escritorio, mantener voiceControls junto a blurBtn a la derecha del header
+    function syncHeaderLayout() {
+      const actions = document.querySelector('.header-actions');
+      const header = document.querySelector('header');
+      if (window.innerWidth > 900) {
+        if (el.voiceControls.parentElement !== actions) {
+          actions.insertBefore(el.voiceControls, el.blurBtn);
+        }
+        el.voiceControls.classList.remove('mobile-open');
+        el.mobileVoicesBtn.classList.remove('active');
+      } else {
+        if (el.voiceControls.parentElement !== header) {
+          header.appendChild(el.voiceControls);
+        }
+      }
+    }
+    syncHeaderLayout();
+    window.addEventListener('resize', syncHeaderLayout);
+
+    // Navegación por pestañas en móvil
+    function switchMobilePanel(panelName) {
+      const map = {
+        library: el.libraryPanel,
+        reader: el.reader,
+        vocab: el.vocabPanel
+      };
+      Object.values(map).forEach(p => p.classList.remove('mobile-active'));
+      if (map[panelName]) map[panelName].classList.add('mobile-active');
+      document.querySelectorAll('.mobile-tab').forEach(tab => {
+        tab.classList.toggle('active', tab.dataset.panel === panelName);
+      });
+    }
+
+    document.querySelectorAll('.mobile-tab').forEach(tab => {
+      tab.onclick = () => switchMobilePanel(tab.dataset.panel);
+    });
+
+    el.mobileVoicesBtn.onclick = () => {
+      const isOpen = el.voiceControls.classList.toggle('mobile-open');
+      el.mobileVoicesBtn.classList.toggle('active', isOpen);
     };
 
     function populateVoiceSelects() {
@@ -475,7 +678,7 @@
         if (state.catalogo.length) {
           const saved = JSON.parse(localStorage.getItem('audioread_pos') || 'null');
           const first = (saved && state.catalogo.find(b => b.id === saved.bookId)) || state.catalogo[0];
-          await selectBook(first, saved && saved.bookId === first.id ? saved.capIndex : 0);
+          await selectBook(first, saved && saved.bookId === first.id ? saved.capIndex : 0, false);
         }
       } catch (err) {
         el.modeBadge.textContent = 'Error de carga';
@@ -508,7 +711,7 @@
             ${book.categoria ? `<span class="tag">${book.categoria}</span>` : ''}
           </div>
         `;
-        div.onclick = () => selectBook(book, 0);
+        div.onclick = () => selectBook(book, 0, true);
         el.bookList.appendChild(div);
       });
     }
@@ -516,17 +719,17 @@
     el.catFilter.onchange = renderBooks;
     el.levelFilter.onchange = renderBooks;
 
-    async function selectBook(bookEntry, capIndex = 0) {
+    async function selectBook(bookEntry, capIndex = 0, switchToReader = false) {
       stopPlayback();
       state.carpetaActual = bookEntry.carpeta;
       const res = await fetch(`${bookEntry.carpeta}/libro.json`);
       if (!res.ok) throw new Error(`No se encontró ${bookEntry.carpeta}/libro.json (HTTP ${res.status})`);
       state.libroActual = await res.json();
       renderBooks();
-      await selectChapter(capIndex);
+      await selectChapter(capIndex, switchToReader && state.libroActual.capitulos.length <= 1);
     }
 
-    async function selectChapter(index) {
+    async function selectChapter(index, switchToReader = false) {
       stopPlayback();
       state.capIndex = index;
       state.lineIndex = 0;
@@ -538,7 +741,7 @@
         const div = document.createElement('div');
         div.className = 'chapter-item' + (i === index ? ' active' : '');
         div.innerHTML = `<div class="book-title">${c.titulo}</div><div class="book-meta">${c.nivel || ''}</div>`;
-        div.onclick = () => selectChapter(i);
+        div.onclick = () => selectChapter(i, true);
         el.chapterList.appendChild(div);
       });
 
@@ -556,12 +759,14 @@
         el.modeBadge.textContent = 'Modo Audio MP3';
         el.modeBadge.className = 'badge-mode mp3';
         el.voiceControls.classList.add('hidden');
+        el.mobileVoicesBtn.style.display = 'none';
       } else {
         state.mode = 'tts';
         el.audio.removeAttribute('src');
         el.modeBadge.textContent = 'Modo Voz Navegador';
         el.modeBadge.className = 'badge-mode';
         el.voiceControls.classList.remove('hidden');
+        el.mobileVoicesBtn.style.display = '';
       }
 
       let html = `<div class="chapter-header"><h1>${cap.titulo}</h1><p>${cap.escenario || ''}</p></div>`;
@@ -590,6 +795,10 @@
 
       highlightLine(0, false);
       updateProgress();
+
+      if (switchToReader && window.innerWidth <= 900) {
+        switchMobilePanel('reader');
+      }
     }
 
     function highlightLine(idx, scroll = true) {

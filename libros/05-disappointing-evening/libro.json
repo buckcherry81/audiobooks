@@ -1,0 +1,156 @@
+{
+  "id": "05-disappointing-evening",
+  "titulo": "A Disappointing Evening",
+  "nivel": "B2+ / C1",
+  "descripcion": "En un restaurante de gama alta, un comensal gestiona con tacto y firmeza un plato principal mal ejecutado, una espera excesiva y un error importante al revisar la factura final.",
+  "voces": {
+    "Manager": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    },
+    "Diner": {
+      "lang": "en-US",
+      "pitch": 1.0,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Addressing the Service",
+      "nivel": "B2+ / C1",
+      "escenario": "Un restaurante elegante en el centro de la ciudad. Tras una espera de cuarenta minutos, el plato principal llega frío y sobrecocinado, y más tarde aparecen cargos incorrectos en la cuenta.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Diner",
+          "text": "Excuse me, sorry to pull you away, but could I have a quick word with you?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Of course, madam. I'm David, the restaurant manager. Is everything alright with your meal?"
+        },
+        {
+          "speaker": "Diner",
+          "text": "I'm afraid not quite, David. I don't normally like making a fuss, especially when a place is busy, but we've had a rather disappointing experience so far. First, we waited nearly forty-five minutes between our starters and our mains without any update from our waiter."
+        },
+        {
+          "speaker": "Manager",
+          "text": "I'm genuinely sorry about that. We had an unexpected backlog in the kitchen earlier, though our staff should certainly have kept you informed. How are your main courses?"
+        },
+        {
+          "speaker": "Diner",
+          "text": "Well, that's the main issue. I ordered the duck breast pink, and it's arrived completely overcooked—honestly, it's quite tough and lukewarm. My partner's risotto is also noticeably under-seasoned, though he didn't want to send it back because we'd already waited so long."
+        },
+        {
+          "speaker": "Manager",
+          "text": "That falls well below our standards, and I sincerely apologise. Please let me take that duck breast away immediately and have the chef prepare a fresh one for you as a priority. It won't take more than ten minutes."
+        },
+        {
+          "speaker": "Diner",
+          "text": "Thank you, I appreciate the offer, but by the time a new dish comes out, my partner will have finished eating, and we have theatre tickets at nine. At this point, I'd rather just skip the main course and move on."
+        },
+        {
+          "speaker": "Manager",
+          "text": "I completely understand, and I wouldn't want you to rush before your show. Needless to say, I will remove the duck breast from your bill right away, and I'd like to offer you both a complimentary glass of wine or dessert on the house to make up for the delay."
+        },
+        {
+          "speaker": "Diner",
+          "text": "That's very kind of you. We won't have time for dessert, so we'll just finish our current drinks and take the bill whenever it's convenient."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Right away. Let me print that out for you myself to make sure everything is in order... Here you are, madam. Once again, my sincerest apologies for tonight."
+        },
+        {
+          "speaker": "Diner",
+          "text": "Thank you, David. Actually, bear with me for a second—I'm just glancing over the bill, and it looks like there's still a discrepancy here."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Oh? Let me have a look right away. What seems to be the problem?"
+        },
+        {
+          "speaker": "Diner",
+          "text": "You did take off the duck breast, thank you, but we've been charged for a bottle of vintage Burgundy at ninety-five pounds instead of the two glasses of house Pinot Noir we actually ordered. On top of that, the discretionary service charge has been calculated on the original total before the adjustments."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good heavens, you're absolutely right—that bottle belongs to table twelve next to you. That is completely unacceptable on top of everything else you've dealt with tonight. Let me rectify this immediately."
+        },
+        {
+          "speaker": "Diner",
+          "text": "I'd really appreciate that. Given how the evening has gone, I'd also prefer to have the discretionary service charge removed from the bill."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Completely understandable—I've already taken it off, along with the mistaken wine charge, and I've knocked twenty percent off the remaining items as a goodwill gesture. Here is the revised bill: it comes to sixty-four pounds in total."
+        },
+        {
+          "speaker": "Diner",
+          "text": "Let me check... Yes, that matches what we had. Thank you for handling this so professionally and without any pushback, David."
+        },
+        {
+          "speaker": "Manager",
+          "text": "It's the very least we could do. I truly hope you enjoy the theatre, and if you ever decide to give us another chance, please ask for me personally."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Make a fuss",
+          "meaning": "Montar un escándalo / quejarse de forma exagerada."
+        },
+        {
+          "term": "Backlog",
+          "meaning": "Acumulación de trabajo pendiente / atasco (en cocina)."
+        },
+        {
+          "term": "Lukewarm",
+          "meaning": "Tibio (referido a comida que debería estar caliente)."
+        },
+        {
+          "term": "Under-seasoned",
+          "meaning": "Soso / falto de sal o condimento."
+        },
+        {
+          "term": "Fall below [one's] standards",
+          "meaning": "Estar muy por debajo del nivel esperado."
+        },
+        {
+          "term": "Needless to say",
+          "meaning": "Ni que decir tiene / huelga decir."
+        },
+        {
+          "term": "On the house",
+          "meaning": "Invitación de la casa (gratis)."
+        },
+        {
+          "term": "Make up for [something]",
+          "meaning": "Compensar por algo."
+        },
+        {
+          "term": "Glance over",
+          "meaning": "Echar un vistazo rápido."
+        },
+        {
+          "term": "Discrepancy",
+          "meaning": "Discrepancia / error o desajuste (en una factura)."
+        },
+        {
+          "term": "Discretionary service charge",
+          "meaning": "Cargo por servicio opcional (el cliente puede pedir quitarlo)."
+        },
+        {
+          "term": "Knock [X%] off",
+          "meaning": "Descontar o rebajar un porcentaje del precio."
+        },
+        {
+          "term": "Pushback",
+          "meaning": "Resistencia, trabas o mala actitud ante una queja."
+        }
+      ]
+    }
+  ]
+}
