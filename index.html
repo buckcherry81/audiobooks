@@ -36,6 +36,7 @@
       justify-content: space-between;
       padding: 0 20px;
       flex-shrink: 0;
+      gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
     .badge-mode {
@@ -53,6 +54,39 @@
       border-color: rgba(16, 185, 129, 0.35);
     }
     .header-actions { display: flex; align-items: center; gap: 10px; }
+    .voice-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .voice-controls.hidden { display: none; }
+    .voice-picker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .voice-picker select {
+      max-width: 190px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 12px;
+      outline: none;
+      cursor: pointer;
+    }
+    .voice-picker select:focus { border-color: var(--accent); }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      background: #93c5fd;
+    }
+    .dot.alt { background: #6ee7b7; }
     button {
       background: #334155;
       color: var(--text);
@@ -224,6 +258,18 @@
       <span id="modeBadge" class="badge-mode">Cargando...</span>
     </div>
     <div class="header-actions">
+      <div id="voiceControls" class="voice-controls">
+        <label class="voice-picker" title="Voz para el primer personaje del diálogo">
+          <span class="dot"></span>
+          <span>Voz 1:</span>
+          <select id="voice1Select"></select>
+        </label>
+        <label class="voice-picker" title="Voz para el segundo personaje del diálogo">
+          <span class="dot alt"></span>
+          <span>Voz 2:</span>
+          <select id="voice2Select"></select>
+        </label>
+      </div>
       <button id="blurBtn" title="Atajo: tecla B">Modo solo escucha (B)</button>
     </div>
   </header>
@@ -292,7 +338,10 @@
       playing: false,
       mode: 'tts',
       cues: [],
-      voices: []
+      voices: [],
+      speakersOrder: [],
+      voice1: localStorage.getItem('audioread_voice1') || 'AUTO',
+      voice2: localStorage.getItem('audioread_voice2') || 'AUTO'
     };
 
     const el = {
@@ -307,21 +356,65 @@
       nextBtn: document.getElementById('nextBtn'),
       blurBtn: document.getElementById('blurBtn'),
       modeBadge: document.getElementById('modeBadge'),
+      voiceControls: document.getElementById('voiceControls'),
+      voice1Select: document.getElementById('voice1Select'),
+      voice2Select: document.getElementById('voice2Select'),
       progressBar: document.getElementById('progressBar'),
       progressFill: document.getElementById('progressFill'),
       timeLabel: document.getElementById('timeLabel'),
       audio: document.getElementById('audioEl')
     };
 
+    function populateVoiceSelects() {
+      const enVoices = state.voices
+        .filter(v => v.lang && v.lang.toLowerCase().startsWith('en'))
+        .sort((a, b) => {
+          const aNat = /natural|online|google/i.test(a.name) ? 0 : 1;
+          const bNat = /natural|online|google/i.test(b.name) ? 0 : 1;
+          if (aNat !== bNat) return aNat - bNat;
+          return a.name.localeCompare(b.name);
+        });
+
+      const list = enVoices.length ? enVoices : state.voices;
+      const optionsHtml = '<option value="AUTO">Automática</option>' +
+        list.map(v => `<option value="${v.voiceURI}">${v.name} (${v.lang})</option>`).join('');
+
+      el.voice1Select.innerHTML = optionsHtml;
+      el.voice2Select.innerHTML = optionsHtml;
+
+      el.voice1Select.value = list.some(v => v.voiceURI === state.voice1) ? state.voice1 : 'AUTO';
+      el.voice2Select.value = list.some(v => v.voiceURI === state.voice2) ? state.voice2 : 'AUTO';
+    }
+
     function loadVoices() {
       state.voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+      populateVoiceSelects();
     }
     loadVoices();
     if (window.speechSynthesis) {
       window.speechSynthesis.onvoiceschanged = loadVoices;
     }
 
+    el.voice1Select.onchange = () => {
+      state.voice1 = el.voice1Select.value;
+      localStorage.setItem('audioread_voice1', state.voice1);
+      if (state.playing && state.mode === 'tts') speakCurrentLine();
+    };
+    el.voice2Select.onchange = () => {
+      state.voice2 = el.voice2Select.value;
+      localStorage.setItem('audioread_voice2', state.voice2);
+      if (state.playing && state.mode === 'tts') speakCurrentLine();
+    };
+
     function pickVoice(speakerName) {
+      const speakerIdx = state.speakersOrder.indexOf(speakerName);
+      const selectedURI = (speakerIdx % 2 === 1) ? state.voice2 : state.voice1;
+
+      if (selectedURI && selectedURI !== 'AUTO') {
+        const manual = state.voices.find(v => v.voiceURI === selectedURI);
+        if (manual) return manual;
+      }
+
       const cfg = (state.libroActual && state.libroActual.voces && state.libroActual.voces[speakerName]) || { lang: 'en-GB', prefer: 'female' };
       const enVoices = state.voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
       if (!enVoices.length) return null;
@@ -462,11 +555,13 @@
         }
         el.modeBadge.textContent = 'Modo Audio MP3';
         el.modeBadge.className = 'badge-mode mp3';
+        el.voiceControls.classList.add('hidden');
       } else {
         state.mode = 'tts';
         el.audio.removeAttribute('src');
         el.modeBadge.textContent = 'Modo Voz Navegador';
         el.modeBadge.className = 'badge-mode';
+        el.voiceControls.classList.remove('hidden');
       }
 
       let html = `<div class="chapter-header"><h1>${cap.titulo}</h1><p>${cap.escenario || ''}</p></div>`;
@@ -480,6 +575,7 @@
             <div class="line-text">${line.text}</div>
           </div>`;
       });
+      state.speakersOrder = speakersSeen;
       el.reader.innerHTML = html;
       el.reader.querySelectorAll('.line-card').forEach(card => {
         card.onclick = () => jumpToLine(Number(card.dataset.idx));
