@@ -454,14 +454,14 @@
     </header>
 
     <nav class="mobile-tabs" aria-label="Navegación móvil">
-      <button class="mobile-tab" data-panel="library">📚 Biblioteca</button>
-      <button class="mobile-tab active" data-panel="reader">📖 Lectura</button>
+      <button class="mobile-tab active" data-panel="library">📚 Biblioteca</button>
+      <button class="mobile-tab" data-panel="reader">📖 Lectura</button>
       <button class="mobile-tab" data-panel="vocab">📝 Vocabulario</button>
     </nav>
   </div>
 
   <div class="layout">
-    <aside id="libraryPanel">
+    <aside id="libraryPanel" class="mobile-active">
       <div class="section-title">Filtros</div>
       <div class="filters">
         <select id="catFilter" aria-label="Filtrar por categoría">
@@ -479,7 +479,7 @@
       <div id="chapterList"></div>
     </aside>
 
-    <main id="reader" class="mobile-active">
+    <main id="reader">
       <div class="empty-state">Cargando catálogo...</div>
     </main>
 
