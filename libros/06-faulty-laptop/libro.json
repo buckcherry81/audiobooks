@@ -1,0 +1,164 @@
+{
+  "id": "06-faulty-laptop",
+  "titulo": "The Faulty Laptop",
+  "nivel": "B1+ / B2",
+  "descripcion": "Un cliente lleva a la tienda un portátil comprado hace dos semanas que se sobrecalienta y se apaga solo, y gestiona la revisión técnica, la garantía y el cambio por una unidad nueva.",
+  "voces": {
+    "Assistant": {
+      "lang": "en-GB",
+      "pitch": 1.0,
+      "prefer": "female"
+    },
+    "Customer": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "At the Tech Store",
+      "nivel": "B1+ / B2",
+      "escenario": "Mostrador de atención al cliente de una tienda de informática. El cliente trae su portátil en la caja original junto con el ticket de compra de hace doce días.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Assistant",
+          "text": "Hi there! Welcome to TechPoint. How can I help you today?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hi. I bought this laptop here twelve days ago, and I'm having a pretty serious problem with it. I'd like to return it or get a replacement."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "I'm sorry to hear that. Let's take a look right away. Do you have your receipt or the order confirmation email with you?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, I've got the paper receipt right here, and I brought the original box, the charger, and all the packaging."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "That's great, thank you. Could you tell me exactly what's been going wrong with the laptop?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Well, for the first few days it worked fine, although the fan was a bit loud. Then, earlier this week, it started overheating even when I only had a couple of browser tabs open. Twice yesterday it just froze and shut itself down completely."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "That definitely shouldn't happen on a brand-new machine. Did it show any error message before shutting down, or did the screen just go black?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "The screen just went black, and the bottom of the laptop was really hot to the touch. I waited ten minutes before turning it back on, and the battery had dropped from sixty percent to fifteen."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Right, that sounds like a hardware fault, possibly with the cooling system or the battery. Let me quickly run a diagnostic check here at the desk, if you don't mind."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Sure, go ahead. Just so you know, I already backed up all my files to an external drive and signed out of my accounts."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Oh, that's very helpful—most people forget to back up their data first. Let me check the serial number against your receipt... Okay, I can see it's well within our thirty-day return window for faulty items."
+        },
+        {
+          "speaker": "Customer",
+          "text": "So I don't have to send it away to the manufacturer for repair? I really need a working laptop for my job this week."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "No, you don't have to wait for a repair. Because it developed a fault within thirty days of purchase, you're entitled to either a full refund to your original payment card or a direct exchange for a brand-new unit."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Actually, I really like the screen and the keyboard on this model, so if you have another one in stock, I'd prefer an exchange."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Let me check our stockroom on the system... Yes, we have three of the exact same model in stock right now—the 16-gigabyte RAM version in silver."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Perfect. Does the two-year warranty start again from today on the new laptop?"
+        },
+        {
+          "speaker": "Assistant",
+          "text": "Yes, we'll issue a fresh exchange receipt with today's date, so your full manufacturer's warranty resets from today. Would you like to open the new one here at the counter just to make sure it boots up properly?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "That's a great idea, yes please. Also, if I ever have an issue after the thirty days, do I bring it back to this store or contact the brand directly?"
+        },
+        {
+          "speaker": "Assistant",
+          "text": "You can always bring it straight back to us with your receipt, and we'll handle the warranty repair for you at no cost. Give me two minutes while I grab the new box from the back."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Take your time, thanks a lot for making this so straightforward."
+        },
+        {
+          "speaker": "Assistant",
+          "text": "No problem at all. I'll be right back with your replacement."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Get a replacement",
+          "meaning": "Conseguir un reemplazo / una unidad nueva."
+        },
+        {
+          "term": "Overheating",
+          "meaning": "Sobrecalentamiento / sobrecalentarse."
+        },
+        {
+          "term": "Froze and shut itself down",
+          "meaning": "Se quedó congelado y se apagó solo."
+        },
+        {
+          "term": "Hot to the touch",
+          "meaning": "Caliente al tacto."
+        },
+        {
+          "term": "Hardware fault",
+          "meaning": "Fallo de hardware / avería física."
+        },
+        {
+          "term": "Run a diagnostic check",
+          "meaning": "Hacer una prueba de diagnóstico."
+        },
+        {
+          "term": "Back up [files]",
+          "meaning": "Hacer copia de seguridad (de archivos)."
+        },
+        {
+          "term": "Return window",
+          "meaning": "Plazo de devolución."
+        },
+        {
+          "term": "Be entitled to",
+          "meaning": "Tener derecho a."
+        },
+        {
+          "term": "Direct exchange",
+          "meaning": "Cambio directo (producto por producto)."
+        },
+        {
+          "term": "In stock",
+          "meaning": "En existencias / disponible en tienda."
+        },
+        {
+          "term": "Boot up",
+          "meaning": "Arrancar / encenderse (un ordenador)."
+        }
+      ]
+    }
+  ]
+}

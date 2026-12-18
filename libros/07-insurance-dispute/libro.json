@@ -1,0 +1,148 @@
+{
+  "id": "07-insurance-dispute",
+  "titulo": "The Insurance Dispute",
+  "nivel": "B2+ / C1",
+  "descripcion": "Un asegurado llama a su compañía de seguros del hogar para rebatir el rechazo de un parte por daños de agua, citando las cláusulas exactas de la póliza y exigiendo una revisión formal.",
+  "voces": {
+    "Adjuster": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Policyholder": {
+      "lang": "en-US",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Challenging a Denied Claim",
+      "nivel": "B2+ / C1",
+      "escenario": "Llamada telefónica al departamento de siniestros de una aseguradora tras recibir una carta denegando la cobertura por una fuga de agua en la cocina alegando 'desgaste gradual'.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Adjuster",
+          "text": "Good afternoon, ShieldHome Claims Department, Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "Good afternoon, Claire. I'm calling to formally dispute the rejection of my home insurance claim, reference SH-90341. I received your decision letter this morning, and frankly, I think the grounds for refusal don't hold up against the actual wording of my policy."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "I'm sorry to hear you're unhappy with the outcome, sir. Let me pull up your policy and the assessor's report... Right, I see this relates to water damage to your kitchen flooring and lower cabinets."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "That's right. A braided supply hose under the sink burst overnight, flooding the kitchen. Yet your letter states the claim was declined under the 'gradual wear and tear' exclusion."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "Yes, according to the notes here, our desk assessor reviewed the plumber's invoice and concluded that the pipe had likely been deteriorating over time, which falls outside our standard coverage for sudden and accidental events."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "With respect, Claire, nobody from ShieldHome even came out to inspect the pipe. Had an assessor actually looked at it—or read the plumber's written statement I attached—they would have seen that the hose ruptured suddenly due to a pressure spike, not a slow leak. There was zero prior mould or rot, which rules out gradual seepage."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "I understand your frustration, and I do see the photos you uploaded. However, flexible hoses are often classed as maintenance items, so the burden of proof rests on showing the failure was sudden and unforeseeable."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "And I've met that burden of proof. Section 4.2 of my policy explicitly covers 'escape of water from any fixed domestic water installation or connected appliance.' It does not exclude braided supply hoses, nor does it require homeowners to replace them on a fixed schedule. Even if the hose itself isn't covered, the resulting water damage to the parquet floor and cabinetry unambiguously is."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "Let me review Section 4.2 in the policy wording... You're right that consequential water damage is covered where the escape of water is sudden. What I can do right now is offer a partial settlement covering fifty percent of the flooring replacement, minus your two-hundred-euro excess."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "I'm afraid a fifty-percent compromise isn't acceptable, Claire. I've paid my premiums on time for six years without a single prior claim. I'm not asking for a favour; I'm asking you to honour the contract. The independent quote for drying and replacing the damaged flooring is 1,850 euros, and after my 200-euro excess, I expect the remaining 1,650 euros to be covered in full."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "I appreciate how clearly you've laid this out. I don't have the authority to overturn a desk-assessor ruling for the full amount on the spot, so the proper next step would be to refer your file to a senior claims handler for an independent review."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "Fine, let's do that—and please log this call as a formal complaint so the statutory response clock starts ticking. If we can't reach a fair resolution within fifteen working days, I'll take the case to the Insurance Ombudsman along with the plumber's report and timestamped photos."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "Understood. I am logging a formal complaint right now and attaching a clear summary of your points regarding Section 4.2 and the lack of an on-site inspection. You'll receive a written acknowledgement by email today, and a senior handler will contact you within five working days."
+        },
+        {
+          "speaker": "Policyholder",
+          "text": "Thank you, Claire. I appreciate you putting that through properly. Have a good afternoon."
+        },
+        {
+          "speaker": "Adjuster",
+          "text": "Thank you for your time, sir. Goodbye."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Grounds for refusal",
+          "meaning": "Motivos o fundamentos de denegación."
+        },
+        {
+          "term": "Hold up [against]",
+          "meaning": "Sostenerse / resistir el análisis frente a algo."
+        },
+        {
+          "term": "Policy wording",
+          "meaning": "Redacción / condicionado literal de la póliza."
+        },
+        {
+          "term": "Wear and tear",
+          "meaning": "Desgaste normal por el uso y el paso del tiempo."
+        },
+        {
+          "term": "Pressure spike",
+          "meaning": "Pico de presión (en tuberías)."
+        },
+        {
+          "term": "Rule out",
+          "meaning": "Descartar (una hipótesis o causa)."
+        },
+        {
+          "term": "Gradual seepage",
+          "meaning": "Filtración lenta o gradual."
+        },
+        {
+          "term": "Burden of proof",
+          "meaning": "Carga de la prueba."
+        },
+        {
+          "term": "Consequential damage",
+          "meaning": "Daños consecuenciales / derivados del siniestro."
+        },
+        {
+          "term": "Partial settlement",
+          "meaning": "Acuerdo o indemnización parcial."
+        },
+        {
+          "term": "Excess",
+          "meaning": "Franquicia (cantidad que asume el asegurado; en inglés US: deductible)."
+        },
+        {
+          "term": "Honour the contract",
+          "meaning": "Cumplir lo pactado en el contrato."
+        },
+        {
+          "term": "On the spot",
+          "meaning": "En el acto / sobre la marcha."
+        },
+        {
+          "term": "Insurance Ombudsman",
+          "meaning": "Defensor del asegurado / organismo de arbitraje de seguros."
+        }
+      ]
+    }
+  ]
+}
