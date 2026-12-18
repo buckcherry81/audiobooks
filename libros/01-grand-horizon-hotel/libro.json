@@ -1,0 +1,208 @@
+{
+  "id": "01-grand-horizon-hotel",
+  "titulo": "The Grand Horizon Hotel",
+  "nivel": "B1+ → C1",
+  "descripcion": "Dos situaciones reales en un hotel: un check-in estándar y la negociación de un cambio de habitación por un problema con el aire acondicionado.",
+  "voces": {
+    "Receptionist": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Guest": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Capítulo 1: Check-in",
+      "nivel": "B1 / B1+",
+      "escenario": "Check-in en un hotel con petición de habitación tranquila y late check-out.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good afternoon. Welcome to the Grand Horizon Hotel. How can I help you today?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Good afternoon. I have a reservation under the name García for three nights."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me check that for you... Yes, a double room with breakfast included, checking out on Monday. Could I see your ID or passport and a credit card for incidentals, please?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Sure, here you go. By the way, I requested a quiet room away from the elevator when I booked. Was that possible?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes, I've assigned you room 412 on the fourth floor. It overlooks the inner courtyard, so it’s very quiet and well away from the lifts."
+        },
+        {
+          "speaker": "Guest",
+          "text": "That sounds great, thank you. What time is breakfast served?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "From 7:00 to 10:30 AM on weekdays, and until 11:00 on weekends, in the restaurant on the ground floor."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Perfect. And is Wi-Fi included?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes, it’s complimentary throughout the hotel. The network is GrandHorizon_Guest, and the password is written on your key card holder."
+        },
+        {
+          "speaker": "Guest",
+          "text": "One last thing: would it be possible to arrange a late check-out on Monday? My flight isn't until the evening."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Standard check-out is at 12:00 PM. We can usually extend it until 2:00 PM free of charge, depending on availability. If you check with us on Sunday evening, we’ll confirm it for you. Otherwise, we can store your luggage at reception for free."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Good to know, I'll ask on Sunday then. Thanks a lot."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "My pleasure. Here are your key cards, your ID, and your card back. The elevators are just around the corner to your left. Enjoy your stay!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Under the name [X]",
+          "meaning": "A nombre de [X] (para reservas)."
+        },
+        {
+          "term": "For incidentals",
+          "meaning": "Para gastos adicionales (minibar, servicio de habitaciones, fianza)."
+        },
+        {
+          "term": "It overlooks...",
+          "meaning": "Tiene vistas a... / Da a..."
+        },
+        {
+          "term": "Complimentary",
+          "meaning": "Gratuito / Cortesía del hotel."
+        },
+        {
+          "term": "Free of charge",
+          "meaning": "Sin coste adicional."
+        },
+        {
+          "term": "Store your luggage",
+          "meaning": "Guardar el equipaje (en consigna)."
+        }
+      ]
+    },
+    {
+      "id": "cap-02",
+      "titulo": "Capítulo 2: The Air Conditioning Issue",
+      "nivel": "B2+ / C1",
+      "escenario": "Esa misma noche, el huésped baja a recepción por un problema con el aire acondicionado de la habitación 412 y negocia un cambio.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Guest",
+          "text": "Excuse me, I hate to be a bother, especially this late, but I’m having a bit of an issue with my room."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Not at all, Mr. García. What seems to be the problem?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Well, the room itself is lovely and quiet from the outside, just as you promised, but the air conditioning unit has been making a loud rattling noise on and off since I got in. I tried switching it off completely, but the room gets quite stuffy."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "I’m terribly sorry about that. Let me check if our maintenance team is still on duty so they can take a quick look... Unfortunately, the technician won't be able to inspect it until tomorrow morning."
+        },
+        {
+          "speaker": "Guest",
+          "text": "I see. To be honest, I’m a fairly light sleeper, so I don’t think I’ll be able to get much rest with that going on all night. Would there be any chance of moving to another room?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Completely understandable. Bear with me for a second while I check our availability... We’re nearly fully booked tonight, so I don’t have another standard double overlooking the courtyard. However, I do have a junior suite available on the sixth floor. It’s at the far end of the corridor, so it should be just as peaceful."
+        },
+        {
+          "speaker": "Guest",
+          "text": "That sounds ideal, though I wasn't really planning on paying the difference for a suite."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Oh, please don’t worry about that. Given the inconvenience, I’d be happy to offer you a complimentary upgrade for the remainder of your stay."
+        },
+        {
+          "speaker": "Guest",
+          "text": "That’s very generous of you, I really appreciate it."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "It’s the least we can do. I’ll code your new key cards right now and have a bellhop help you move your luggage whenever you’re ready."
+        },
+        {
+          "speaker": "Guest",
+          "text": "No need for the bellhop, I haven’t unpacked yet, so I can manage on my own. Thanks for sorting this out so smoothly."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Anytime, Mr. García. Here are your keys for room 618. Please let us know if anything else comes up."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "I hate to be a bother",
+          "meaning": "Siento molestar (fórmula educada para suavizar una queja)."
+        },
+        {
+          "term": "Rattling noise",
+          "meaning": "Traqueteo / ruido metálico o de vibración."
+        },
+        {
+          "term": "On and off",
+          "meaning": "De forma intermitente / a ratos."
+        },
+        {
+          "term": "Stuffy",
+          "meaning": "Cargado, mal ventilado (referido a una habitación)."
+        },
+        {
+          "term": "Light sleeper",
+          "meaning": "Persona de sueño ligero."
+        },
+        {
+          "term": "Bear with me",
+          "meaning": "Un momento, por favor / tenga un poco de paciencia."
+        },
+        {
+          "term": "Complimentary upgrade",
+          "meaning": "Mejora de categoría gratuita."
+        },
+        {
+          "term": "It’s the least we can do",
+          "meaning": "Es lo mínimo que podemos hacer."
+        },
+        {
+          "term": "Sort [something] out",
+          "meaning": "Resolver o solucionar un problema eficazmente."
+        },
+        {
+          "term": "If anything else comes up",
+          "meaning": "Si surge cualquier otra cosa / imprevisto."
+        }
+      ]
+    }
+  ]
+}
