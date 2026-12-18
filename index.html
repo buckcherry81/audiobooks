@@ -252,7 +252,7 @@
       lineIndex: 0,
       rate: 1,
       playing: false,
-      mode: 'tts', // 'tts' | 'mp3'
+      mode: 'tts',
       cues: [],
       voices: []
     };
@@ -303,9 +303,7 @@
     }
 
     function parseVTT(vttText) {
-      const blocks = vttText.replace(//g, '').split(/
-
-+/);
+      const blocks = vttText.replace(/\r/g, '').split(/\n\n+/);
       const cues = [];
       const toSec = t => {
         const parts = t.split(':').map(Number);
@@ -314,8 +312,7 @@
       for (const b of blocks) {
         const m = b.match(/(\d{2}:\d{2}:\d{2}\.\d{3}|\d{2}:\d{2}\.\d{3})\s+-->\s+(\d{2}:\d{2}:\d{2}\.\d{3}|\d{2}:\d{2}\.\d{3})/);
         if (m) {
-          const lines = b.split('
-').slice(b.indexOf('-->') > -1 ? 1 : 0);
+          const lines = b.split('\n');
           const idx = lines.findIndex(l => l.includes('-->'));
           const text = lines.slice(idx + 1).join(' ').trim();
           cues.push({ start: toSec(m[1]), end: toSec(m[2]), text });
@@ -327,6 +324,7 @@
     async function init() {
       try {
         const res = await fetch('catalogo.json');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         state.catalogo = data.libros || [];
         renderBooks();
@@ -336,7 +334,8 @@
           await selectBook(first, saved && saved.bookId === first.id ? saved.capIndex : 0);
         }
       } catch (err) {
-        el.reader.innerHTML = `<div class="empty-state">No se pudo cargar <code>catalogo.json</code>. Si estás abriendo el archivo directamente con doble clic (<code>file://</code>), súbelo a GitHub Pages o ábrelo con un servidor local.</div>`;
+        el.modeBadge.textContent = 'Error de carga';
+        el.reader.innerHTML = `<div class="empty-state">No se pudo cargar <code>catalogo.json</code> (${err.message}). Comprueba que el archivo está en la raíz del repositorio.</div>`;
       }
     }
 
@@ -355,6 +354,7 @@
       stopPlayback();
       state.carpetaActual = bookEntry.carpeta;
       const res = await fetch(`${bookEntry.carpeta}/libro.json`);
+      if (!res.ok) throw new Error(`No se encontró ${bookEntry.carpeta}/libro.json (HTTP ${res.status})`);
       state.libroActual = await res.json();
       renderBooks();
       await selectChapter(capIndex);
@@ -367,7 +367,6 @@
       const cap = state.libroActual.capitulos[index];
       localStorage.setItem('audioread_pos', JSON.stringify({ bookId: state.libroActual.id, capIndex: index }));
 
-      // Render chapters sidebar
       el.chapterList.innerHTML = '';
       state.libroActual.capitulos.forEach((c, i) => {
         const div = document.createElement('div');
@@ -377,7 +376,6 @@
         el.chapterList.appendChild(div);
       });
 
-      // Detect Hybrid Mode: MP3 + VTT vs Browser TTS
       state.cues = [];
       if (cap.audio) {
         state.mode = 'mp3';
@@ -398,7 +396,6 @@
         el.modeBadge.className = 'badge-mode';
       }
 
-      // Render reader
       let html = `<div class="chapter-header"><h1>${cap.titulo}</h1><p>${cap.escenario || ''}</p></div>`;
       const speakersSeen = [];
       cap.lineas.forEach((line, i) => {
@@ -415,7 +412,6 @@
         card.onclick = () => jumpToLine(Number(card.dataset.idx));
       });
 
-      // Render vocab
       el.vocabList.innerHTML = (cap.vocabulario || []).map(v => `
         <div class="vocab-item">
           <div class="vocab-term">${v.term}</div>
