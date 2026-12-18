@@ -68,7 +68,7 @@
     .layout {
       flex: 1;
       display: grid;
-      grid-template-columns: 280px 1fr 320px;
+      grid-template-columns: 300px 1fr 320px;
       overflow: hidden;
     }
     aside {
@@ -89,6 +89,24 @@
       margin-bottom: 10px;
       font-weight: 700;
     }
+    .filters {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filters select {
+      width: 100%;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+    }
+    .filters select:focus { border-color: var(--accent); }
     .book-card, .chapter-item {
       padding: 10px 12px;
       border-radius: 8px;
@@ -102,8 +120,18 @@
       background: var(--accent-soft);
       border-color: rgba(59,130,246,0.45);
     }
-    .book-title { font-weight: 600; font-size: 14px; margin-bottom: 3px; }
-    .book-meta { font-size: 12px; color: var(--muted); }
+    .book-title { font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+    .book-meta { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag {
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.07);
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+    .tag.level { background: rgba(59,130,246,0.18); color: #93c5fd; }
+    .tag.level.adv { background: rgba(245,158,11,0.18); color: #fcd34d; }
     .divider { height: 1px; background: var(--border); margin: 16px 0; }
     main {
       overflow-y: auto;
@@ -186,7 +214,7 @@
     .time-label { font-size: 12px; color: var(--muted); min-width: 90px; text-align: right; font-variant-numeric: tabular-nums; }
     .speed-group { display: flex; align-items: center; gap: 4px; }
     .speed-btn { padding: 4px 8px; font-size: 12px; }
-    .empty-state { color: var(--muted); font-size: 14px; padding: 20px 0; }
+    .empty-state { color: var(--muted); font-size: 14px; padding: 12px 0; }
   </style>
 </head>
 <body>
@@ -202,6 +230,16 @@
 
   <div class="layout">
     <aside>
+      <div class="section-title">Filtros</div>
+      <div class="filters">
+        <select id="catFilter" aria-label="Filtrar por categoría">
+          <option value="ALL">Todas las categorías</option>
+        </select>
+        <select id="levelFilter" aria-label="Filtrar por nivel">
+          <option value="ALL">Todos los niveles</option>
+        </select>
+      </div>
+
       <div class="section-title">Biblioteca</div>
       <div id="bookList"></div>
       <div class="divider"></div>
@@ -258,6 +296,8 @@
     };
 
     const el = {
+      catFilter: document.getElementById('catFilter'),
+      levelFilter: document.getElementById('levelFilter'),
       bookList: document.getElementById('bookList'),
       chapterList: document.getElementById('chapterList'),
       reader: document.getElementById('reader'),
@@ -321,12 +361,23 @@
       return cues;
     }
 
+    function populateFilters() {
+      const cats = [...new Set(state.catalogo.map(b => b.categoria).filter(Boolean))];
+      const levels = [...new Set(state.catalogo.map(b => b.nivel).filter(Boolean))];
+
+      el.catFilter.innerHTML = '<option value="ALL">Todas las categorías</option>' +
+        cats.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.levelFilter.innerHTML = '<option value="ALL">Todos los niveles</option>' +
+        levels.map(l => `<option value="${l}">${l}</option>`).join('');
+    }
+
     async function init() {
       try {
         const res = await fetch('catalogo.json');
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         state.catalogo = data.libros || [];
+        populateFilters();
         renderBooks();
         if (state.catalogo.length) {
           const saved = JSON.parse(localStorage.getItem('audioread_pos') || 'null');
@@ -340,15 +391,37 @@
     }
 
     function renderBooks() {
+      const cat = el.catFilter.value;
+      const lvl = el.levelFilter.value;
+      const filtered = state.catalogo.filter(b =>
+        (cat === 'ALL' || b.categoria === cat) &&
+        (lvl === 'ALL' || b.nivel === lvl)
+      );
+
       el.bookList.innerHTML = '';
-      state.catalogo.forEach(book => {
+      if (!filtered.length) {
+        el.bookList.innerHTML = '<div class="empty-state">No hay libros con estos filtros.</div>';
+        return;
+      }
+
+      filtered.forEach(book => {
+        const isAdv = /C1|B2\+/i.test(book.nivel || '');
         const div = document.createElement('div');
         div.className = 'book-card' + (state.libroActual && state.libroActual.id === book.id ? ' active' : '');
-        div.innerHTML = `<div class="book-title">${book.titulo}</div><div class="book-meta">${book.nivel} · ${book.subtitulo || ''}</div>`;
+        div.innerHTML = `
+          <div class="book-title">${book.titulo}</div>
+          <div class="book-meta">
+            ${book.nivel ? `<span class="tag level ${isAdv ? 'adv' : ''}">${book.nivel}</span>` : ''}
+            ${book.categoria ? `<span class="tag">${book.categoria}</span>` : ''}
+          </div>
+        `;
         div.onclick = () => selectBook(book, 0);
         el.bookList.appendChild(div);
       });
     }
+
+    el.catFilter.onchange = renderBooks;
+    el.levelFilter.onchange = renderBooks;
 
     async function selectBook(bookEntry, capIndex = 0) {
       stopPlayback();
@@ -557,7 +630,7 @@
     el.audio.onended = stopPlayback;
 
     document.addEventListener('keydown', (e) => {
-      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
       if (e.code === 'Space') { e.preventDefault(); togglePlayback(); }
       else if (e.code === 'ArrowLeft') el.prevBtn.click();
       else if (e.code === 'ArrowRight') el.nextBtn.click();
