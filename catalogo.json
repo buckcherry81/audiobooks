@@ -4,7 +4,8 @@
       "id": "01-grand-horizon-hotel",
       "titulo": "The Grand Horizon Hotel",
       "subtitulo": "Check-in & Room Issue",
-      "nivel": "B1+ → C1",
+      "categoria": "Viajes y Transporte",
+      "nivel": "B1+ / B2",
       "idioma": "en-GB",
       "carpeta": "libros/01-grand-horizon-hotel",
       "color": "#2563eb"
