@@ -1,0 +1,152 @@
+{
+  "id": "03-compensation-claim",
+  "titulo": "The Compensation Claim",
+  "nivel": "B2+ / C1",
+  "descripcion": "Tras un retraso de cinco horas y una cancelación en el último minuto, un viajero frecuente llama al departamento de atención al cliente para reclamar la compensación legal y rebatir la excusa de 'circunstancias extraordinarias'.",
+  "voces": {
+    "Representative": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Caller": {
+      "lang": "en-US",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Disputing a Rejected Claim",
+      "nivel": "B2+ / C1",
+      "escenario": "Llamada telefónica al servicio de atención al cliente de una aerolínea europea tras recibir un correo automático rechazando una reclamación de compensación bajo el reglamento EU261.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Representative",
+          "text": "Good morning, EuroSky Customer Relations, Hannah speaking. How may I assist you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Good morning, Hannah. I'm calling regarding a compensation claim I submitted two weeks ago under EU Regulation 261. I received an automated email this morning stating that my claim had been turned down, and I'd like to formally contest that decision."
+        },
+        {
+          "speaker": "Representative",
+          "text": "I'm sorry to hear that, sir. Could you provide me with your claim reference number and your booking reference so I can pull up the file?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Certainly. The claim reference is ES-44982, and the booking code is KLM79X. It was for flight ES204 from Frankfurt to Madrid on the fourth of November."
+        },
+        {
+          "speaker": "Representative",
+          "text": "Thank you, bear with me for just a moment... Yes, I have your file right here. I can see that flight ES204 was indeed delayed by five hours and twenty minutes. However, our operations log attributes the disruption to extraordinary circumstances, specifically adverse weather conditions, which exempts the airline from statutory compensation."
+        },
+        {
+          "speaker": "Caller",
+          "text": "With respect, Hannah, that's precisely why I'm calling. While there was light rain in Frankfurt that morning, every other airline operating on the same route departed on schedule. Furthermore, the captain explicitly announced over the intercom that the delay was caused by a technical fault with the hydraulic system, which forced us to wait for a replacement aircraft."
+        },
+        {
+          "speaker": "Representative",
+          "text": "I understand how frustrating that must have been. Let me look deeper into the internal flight notes... I see a brief mention of a routine maintenance check prior to departure, followed by air traffic control restrictions due to weather."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I appreciate you checking the notes, but according to established European case law, routine technical faults and aircraft maintenance issues are considered inherent to the normal exercise of an airline's activity—they do not qualify as extraordinary circumstances. If the plane hadn't been grounded for three hours for repairs, we would have cleared Frankfurt long before any air traffic restrictions took effect."
+        },
+        {
+          "speaker": "Representative",
+          "text": "You clearly know your passenger rights, sir. I'm not in a position to overturn a compliance ruling directly on the phone, as that requires a manual review by our legal claims team. However, I can offer you a goodwill gesture of a two-hundred-euro travel voucher valid for twelve months."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I appreciate the gesture, Hannah, truly, but I'm not interested in a travel voucher. Under EU261, for a flight under 1,500 kilometres delayed by more than three hours, I am legally entitled to 250 euros in cash or bank transfer, plus the reimbursement of the dinner and taxi receipts I uploaded, which came to 68 euros."
+        },
+        {
+          "speaker": "Representative",
+          "text": "Let me check the receipts you attached... Yes, the meal and transport expenses are clearly documented and fall under our duty of care obligation. I can approve the 68-euro reimbursement right away so it's processed within seven working days."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's a good start, thank you. As for the 250-euro statutory compensation, I'd like you to escalate the file for a manual review. If it isn't resolved within fourteen days, I will have no choice but to refer the matter to the Spanish Aviation Safety Agency, AESA, along with the timestamps of the other flights that departed on time."
+        },
+        {
+          "speaker": "Representative",
+          "text": "I completely understand your position. I'm logging a formal escalation right now and adding a detailed note regarding the technical fault announcement and your request for a cash payout rather than a voucher. You'll receive a confirmation email with the updated reference within the next hour."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That sounds fair. Could I also get your full name or agent ID for my records, just in case I need to follow up?"
+        },
+        {
+          "speaker": "Representative",
+          "text": "Of course, my agent ID is HR-882. I've also flagged the case as priority so it doesn't sit in the standard queue. Is there anything else I can assist you with today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "No, that covers everything. Thank you for handling this professionally, Hannah. Have a good day."
+        },
+        {
+          "speaker": "Representative",
+          "text": "Thank you for your patience, sir. Have a pleasant day."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Turn down [a claim]",
+          "meaning": "Rechazar o denegar (una reclamación)."
+        },
+        {
+          "term": "Contest a decision",
+          "meaning": "Impugnar o rebatir una decisión."
+        },
+        {
+          "term": "Pull up the file",
+          "meaning": "Abrir o consultar el expediente en el sistema."
+        },
+        {
+          "term": "Extraordinary circumstances",
+          "meaning": "Circunstancias extraordinarias (exención legal en vuelos)."
+        },
+        {
+          "term": "Statutory compensation",
+          "meaning": "Indemnización legal / establecida por ley."
+        },
+        {
+          "term": "With respect",
+          "meaning": "Con todo respeto (fórmula diplomática para discrepar)."
+        },
+        {
+          "term": "Over the intercom",
+          "meaning": "Por la megafonía del avión."
+        },
+        {
+          "term": "Case law",
+          "meaning": "Jurisprudencia."
+        },
+        {
+          "term": "Grounded [aircraft]",
+          "meaning": "Avión inmovilizado en tierra."
+        },
+        {
+          "term": "Overturn a ruling",
+          "meaning": "Revocar o anular una resolución."
+        },
+        {
+          "term": "Goodwill gesture",
+          "meaning": "Gesto comercial / de buena voluntad."
+        },
+        {
+          "term": "Duty of care",
+          "meaning": "Deber de asistencia (comida, hotel, transporte durante retrasos)."
+        },
+        {
+          "term": "Escalate the file",
+          "meaning": "Elevar el caso a un departamento superior."
+        }
+      ]
+    }
+  ]
+}

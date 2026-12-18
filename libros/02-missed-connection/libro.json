@@ -1,0 +1,168 @@
+{
+  "id": "02-missed-connection",
+  "titulo": "The Missed Connection",
+  "nivel": "B1+ / B2",
+  "descripcion": "Un pasajero llega con retraso a Londres Heathrow, pierde su vuelo de conexión a Edimburgo y gestiona en el mostrador el reembarque, los vales de comida y su equipaje facturado.",
+  "voces": {
+    "Agent": {
+      "lang": "en-GB",
+      "pitch": 1.0,
+      "prefer": "female"
+    },
+    "Passenger": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "At the Transfer Desk",
+      "nivel": "B1+ / B2",
+      "escenario": "Aeropuerto de Londres Heathrow, Terminal 5. El pasajero acaba de bajar de un vuelo procedente de Madrid con 50 minutos de retraso y corre al mostrador de conexiones.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Passenger",
+          "text": "Excuse me, I really hope you can help me. My flight from Madrid just landed nearly an hour late, and I'm supposed to catch the 14:20 connection to Edinburgh."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Good afternoon. Don't worry, let's take a look right away. Could I have your boarding pass and passport, please?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Here they are. I ran all the way from gate B34, but the screens already say 'Gate Closed' for my flight."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let me check the system... Yes, I'm afraid the Edinburgh flight has just finished boarding and the doors are closed. Since both flights were booked on the same ticket, we will rebook you onto the next available flight at no extra cost."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "That's a relief, at least I don't have to buy a new ticket. When is the next flight to Edinburgh?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let's see what we have this afternoon. There is a flight at 16:05, which is completely full, I'm afraid. The next one with available seats is at 18:15, arriving in Edinburgh at 19:40."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "18:15? That's almost four hours from now. Is there any chance I could go on standby for the 16:05 flight in case someone doesn't show up?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "I can certainly put you on the standby list for the 16:05, while keeping your confirmed seat on the 18:15 as a backup. However, there are already four passengers ahead of you on standby, so I wouldn't count on it."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Fair enough, it's still worth trying. If I don't make the 16:05, I'll take the 18:15. By the way, what happens to my checked suitcase? I dropped it off in Madrid and they tagged it all the way to Edinburgh."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Good question. Let me scan your baggage claim tag on the back of your boarding pass... Okay, I can see your suitcase is currently being held at the transfer belt because it missed the 14:20 flight as well."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Do I need to go through passport control, collect it, and check it in again?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "No, not at all. Once I issue your new boarding pass for the 18:15 flight, the baggage system will automatically reroute your suitcase onto that plane. You don't need to leave the transit area."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "That saves me a lot of stress. What if I actually get a seat on the 16:05 standby flight? Would my bag make it onto that one?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Probably not, because standby seats are usually assigned about twenty minutes before departure, which isn't enough time to transfer luggage. If you fly at 16:05, your suitcase would still arrive on the 18:15 flight, and we'd deliver it to your hotel later tonight or tomorrow morning."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Hmm, I have a business meeting early tomorrow morning and my suit is inside that suitcase. I think I'd rather stick with the confirmed 18:15 flight so my bag travels with me."
+        },
+        {
+          "speaker": "Agent",
+          "text": "That's a very sensible decision. Let me confirm your seat on the 18:15 flight then. Would you prefer an aisle or a window seat?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "An aisle seat, please, preferably near the front if there's one available."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I've put you in 9C, which is an aisle seat near the front. Also, because your delay is over three hours, I'm issuing you a fifteen-pound meal voucher that you can use at any café or restaurant in Terminal 5."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Oh, thank you! That's very helpful. Do I just show it at the till when I pay?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Exactly. Just scan the barcode on the voucher before paying. Keep an eye on the departure boards around 17:30 for your gate number. Is there anything else I can help you with today?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "No, that's everything. Thanks a lot for sorting this out so quickly."
+        },
+        {
+          "speaker": "Agent",
+          "text": "You're very welcome. Here is your passport, your new boarding pass, and your meal voucher. Have a much smoother rest of your journey!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Missed connection",
+          "meaning": "Vuelo de conexión perdido."
+        },
+        {
+          "term": "Rebook",
+          "meaning": "Reubicar o cambiar una reserva a otro vuelo."
+        },
+        {
+          "term": "At no extra cost",
+          "meaning": "Sin coste adicional."
+        },
+        {
+          "term": "Go on standby",
+          "meaning": "Ponerse en lista de espera para un vuelo lleno."
+        },
+        {
+          "term": "Show up",
+          "meaning": "Presentarse / aparecer (en el embarque)."
+        },
+        {
+          "term": "As a backup",
+          "meaning": "Como plan B / respaldo."
+        },
+        {
+          "term": "Count on [something]",
+          "meaning": "Contar con algo / darlo por hecho."
+        },
+        {
+          "term": "Checked suitcase",
+          "meaning": "Maleta facturada."
+        },
+        {
+          "term": "Baggage claim tag",
+          "meaning": "Etiqueta o resguardo del equipaje facturado."
+        },
+        {
+          "term": "Reroute",
+          "meaning": "Redirigir (equipaje o vuelos) a otra ruta."
+        },
+        {
+          "term": "Sensible decision",
+          "meaning": "Decisión sensata / razonable."
+        },
+        {
+          "term": "Meal voucher",
+          "meaning": "Vale de comida."
+        }
+      ]
+    }
+  ]
+}
