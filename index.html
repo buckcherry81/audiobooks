@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="es" class="antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AudioRead Studio — Biblioteca de Audiolibros</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+          },
+          colors: {
+            paper: {
+              50: '#FAF9F6',
+              100: '#F3F1EC',
+              200: '#E6E2D8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom subtle scrollbars for desktop editorial feel */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.55);
+    }
+
+    /* Listen-only blur mode with hover peek */
+    .listen-only-active .dialogue-text {
+      filter: blur(7px);
+      user-select: none;
+      transition: filter 0.2s ease;
+    }
+    .listen-only-active .dialogue-card:hover .dialogue-text {
+      filter: blur(0px);
+    }
+
+    /* Range input styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 9999px;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 14px;
+      width: 14px;
+      border-radius: 9999px;
+      background: #4f46e5;
+      margin-top: -4px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]:hover::-webkit-slider-thumb {
+      transform: scale(1.2);
+    }
+    .dark input[type="range"]::-webkit-slider-thumb {
+      background: #818cf8;
+    }
+  </style>
+</head>
+<body class="bg-paper-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 h-screen w-screen overflow-hidden flex flex-col select-none">
+
+  <!-- MAIN 3-COLUMN WORKSPACE -->
+  <div class="flex flex-1 min-h-0 overflow-hidden">
+
+    <!-- ==================== LEFT SIDEBAR (260px) ==================== -->
+    <aside class="w-[260px] shrink-0 bg-paper-100/80 dark:bg-slate-900 border-r border-slate-200/80 dark:border-slate-800 flex flex-col">
+      <!-- App Brand Header -->
+      <div class="px-5 py-4 border-b border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-sm font-bold tracking-tight text-slate-900 dark:text-white leading-none">AudioRead Studio</h1>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Lectura sincronizada</p>
+          </div>
+        </div>
+        <!-- Theme Toggle -->
+        <button id="themeToggleBtn" title="Cambiar tema claro/oscuro" class="p-2 rounded-lg text-slate-500 hover:text-slate-800 hover:bg-slate-200/70 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800 transition-colors">
+          <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+          </svg>
+          <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Scrollable Library & Chapters -->
+      <div class="flex-1 overflow-y-auto px-3 py-4 space-y-6">
+        <!-- Library Section -->
+        <div>
+          <div class="px-2 mb-2 flex items-center justify-between">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Biblioteca</span>
+            <span class="text-[11px] text-slate-400 dark:text-slate-500">3 títulos</span>
+          </div>
+          <div id="bookList" class="space-y-1.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Chapters Section -->
+        <div>
+          <div class="px-2 mb-2 flex items-center justify-between">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Capítulos</span>
+            <span id="chapterCountLabel" class="text-[11px] text-slate-400 dark:text-slate-500">2 cap.</span>
+          </div>
+          <div id="chapterList" class="space-y-1.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Local MP3 + VTT Loader Button -->
+      <div class="p-3 border-t border-slate-200/80 dark:border-slate-800">
+        <button id="openLocalModalBtn" class="w-full py-2.5 px-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 text-slate-700 dark:text-slate-200 text-xs font-medium flex items-center justify-center gap-2 shadow-sm transition-all">
+          <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+          </svg>
+          Cargar MP3 + VTT local
+        </button>
+      </div>
+    </aside>
+
+    <!-- ==================== CENTRAL READING AREA ==================== -->
+    <main class="flex-1 min-w-0 flex flex-col bg-paper-50 dark:bg-slate-950 relative">
+      <!-- Top Reading Toolbar -->
+      <header class="h-16 shrink-0 px-8 border-b border-slate-200/70 dark:border-slate-800/80 bg-paper-50/90 dark:bg-slate-950/90 backdrop-blur flex items-center justify-between gap-4">
+        <div class="min-w-0 flex items-center gap-3">
+          <span id="chapterLevelBadge" class="shrink-0 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800/60">
+            B1 / B1+
+          </span>
+          <div class="min-w-0">
+            <h2 id="chapterTitleHeader" class="text-base font-semibold text-slate-900 dark:text-white truncate">
+              Capítulo 1: Check-in &amp; Special Requests
+            </h2>
+            <p id="chapterSourceSubtitle" class="text-xs text-slate-500 dark:text-slate-400 truncate">
+              The Grand Horizon Hotel · Síntesis de voz (Web Speech API)
+            </p>
+          </div>
+        </div>
+
+        <!-- Reading Controls -->
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- Listen-Only Mode Toggle -->
+          <button id="listenOnlyBtn" title="Difuminar texto para practicar comprensión auditiva (Atajo: B)" class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-medium flex items-center gap-1.5 transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.477 10.477 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.773 3.162 10.065 7.498a10.523 10.523 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88" />
+            </svg>
+            <span>Modo solo escucha</span>
+          </button>
+
+          <!-- Font Size Controls -->
+          <div class="flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
+            <button id="fontDecreaseBtn" title="Reducir tamaño de fuente" class="px-2.5 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">A-</button>
+            <div class="w-px h-4 bg-slate-200 dark:bg-slate-700"></div>
+            <button id="fontIncreaseBtn" title="Aumentar tamaño de fuente" class="px-2.5 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">A+</button>
+          </div>
+
+          <!-- Collapse Right Sidebar Toggle -->
+          <button id="toggleRightPanelBtn" title="Mostrar u ocultar panel lateral" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Listen-only info banner -->
+      <div id="listenOnlyBanner" class="hidden bg-indigo-50 dark:bg-indigo-950/50 border-b border-indigo-200/70 dark:border-indigo-900/60 px-8 py-2 text-xs text-indigo-800 dark:text-indigo-200 flex items-center justify-between">
+        <span><strong>Modo solo escucha activo:</strong> el texto está difuminado. Pasa el ratón por encima de cualquier frase para consultarla temporalmente.</span>
+        <button id="disableListenOnlyLink" class="underline font-medium hover:text-indigo-600 dark:hover:text-indigo-100">Desactivar</button>
+      </div>
+
+      <!-- Scrollable Transcript Container -->
+      <div id="readerScrollContainer" class="flex-1 overflow-y-auto px-8 py-8 scroll-smooth">
+        <div id="transcriptWrapper" class="max-w-[760px] mx-auto space-y-3 pb-16">
+          <!-- Dialogue cards rendered here by JS -->
+        </div>
+      </div>
+    </main>
+
+    <!-- ==================== RIGHT SIDEBAR (320px, Collapsible) ==================== -->
+    <aside id="rightSidebar" class="w-[320px] shrink-0 bg-white dark:bg-slate-900 border-l border-slate-200/80 dark:border-slate-800 flex flex-col transition-all duration-200">
+      <!-- Tabs -->
+      <div class="p-3 border-b border-slate-200/80 dark:border-slate-800">
+        <div class="grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800/80">
+          <button id="tabVocabBtn" class="py-1.5 px-3 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm transition-all">
+            Vocabulario clave
+          </button>
+          <button id="tabShortcutsBtn" class="py-1.5 px-3 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-all">
+            Atajos
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab Content: Vocabulario -->
+      <div id="vocabPanel" class="flex-1 overflow-y-auto p-4 space-y-3">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Tab Content: Atajos -->
+      <div id="shortcutsPanel" class="hidden flex-1 overflow-y-auto p-4 space-y-4">
+        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+          Controla la reproducción y la lectura cómodamente desde el teclado de tu ordenador.
+        </p>
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+            <span class="text-xs font-medium text-slate-700 dark:text-slate-200">Reproducir / Pausar</span>
+            <kbd class="px-2 py-1 text-[11px] font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm">Espacio</kbd>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+            <span class="text-xs font-medium text-slate-700 dark:text-slate-200">Frase anterior</span>
+            <kbd class="px-2 py-1 text-[11px] font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm">←</kbd>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+            <span class="text-xs font-medium text-slate-700 dark:text-slate-200">Frase siguiente</span>
+            <kbd class="px-2 py-1 text-[11px] font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm">→</kbd>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+            <span class="text-xs font-medium text-slate-700 dark:text-slate-200">Modo solo escucha</span>
+            <kbd class="px-2 py-1 text-[11px] font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm">B</kbd>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200/60 dark:border-indigo-900/50 text-xs text-indigo-800 dark:text-indigo-200 leading-relaxed">
+          <strong>Consejo:</strong> Haz clic directamente sobre cualquier intervención del diálogo para saltar al instante a esa frase.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ==================== FIXED BOTTOM PLAYER BAR ==================== -->
+  <footer class="h-[84px] shrink-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 flex items-center justify-between gap-6 z-20 shadow-[0_-4px_20px_rgba(0,0,0,0.03)]">
+    <!-- Left: Track Info -->
+    <div class="w-[260px] shrink-0 flex items-center gap-3 min-w-0">
+      <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+        </svg>
+      </div>
+      <div class="min-w-0">
+        <p id="playerChapterTitle" class="text-xs font-semibold text-slate-900 dark:text-white truncate">Check-in &amp; Special Requests</p>
+        <p id="playerLineStatus" class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">Frase 1 de 13</p>
+      </div>
+    </div>
+
+    <!-- Center: Controls + Interactive Progress Bar -->
+    <div class="flex-1 max-w-[600px] flex flex-col items-center gap-1.5">
+      <div class="flex items-center gap-4">
+        <button id="prevLineBtn" title="Frase anterior (←)" class="p-1.5 rounded-full text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M9.195 18.44c1.25.713 2.805-.19 2.805-1.629v-2.34l6.945 3.968c1.25.714 2.805-.188 2.805-1.628V8.688c0-1.44-1.555-2.342-2.805-1.628L12 11.03v-2.34c0-1.44-1.555-2.343-2.805-1.629l-7.108 4.062c-1.26.72-1.26 2.536 0 3.256l7.108 4.061z" />
+          </svg>
+        </button>
+
+        <button id="playPauseBtn" title="Reproducir / Pausar (Espacio)" class="w-10 h-10 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white flex items-center justify-center shadow-md shadow-indigo-600/20 transition-all active:scale-95">
+          <!-- Play Icon -->
+          <svg id="playIcon" class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd" />
+          </svg>
+          <!-- Pause Icon -->
+          <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" d="M6.75 5.25a.75.75 0 01.75-.75H9a.75.75 0 01.75.75v13.5a.75.75 0 01-.75.75H7.5a.75.75 0 01-.75-.75V5.25zm7.5 0A.75.75 0 0115 4.5h1.5a.75.75 0 01.75.75v13.5a.75.75 0 01-.75.75H15a.75.75 0 01-.75-.75V5.25z" clip-rule="evenodd" />
+          </svg>
+        </button>
+
+        <button id="nextLineBtn" title="Frase siguiente (→)" class="p-1.5 rounded-full text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5.055 7.06c-1.25-.714-2.805.189-2.805 1.628v8.123c0 1.44 1.555 2.342 2.805 1.628L12 14.471v2.34c0 1.44 1.555 2.342 2.805 1.628l7.108-4.061c1.26-.72 1.26-2.536 0-3.256L14.805 7.06C13.555 6.346 12 7.25 12 8.688v2.34L5.055 7.06z" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full flex items-center gap-3">
+        <span id="progressLeftLabel" class="text-[11px] font-mono text-slate-500 dark:text-slate-400 w-10 text-right">1</span>
+        <input id="progressSlider" type="range" min="0" max="12" step="1" value="0" class="flex-1 bg-slate-200 dark:bg-slate-700 rounded-full h-1.5" />
+        <span id="progressRightLabel" class="text-[11px] font-mono text-slate-500 dark:text-slate-400 w-10">13</span>
+      </div>
+    </div>
+
+    <!-- Right: Speed & Voice Selector -->
+    <div class="w-[290px] shrink-0 flex items-center justify-end gap-2.5">
+      <!-- Speed Pills -->
+      <div class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg p-0.5 border border-slate-200/70 dark:border-slate-700">
+        <button data-speed="0.75" class="speed-btn px-2 py-1 rounded-md text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">0.75x</button>
+        <button data-speed="1" class="speed-btn px-2 py-1 rounded-md text-[11px] font-semibold bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-sm transition-all">1x</button>
+        <button data-speed="1.25" class="speed-btn px-2 py-1 rounded-md text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">1.25x</button>
+        <button data-speed="1.5" class="speed-btn px-2 py-1 rounded-md text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">1.5x</button>
+      </div>
+
+      <!-- Voice Settings Button -->
+      <div class="relative">
+        <button id="voiceMenuBtn" title="Configurar voces en inglés" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-indigo-400 text-xs font-medium text-slate-700 dark:text-slate-200 flex items-center gap-1.5 transition-colors">
+          <span id="voiceStatusDot" class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Voces</span>
+        </button>
+
+        <!-- Popover for Voices -->
+        <div id="voicePopover" class="hidden absolute bottom-12 right-0 w-80 p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-xl z-40 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-slate-900 dark:text-white">Voces de síntesis (Inglés)</h4>
+            <span id="voiceCountBadge" class="text-[11px] text-slate-500 dark:text-slate-400">Cargando...</span>
+          </div>
+          <div class="space-y-2.5">
+            <div>
+              <label class="block text-[11px] font-medium text-indigo-600 dark:text-indigo-400 mb-1">Receptionist</label>
+              <select id="voiceReceptionistSelect" class="w-full text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"></select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-medium text-emerald-600 dark:text-emerald-400 mb-1">Guest</label>
+              <select id="voiceGuestSelect" class="w-full text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"></select>
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-snug">
+            Se asignan automáticamente dos voces en inglés distintas si tu navegador dispone de ellas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hidden HTML5 Audio Element for Local MP3 + VTT Mode -->
+  <audio id="localAudioElement" class="hidden"></audio>
+
+  <!-- ==================== MODAL: CARGAR MP3 + VTT LOCAL ==================== -->
+  <div id="localModal" class="hidden fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 class="text-sm font-bold text-slate-900 dark:text-white">Cargar audiolibro local (MP3 + VTT)</h3>
+        <button id="closeLocalModalBtn" class="p-1 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+          Selecciona un archivo de audio <strong>.mp3</strong> y su archivo de subtítulos sincronizados <strong>.vtt</strong> (por ejemplo, generados con <code class="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400">edge-tts</code>) para reproducirlos aquí con sincronización exacta.
+        </p>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1.5">1. Archivo de audio (.mp3 / .wav)</label>
+          <input id="mp3FileInput" type="file" accept="audio/*" class="block w-full text-xs text-slate-500 dark:text-slate-400 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 dark:file:bg-indigo-950 dark:file:text-indigo-300 cursor-pointer" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1.5">2. Archivo de subtítulos (.vtt)</label>
+          <input id="vttFileInput" type="file" accept=".vtt,text/vtt" class="block w-full text-xs text-slate-500 dark:text-slate-400 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 dark:file:bg-indigo-950 dark:file:text-indigo-300 cursor-pointer" />
+        </div>
+
+        <div id="localModalError" class="hidden text-xs text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-900 rounded-lg px-3 py-2"></div>
+      </div>
+      <div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end gap-2">
+        <button id="cancelLocalModalBtn" class="px-4 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-700 transition-colors">Cancelar</button>
+        <button id="loadLocalFilesBtn" class="px-4 py-2 rounded-lg text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition-colors">Cargar y reproducir</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-24 right-6 z-50 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-medium shadow-lg transition-all"></div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 1. PRELOADED LIBRARY DATA
+    // =========================================================================
+    const LIBRARY = [
+      {
+        id: 'grand-horizon',
+        title: 'The Grand Horizon Hotel',
+        subtitle: 'Situaciones reales de viaje y alojamiento',
+        level: 'B1 – C1',
+        available: true,
+        chapters: [
+          {
+            id: 'gh-ch1',
+            number: 1,
+            title: 'Check-in & Special Requests',
+            level: 'B1 / B1+',
+            lines: [
+              { speaker: 'Receptionist', text: 'Good afternoon. Welcome to the Grand Horizon Hotel. How can I help you today?' },
+              { speaker: 'Guest', text: 'Good afternoon. I have a reservation under the name García for three nights.' },
+              { speaker: 'Receptionist', text: 'Let me check that for you... Yes, a double room with breakfast included, checking out on Monday. Could I see your ID or passport and a credit card for incidentals, please?' },
+              { speaker: 'Guest', text: 'Sure, here you go. By the way, I requested a quiet room away from the elevator when I booked. Was that possible?' },
+              { speaker: 'Receptionist', text: "Yes, I've assigned you room 412 on the fourth floor. It overlooks the inner courtyard, so it’s very quiet and well away from the lifts." },
+              { speaker: 'Guest', text: 'That sounds great, thank you. What time is breakfast served?' },
+              { speaker: 'Receptionist', text: 'From 7:00 to 10:30 AM on weekdays, and until 11:00 on weekends, in the restaurant on the ground floor.' },
+              { speaker: 'Guest', text: 'Perfect. And is Wi-Fi included?' },
+              { speaker: 'Receptionist', text: 'Yes, it’s complimentary throughout the hotel. The network is GrandHorizon_Guest, and the password is written on your key card holder.' },
+              { speaker: 'Guest', text: "One last thing: would it be possible to arrange a late check-out on Monday? My flight isn't until the evening." },
+              { speaker: 'Receptionist', text: 'Standard check-out is at 12:00 PM. We can usually extend it until 2:00 PM free of charge, depending on availability. If you check with us on Sunday evening, we’ll confirm it for you. Otherwise, we can store your luggage at reception for free.' },
+              { speaker: 'Guest', text: "Good to know, I'll ask on Sunday then. Thanks a lot." },
+              { speaker: 'Receptionist', text: 'My pleasure. Here are your key cards, your ID, and your card back. The elevators are just around the corner to your left. Enjoy your stay!' }
+            ],
+            vocabulary: [
+              { term: 'Under the name [X]', meaning: 'A nombre de [X] (para reservas).' },
+              { term: 'For incidentals', meaning: 'Para gastos adicionales (minibar, servicio de habitaciones, fianza).' },
+              { term: 'It overlooks...', meaning: 'Tiene vistas a... / Da a...' },
+              { term: 'Complimentary', meaning: 'Gratuito / Cortesía del hotel.' },
+              { term: 'Free of charge', meaning: 'Sin coste adicional.' },
+              { term: 'Store your luggage', meaning: 'Guardar el equipaje (en consigna).' }
+            ]
+          },
+          {
+            id: 'gh-ch2',
+            number: 2,
+            title: 'The Air Conditioning Issue',
+            level: 'B2+ / C1',
+            lines: [
+              { speaker: 'Guest', text: 'Excuse me, I hate to be a bother, especially this late, but I’m having a bit of an issue with my room.' },
+              { speaker: 'Receptionist', text: 'Not at all, Mr. García. What seems to be the problem?' },
+              { speaker: 'Guest', text: 'Well, the room itself is lovely and quiet from the outside, just as you promised, but the air conditioning unit has been making a loud rattling noise on and off since I got in. I tried switching it off completely, but the room gets quite stuffy.' },
+              { speaker: 'Receptionist', text: "I’m terribly sorry about that. Let me check if our maintenance team is still on duty so they can take a quick look... Unfortunately, the technician won't be able to inspect it until tomorrow morning." },
+              { speaker: 'Guest', text: 'I see. To be honest, I’m a fairly light sleeper, so I don’t think I’ll be able to get much rest with that going on all night. Would there be any chance of moving to another room?' },
+              { speaker: 'Receptionist', text: 'Completely understandable. Bear with me for a second while I check our availability... We’re nearly fully booked tonight, so I don’t have another standard double overlooking the courtyard. However, I do have a junior suite available on the sixth floor. It’s at the far end of the corridor, so it should be just as peaceful.' },
+              { speaker: 'Guest', text: "That sounds ideal, though I wasn't really planning on paying the difference for a suite." },
+              { speaker: 'Receptionist', text: 'Oh, please don’t worry about that. Given the inconvenience, I’d be happy to offer you a complimentary upgrade for the remainder of your stay.' },
+              { speaker: 'Guest', text: 'That’s very generous of you, I really appreciate it.' },
+              { speaker: 'Receptionist', text: 'It’s the least we can do. I’ll code your new key cards right now and have a bellhop help you move your luggage whenever you’re ready.' },
+              { speaker: 'Guest', text: "No need for the bellhop, I haven’t unpacked yet, so I can manage on my own. Thanks for sorting this out so smoothly." },
+              { speaker: 'Receptionist', text: 'Anytime, Mr. García. Here are your keys for room 618. Please let us know if anything else comes up.' }
+            ],
+            vocabulary: [
+              { term: 'I hate to be a bother', meaning: 'Siento molestar (fórmula educada para suavizar una queja).' },
+              { term: 'Rattling noise', meaning: 'Traqueteo / ruido metálico o de vibración.' },
+              { term: 'On and off', meaning: 'De forma intermitente / a ratos.' },
+              { term: 'Stuffy', meaning: 'Cargado, mal ventilado (referido a una habitación).' },
+              { term: 'Light sleeper', meaning: 'Persona de sueño ligero.' },
+              { term: 'Bear with me', meaning: 'Un momento, por favor / tenga un poco de paciencia.' },
+              { term: 'Complimentary upgrade', meaning: 'Mejora de categoría gratuita.' },
+              { term: 'It’s the least we can do', meaning: 'Es lo mínimo que podemos hacer.' },
+              { term: 'Sort [something] out', meaning: 'Resolver o solucionar un problema eficazmente.' },
+              { term: 'If anything else comes up', meaning: 'Si surge cualquier otra cosa / imprevisto.' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'london-commute',
+        title: 'London Commute Stories',
+        subtitle: 'Conversaciones cotidianas en el Reino Unido',
+        level: 'B2',
+        available: false,
+        chapters: []
+      },
+      {
+        id: 'boardroom-negotiation',
+        title: 'The Boardroom Negotiation',
+        subtitle: 'Inglés profesional y toma de decisiones',
+        level: 'C1',
+        available: false,
+        chapters: []
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & STORAGE
+    // =========================================================================
+    const STORAGE_KEYS = {
+      THEME: 'audioread_theme',
+      PROGRESS: 'audioread_progress_v1',
+      FONT_SIZE: 'audioread_fontsize'
+    };
+
+    const state = {
+      mode: 'tts', // 'tts' | 'local'
+      bookId: 'grand-horizon',
+      chapterId: 'gh-ch1',
+      currentLineIndex: 0,
+      isPlaying: false,
+      speed: 1,
+      listenOnly: false,
+      fontSize: parseInt(localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || '17', 10),
+      progress: JSON.parse(localStorage.getItem(STORAGE_KEYS.PROGRESS) || '{}'),
+      voices: [],
+      voiceMap: {
+        Receptionist: null,
+        Guest: null
+      },
+      // Local MP3 + VTT state
+      localChapter: null, // { title, lines: [{ speaker, text, start, end }], audioUrl }
+      utteranceToken: 0 // prevents stale onend callbacks when skipping or changing speed
+    };
+
+    // DOM Elements
+    const el = {
+      bookList: document.getElementById('bookList'),
+      chapterList: document.getElementById('chapterList'),
+      chapterCountLabel: document.getElementById('chapterCountLabel'),
+      chapterLevelBadge: document.getElementById('chapterLevelBadge'),
+      chapterTitleHeader: document.getElementById('chapterTitleHeader'),
+      chapterSourceSubtitle: document.getElementById('chapterSourceSubtitle'),
+      transcriptWrapper: document.getElementById('transcriptWrapper'),
+      readerScrollContainer: document.getElementById('readerScrollContainer'),
+      vocabPanel: document.getElementById('vocabPanel'),
+      shortcutsPanel: document.getElementById('shortcutsPanel'),
+      tabVocabBtn: document.getElementById('tabVocabBtn'),
+      tabShortcutsBtn: document.getElementById('tabShortcutsBtn'),
+      rightSidebar: document.getElementById('rightSidebar'),
+      toggleRightPanelBtn: document.getElementById('toggleRightPanelBtn'),
+      listenOnlyBtn: document.getElementById('listenOnlyBtn'),
+      listenOnlyBanner: document.getElementById('listenOnlyBanner'),
+      disableListenOnlyLink: document.getElementById('disableListenOnlyLink'),
+      fontDecreaseBtn: document.getElementById('fontDecreaseBtn'),
+      fontIncreaseBtn: document.getElementById('fontIncreaseBtn'),
+      themeToggleBtn: document.getElementById('themeToggleBtn'),
+      // Player
+      playerChapterTitle: document.getElementById('playerChapterTitle'),
+      playerLineStatus: document.getElementById('playerLineStatus'),
+      playPauseBtn: document.getElementById('playPauseBtn'),
+      playIcon: document.getElementById('playIcon'),
+      pauseIcon: document.getElementById('pauseIcon'),
+      prevLineBtn: document.getElementById('prevLineBtn'),
+      nextLineBtn: document.getElementById('nextLineBtn'),
+      progressSlider: document.getElementById('progressSlider'),
+      progressLeftLabel: document.getElementById('progressLeftLabel'),
+      progressRightLabel: document.getElementById('progressRightLabel'),
+      speedBtns: document.querySelectorAll('.speed-btn'),
+      // Voices
+      voiceMenuBtn: document.getElementById('voiceMenuBtn'),
+      voicePopover: document.getElementById('voicePopover'),
+      voiceCountBadge: document.getElementById('voiceCountBadge'),
+      voiceReceptionistSelect: document.getElementById('voiceReceptionistSelect'),
+      voiceGuestSelect: document.getElementById('voiceGuestSelect'),
+      voiceStatusDot: document.getElementById('voiceStatusDot'),
+      // Local MP3+VTT
+      localAudio: document.getElementById('localAudioElement'),
+      openLocalModalBtn: document.getElementById('openLocalModalBtn'),
+      localModal: document.getElementById('localModal'),
+      closeLocalModalBtn: document.getElementById('closeLocalModalBtn'),
+      cancelLocalModalBtn: document.getElementById('cancelLocalModalBtn'),
+      loadLocalFilesBtn: document.getElementById('loadLocalFilesBtn'),
+      mp3FileInput: document.getElementById('mp3FileInput'),
+      vttFileInput: document.getElementById('vttFileInput'),
+      localModalError: document.getElementById('localModalError'),
+      toast: document.getElementById('toast')
+    };
+
+    // =========================================================================
+    // 3. HELPERS
+    // =========================================================================
+    function getActiveBook() {
+      return LIBRARY.find(b => b.id === state.bookId) || LIBRARY[0];
+    }
+
+    function getActiveChapter() {
+      if (state.mode === 'local' && state.localChapter) {
+        return state.localChapter;
+      }
+      const book = getActiveBook();
+      return book.chapters.find(c => c.id === state.chapterId) || book.chapters[0];
+    }
+
+    function showToast(message) {
+      el.toast.textContent = message;
+      el.toast.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        el.toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function formatTime(seconds) {
+      if (!isFinite(seconds) || seconds < 0) return '00:00';
+      const mins = Math.floor(seconds / 60);
+      const secs = Math.floor(seconds % 60);
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function saveProgress() {
+      if (state.mode !== 'tts') return;
+      const chapter = getActiveChapter();
+      if (!chapter) return;
+      state.progress[chapter.id] = {
+        lineIndex: state.currentLineIndex,
+        total: chapter.lines.length
+      };
+      try {
+        localStorage.setItem(STORAGE_KEYS.PROGRESS, JSON.stringify(state.progress));
+      } catch (e) { /* ignore storage quota errors */ }
+      renderChapters();
+    }
+
+    // =========================================================================
+    // 4. THEME & APPEARANCE
+    // =========================================================================
+    function initTheme() {
+      const saved = localStorage.getItem(STORAGE_KEYS.THEME);
+      if (saved === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
+    }
+
+    function applyFontSize() {
+      el.transcriptWrapper.style.setProperty('--reader-font-size', `${state.fontSize}px`);
+      document.querySelectorAll('.dialogue-text').forEach(node => {
+        node.style.fontSize = `${state.fontSize}px`;
+      });
+      localStorage.setItem(STORAGE_KEYS.FONT_SIZE, String(state.fontSize));
+    }
+
+    function toggleListenOnly(forceState) {
+      state.listenOnly = typeof forceState === 'boolean' ? forceState : !state.listenOnly;
+      el.transcriptWrapper.classList.toggle('listen-only-active', state.listenOnly);
+      el.listenOnlyBanner.classList.toggle('hidden', !state.listenOnly);
+
+      if (state.listenOnly) {
+        el.listenOnlyBtn.classList.add('bg-indigo-600', 'text-white', 'border-indigo-600', 'dark:bg-indigo-600', 'dark:text-white');
+        el.listenOnlyBtn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300');
+      } else {
+        el.listenOnlyBtn.classList.remove('bg-indigo-600', 'text-white', 'border-indigo-600', 'dark:bg-indigo-600', 'dark:text-white');
+        el.listenOnlyBtn.classList.add('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300');
+      }
+    }
+
+    // =========================================================================
+    // 5. VOICES (WEB SPEECH API)
+    // =========================================================================
+    function loadVoices() {
+      if (!('speechSynthesis' in window)) {
+        el.voiceCountBadge.textContent = 'No soportado';
+        el.voiceStatusDot.classList.replace('bg-emerald-500', 'bg-rose-500');
+        return;
+      }
+
+      const allVoices = window.speechSynthesis.getVoices();
+      const englishVoices = allVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+
+      // Sort prioritizing natural / UK / US voices
+      englishVoices.sort((a, b) => {
+        const score = (v) => {
+          let s = 0;
+          if (/natural|neural|google|samantha|daniel|serena|arthur|martha/i.test(v.name)) s += 10;
+          if (v.lang === 'en-GB' || v.lang === 'en-US') s += 5;
+          return s;
+        };
+        return score(b) - score(a);
+      });
+
+      state.voices = englishVoices.length > 0 ? englishVoices : allVoices;
+      el.voiceCountBadge.textContent = `${englishVoices.length} en inglés`;
+
+      if (state.voices.length === 0) return;
+
+      // Populate dropdowns
+      const populate = (selectEl) => {
+        selectEl.innerHTML = '';
+        state.voices.forEach((v, idx) => {
+          const opt = document.createElement('option');
+          opt.value = idx;
+          opt.textContent = `${v.name} (${v.lang})`;
+          selectEl.appendChild(opt);
+        });
+      };
+
+      populate(el.voiceReceptionistSelect);
+      populate(el.voiceGuestSelect);
+
+      // Assign two distinct English voices if available
+      if (!state.voiceMap.Receptionist) {
+        state.voiceMap.Receptionist = state.voices[0];
+        el.voiceReceptionistSelect.value = '0';
+      }
+      if (!state.voiceMap.Guest) {
+        const secondIdx = state.voices.length > 1 ? 1 : 0;
+        state.voiceMap.Guest = state.voices[secondIdx];
+        el.voiceGuestSelect.value = String(secondIdx);
+      }
+    }
+
+    if ('speechSynthesis' in window) {
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+
+    // =========================================================================
+    // 6. RENDERING UI
+    // =========================================================================
+    function renderBooks() {
+      el.bookList.innerHTML = '';
+      LIBRARY.forEach(book => {
+        const isActive = state.mode === 'tts' && state.bookId === book.id;
+        const btn = document.createElement('button');
+        btn.className = `w-full text-left p-2.5 rounded-xl border transition-all ${
+          isActive
+            ? 'bg-white dark:bg-slate-800 border-indigo-300 dark:border-indigo-500/60 shadow-sm'
+            : book.available
+              ? 'border-transparent hover:bg-white/70 dark:hover:bg-slate-800/50'
+              : 'border-transparent opacity-60 cursor-not-allowed'
+        }`;
+
+        btn.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <span class="text-xs font-semibold ${isActive ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-800 dark:text-slate-200'} leading-snug">${book.title}</span>
+            <span class="shrink-0 text-[10px] font-semibold px-1.5 py-0.5 rounded-md ${
+              book.available
+                ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+                : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+            }">${book.level}</span>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">
+            ${book.available ? book.subtitle : 'Próximamente'}
+          </p>
+        `;
+
+        if (book.available) {
+          btn.addEventListener('click', () => {
+            stopPlayback();
+            state.mode = 'tts';
+            state.bookId = book.id;
+            state.chapterId = book.chapters[0].id;
+            restoreChapterProgress();
+            renderAll();
+          });
+        } else {
+          btn.addEventListener('click', () => {
+            showToast(`"${book.title}" estará disponible próximamente.`);
+          });
+        }
+        el.bookList.appendChild(btn);
+      });
+    }
+
+    function renderChapters() {
+      const book = getActiveBook();
+      el.chapterCountLabel.textContent = `${book.chapters.length} cap.`;
+      el.chapterList.innerHTML = '';
+
+      book.chapters.forEach(ch => {
+        const isActive = state.mode === 'tts' && state.chapterId === ch.id;
+        const saved = state.progress[ch.id];
+        const pct = saved ? Math.min(100, Math.round(((saved.lineIndex + 1) / ch.lines.length) * 100)) : 0;
+
+        const btn = document.createElement('button');
+        btn.className = `w-full text-left p-2.5 rounded-xl border transition-all ${
+          isActive
+            ? 'bg-white dark:bg-slate-800 border-indigo-300 dark:border-indigo-500/60 shadow-sm'
+            : 'border-transparent hover:bg-white/70 dark:hover:bg-slate-800/50'
+        }`;
+
+        btn.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold ${isActive ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-500 dark:text-slate-400'}">Capítulo ${ch.number}</span>
+            <span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${ch.level}</span>
+          </div>
+          <p class="text-xs font-semibold text-slate-800 dark:text-slate-100 mt-0.5 truncate">${ch.title}</p>
+          <div class="mt-2 flex items-center justify-between text-[10px] text-slate-400 dark:text-slate-500">
+            <span>${ch.lines.length} intervenciones</span>
+            <span>${pct}%</span>
+          </div>
+          <div class="mt-1 h-1 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+            <div class="h-full rounded-full bg-indigo-500 transition-all duration-300" style="width: ${pct}%"></div>
+          </div>
+        `;
+
+        btn.addEventListener('click', () => {
+          stopPlayback();
+          state.mode = 'tts';
+          state.chapterId = ch.id;
+          restoreChapterProgress();
+          renderAll();
+        });
+
+        el.chapterList.appendChild(btn);
+      });
+
+      // If local MP3+VTT is loaded, show it as an active badge item
+      if (state.mode === 'local' && state.localChapter) {
+        const localItem = document.createElement('div');
+        localItem.className = 'p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-300 dark:border-emerald-700/60';
+        localItem.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">Archivo local</span>
+            <span class="text-[10px] text-emerald-600 dark:text-emerald-400">MP3 + VTT</span>
+          </div>
+          <p class="text-xs font-semibold text-slate-900 dark:text-white mt-0.5 truncate">${state.localChapter.title}</p>
+          <p class="text-[10px] text-slate-500 dark:text-slate-400 mt-1">${state.localChapter.lines.length} subtítulos cargados</p>
+        `;
+        el.chapterList.prepend(localItem);
+      }
+    }
+
+    function renderHeaderAndTranscript() {
+      const chapter = getActiveChapter();
+      if (!chapter) return;
+
+      if (state.mode === 'local') {
+        el.chapterLevelBadge.textContent = 'MP3 + VTT';
+        el.chapterTitleHeader.textContent = chapter.title;
+        el.chapterSourceSubtitle.textContent = 'Reproducción local sincronizada (HTML5 Audio + WebVTT)';
+      } else {
+        el.chapterLevelBadge.textContent = chapter.level;
+        el.chapterTitleHeader.textContent = `Capítulo ${chapter.number}: ${chapter.title}`;
+        el.chapterSourceSubtitle.textContent = `${getActiveBook().title} · Síntesis de voz (Web Speech API)`;
+      }
+
+      el.playerChapterTitle.textContent = chapter.title;
+      el.transcriptWrapper.innerHTML = '';
+
+      chapter.lines.forEach((line, idx) => {
+        const card = document.createElement('div');
+        card.dataset.index = idx;
+        card.className = 'dialogue-card group relative rounded-2xl p-4 pl-5 border border-transparent hover:bg-white/80 dark:hover:bg-slate-900/70 cursor-pointer transition-all duration-200';
+
+        const isReceptionist = line.speaker && line.speaker.toLowerCase().includes('receptionist');
+        const speakerBadgeClass = isReceptionist
+          ? 'text-indigo-700 bg-indigo-50 border-indigo-200/70 dark:text-indigo-300 dark:bg-indigo-950/60 dark:border-indigo-800/50'
+          : 'text-emerald-700 bg-emerald-50 border-emerald-200/70 dark:text-emerald-300 dark:bg-emerald-950/60 dark:border-emerald-800/50';
+
+        const timestampHtml = (state.mode === 'local' && typeof line.start === 'number')
+          ? `<span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">${formatTime(line.start)}</span>`
+          : `<span class="text-[11px] font-mono text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity">#${idx + 1}</span>`;
+
+        card.innerHTML = `
+          <div class="flex items-center justify-between mb-1.5">
+            ${line.speaker ? `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold border ${speakerBadgeClass}">${line.speaker}</span>` : '<span></span>'}
+            ${timestampHtml}
+          </div>
+          <p class="dialogue-text font-serif leading-relaxed text-slate-800 dark:text-slate-200 select-text" style="font-size: ${state.fontSize}px;">
+            ${line.text}
+          </p>
+        `;
+
+        // Click to jump directly to this line
+        card.addEventListener('click', () => {
+          jumpToLine(idx, true);
+        });
+
+        el.transcriptWrapper.appendChild(card);
+      });
+
+      highlightActiveLine(false);
+      updatePlayerUI();
+    }
+
+    function renderVocabulary() {
+      const chapter = getActiveChapter();
+      el.vocabPanel.innerHTML = '';
+
+      if (!chapter || !chapter.vocabulary || chapter.vocabulary.length === 0) {
+        el.vocabPanel.innerHTML = `
+          <div class="text-center py-10 px-4">
+            <p class="text-xs text-slate-500 dark:text-slate-400">No hay tarjetas de vocabulario asociadas a este archivo.</p>
+          </div>
+        `;
+        return;
+      }
+
+      chapter.vocabulary.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 hover:border-indigo-300 dark:hover:border-indigo-500/50 transition-colors';
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <span class="text-xs font-bold text-slate-900 dark:text-white leading-snug">${item.term}</span>
+            <button title="Escuchar pronunciación" class="pronounce-btn shrink-0 p-1.5 rounded-lg text-indigo-600 dark:text-indigo-400 hover:bg-indigo-100 dark:hover:bg-indigo-950 transition-colors">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+              </svg>
+            </button>
+          </div>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">${item.meaning}</p>
+        `;
+
+        card.querySelector('.pronounce-btn').addEventListener('click', (e) => {
+          e.stopPropagation();
+          speakSingleTerm(item.term.replace(/\[.*?\]/g, '').replace(/\.\.\./g, '').trim());
+        });
+
+        el.vocabPanel.appendChild(card);
+      });
+    }
+
+    function highlightActiveLine(shouldScroll = true) {
+      const cards = el.transcriptWrapper.querySelectorAll('.dialogue-card');
+      cards.forEach((card, idx) => {
+        if (idx === state.currentLineIndex) {
+          card.classList.add(
+            'bg-white', 'dark:bg-slate-900',
+            'border-indigo-200', 'dark:border-indigo-800/80',
+            'shadow-sm', 'ring-1', 'ring-indigo-500/20',
+            'border-l-4', 'border-l-indigo-600', 'dark:border-l-indigo-400'
+          );
+          if (shouldScroll) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        } else {
+          card.classList.remove(
+            'bg-white', 'dark:bg-slate-900',
+            'border-indigo-200', 'dark:border-indigo-800/80',
+            'shadow-sm', 'ring-1', 'ring-indigo-500/20',
+            'border-l-4', 'border-l-indigo-600', 'dark:border-l-indigo-400'
+          );
+        }
+      });
+    }
+
+    function updatePlayerUI() {
+      const chapter = getActiveChapter();
+      if (!chapter) return;
+
+      // Play/Pause icon
+      if (state.isPlaying) {
+        el.playIcon.classList.add('hidden');
+        el.pauseIcon.classList.remove('hidden');
+      } else {
+        el.playIcon.classList.remove('hidden');
+        el.pauseIcon.classList.add('hidden');
+      }
+
+      if (state.mode === 'tts') {
+        const total = chapter.lines.length;
+        el.playerLineStatus.textContent = `Frase ${state.currentLineIndex + 1} de ${total}`;
+        el.progressSlider.min = 0;
+        el.progressSlider.max = Math.max(0, total - 1);
+        el.progressSlider.step = 1;
+        el.progressSlider.value = state.currentLineIndex;
+        el.progressLeftLabel.textContent = `${state.currentLineIndex + 1}`;
+        el.progressRightLabel.textContent = `${total}`;
+      } else {
+        const current = el.localAudio.currentTime || 0;
+        const duration = el.localAudio.duration || 0;
+        el.playerLineStatus.textContent = `Subtítulo ${state.currentLineIndex + 1} de ${chapter.lines.length}`;
+        el.progressSlider.min = 0;
+        el.progressSlider.max = duration || 100;
+        el.progressSlider.step = 0.1;
+        el.progressSlider.value = current;
+        el.progressLeftLabel.textContent = formatTime(current);
+        el.progressRightLabel.textContent = formatTime(duration);
+      }
+    }
+
+    function renderAll() {
+      renderBooks();
+      renderChapters();
+      renderHeaderAndTranscript();
+      renderVocabulary();
+    }
+
+    function restoreChapterProgress() {
+      const saved = state.progress[state.chapterId];
+      const chapter = getActiveChapter();
+      if (saved && chapter && saved.lineIndex < chapter.lines.length) {
+        state.currentLineIndex = saved.lineIndex;
+      } else {
+        state.currentLineIndex = 0;
+      }
+    }
+
+    // =========================================================================
+    // 7. PLAYBACK ENGINE (TTS + LOCAL HTML5 AUDIO)
+    // =========================================================================
+    function speakSingleTerm(text) {
+      if (!('speechSynthesis' in window)) return;
+      const wasPlaying = state.isPlaying && state.mode === 'tts';
+      if (wasPlaying) stopPlayback();
+
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = Math.min(state.speed, 1);
+      if (state.voiceMap.Receptionist) utter.voice = state.voiceMap.Receptionist;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakCurrentTTSLine() {
+      if (!('speechSynthesis' in window)) {
+        showToast('Tu navegador no soporta la síntesis de voz (Web Speech API).');
+        state.isPlaying = false;
+        updatePlayerUI();
+        return;
+      }
+
+      const chapter = getActiveChapter();
+      if (!chapter || state.currentLineIndex >= chapter.lines.length) {
+        state.isPlaying = false;
+        updatePlayerUI();
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const myToken = ++state.utteranceToken;
+      const line = chapter.lines[state.currentLineIndex];
+
+      const utter = new SpeechSynthesisUtterance(line.text);
+      utter.rate = state.speed;
+      utter.lang = 'en-GB';
+
+      if (line.speaker && line.speaker.toLowerCase().includes('receptionist') && state.voiceMap.Receptionist) {
+        utter.voice = state.voiceMap.Receptionist;
+      } else if (state.voiceMap.Guest) {
+        utter.voice = state.voiceMap.Guest;
+      }
+
+      utter.onend = () => {
+        if (myToken !== state.utteranceToken || !state.isPlaying) return;
+        if (state.currentLineIndex < chapter.lines.length - 1) {
+          state.currentLineIndex++;
+          saveProgress();
+          highlightActiveLine(true);
+          updatePlayerUI();
+          speakCurrentTTSLine();
+        } else {
+          state.isPlaying = false;
+          saveProgress();
+          updatePlayerUI();
+          showToast('Capítulo completado.');
+        }
+      };
+
+      utter.onerror = (e) => {
+        if (e.error === 'interrupted' || e.error === 'canceled') return;
+        state.isPlaying = false;
+        updatePlayerUI();
+      };
+
+      highlightActiveLine(true);
+      saveProgress();
+      updatePlayerUI();
+      window.speechSynthesis.speak(utter);
+    }
+
+    function startPlayback() {
+      const chapter = getActiveChapter();
+      if (!chapter || chapter.lines.length === 0) return;
+
+      state.isPlaying = true;
+      if (state.mode === 'tts') {
+        speakCurrentTTSLine();
+      } else {
+        el.localAudio.playbackRate = state.speed;
+        el.localAudio.play().catch(() => {
+          state.isPlaying = false;
+          updatePlayerUI();
+        });
+        updatePlayerUI();
+      }
+    }
+
+    function stopPlayback() {
+      state.isPlaying = false;
+      state.utteranceToken++;
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      if (!el.localAudio.paused) {
+        el.localAudio.pause();
+      }
+      updatePlayerUI();
+    }
+
+    function togglePlayPause() {
+      if (state.isPlaying) {
+        stopPlayback();
+      } else {
+        startPlayback();
+      }
+    }
+
+    function jumpToLine(index, autoPlay = true) {
+      const chapter = getActiveChapter();
+      if (!chapter) return;
+      const clamped = Math.max(0, Math.min(index, chapter.lines.length - 1));
+      state.currentLineIndex = clamped;
+
+      if (state.mode === 'tts') {
+        saveProgress();
+        highlightActiveLine(true);
+        if (autoPlay || state.isPlaying) {
+          startPlayback();
+        } else {
+          updatePlayerUI();
+        }
+      } else {
+        const line = chapter.lines[clamped];
+        if (line && typeof line.start === 'number') {
+          el.localAudio.currentTime = line.start;
+        }
+        highlightActiveLine(true);
+        if (autoPlay) {
+          startPlayback();
+        } else {
+          updatePlayerUI();
+        }
+      }
+    }
+
+    function setSpeed(newSpeed) {
+      state.speed = newSpeed;
+      el.speedBtns.forEach(btn => {
+        const val = parseFloat(btn.dataset.speed);
+        if (val === newSpeed) {
+          btn.classList.add('bg-white', 'dark:bg-slate-700', 'text-indigo-600', 'dark:text-indigo-300', 'shadow-sm');
+          btn.classList.remove('text-slate-600', 'dark:text-slate-300');
+        } else {
+          btn.classList.remove('bg-white', 'dark:bg-slate-700', 'text-indigo-600', 'dark:text-indigo-300', 'shadow-sm');
+          btn.classList.add('text-slate-600', 'dark:text-slate-300');
+        }
+      });
+
+      if (state.mode === 'local') {
+        el.localAudio.playbackRate = newSpeed;
+      } else if (state.isPlaying) {
+        // Restart current sentence immediately at the new speed
+        speakCurrentTTSLine();
+      }
+    }
+
+    // =========================================================================
+    // 8. WEBVTT (.vtt) PARSER & LOCAL AUDIO SYNC
+    // =========================================================================
+    function parseVttTimestamp(ts) {
+      const parts = ts.trim().replace(',', '.').split(':');
+      if (parts.length === 3) {
+        return parseFloat(parts[0]) * 3600 + parseFloat(parts[1]) * 60 + parseFloat(parts[2]);
+      } else if (parts.length === 2) {
+        return parseFloat(parts[0]) * 60 + parseFloat(parts[1]);
+      }
+      return 0;
+    }
+
+    function parseVTT(vttText) {
+      const clean = vttText.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+      const blocks = clean.split(/\n\n+/);
+      const cues = [];
+
+      for (const block of blocks) {
+        const lines = block.trim().split('\n').filter(Boolean);
+        if (lines.length === 0) continue;
+
+        const timeLineIdx = lines.findIndex(l => l.includes('-->'));
+        if (timeLineIdx === -1) continue;
+
+        const [startStr, endStrRaw] = lines[timeLineIdx].split('-->');
+        const endStr = endStrRaw.trim().split(/\s+/)[0];
+        const start = parseVttTimestamp(startStr);
+        const end = parseVttTimestamp(endStr);
+
+        let text = lines.slice(timeLineIdx + 1).join(' ').trim();
+        let speaker = '';
+
+        // Support <v Speaker>Text or [Speaker] Text
+        const vTagMatch = text.match(/^<v\s+([^>]+)>(.*)$/i);
+        const bracketMatch = text.match(/^\[([^\]]+)\]\s*(.*)$/);
+        if (vTagMatch) {
+          speaker = vTagMatch[1].trim();
+          text = vTagMatch[2].replace(/<\/v>/gi, '').trim();
+        } else if (bracketMatch) {
+          speaker = bracketMatch[1].trim();
+          text = bracketMatch[2].trim();
+        }
+
+        // Strip remaining simple HTML/VTT tags
+        text = text.replace(/<[^>]+>/g, '').trim();
+        if (text) {
+          cues.push({ speaker, text, start, end });
+        }
+      }
+      return cues;
+    }
+
+    el.localAudio.addEventListener('timeupdate', () => {
+      if (state.mode !== 'local' || !state.localChapter) return;
+      const t = el.localAudio.currentTime;
+      const idx = state.localChapter.lines.findIndex(c => t >= c.start && t <= c.end);
+      if (idx !== -1 && idx !== state.currentLineIndex) {
+        state.currentLineIndex = idx;
+        highlightActiveLine(true);
+      }
+      updatePlayerUI();
+    });
+
+    el.localAudio.addEventListener('loadedmetadata', () => {
+      updatePlayerUI();
+    });
+
+    el.localAudio.addEventListener('ended', () => {
+      state.isPlaying = false;
+      updatePlayerUI();
+    });
+
+    // =========================================================================
+    // 9. EVENT LISTENERS & KEYBOARD SHORTCUTS
+    // =========================================================================
+    el.themeToggleBtn.addEventListener('click', toggleTheme);
+    el.listenOnlyBtn.addEventListener('click', () => toggleListenOnly());
+    el.disableListenOnlyLink.addEventListener('click', () => toggleListenOnly(false));
+
+    el.fontDecreaseBtn.addEventListener('click', () => {
+      state.fontSize = Math.max(14, state.fontSize - 1);
+      applyFontSize();
+    });
+    el.fontIncreaseBtn.addEventListener('click', () => {
+      state.fontSize = Math.min(24, state.fontSize + 1);
+      applyFontSize();
+    });
+
+    el.toggleRightPanelBtn.addEventListener('click', () => {
+      el.rightSidebar.classList.toggle('hidden');
+    });
+
+    // Right sidebar tabs
+    el.tabVocabBtn.addEventListener('click', () => {
+      el.vocabPanel.classList.remove('hidden');
+      el.shortcutsPanel.classList.add('hidden');
+      el.tabVocabBtn.classList.add('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm', 'font-semibold');
+      el.tabVocabBtn.classList.remove('text-slate-500', 'dark:text-slate-400', 'font-medium');
+      el.tabShortcutsBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm', 'font-semibold');
+      el.tabShortcutsBtn.classList.add('text-slate-500', 'dark:text-slate-400', 'font-medium');
+    });
+
+    el.tabShortcutsBtn.addEventListener('click', () => {
+      el.shortcutsPanel.classList.remove('hidden');
+      el.vocabPanel.classList.add('hidden');
+      el.tabShortcutsBtn.classList.add('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm', 'font-semibold');
+      el.tabShortcutsBtn.classList.remove('text-slate-500', 'dark:text-slate-400', 'font-medium');
+      el.tabVocabBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm', 'font-semibold');
+      el.tabVocabBtn.classList.add('text-slate-500', 'dark:text-slate-400', 'font-medium');
+    });
+
+    // Player controls
+    el.playPauseBtn.addEventListener('click', togglePlayPause);
+    el.prevLineBtn.addEventListener('click', () => jumpToLine(state.currentLineIndex - 1, state.isPlaying));
+    el.nextLineBtn.addEventListener('click', () => jumpToLine(state.currentLineIndex + 1, state.isPlaying));
+
+    el.progressSlider.addEventListener('input', (e) => {
+      const val = parseFloat(e.target.value);
+      if (state.mode === 'tts') {
+        jumpToLine(Math.round(val), state.isPlaying);
+      } else {
+        el.localAudio.currentTime = val;
+        updatePlayerUI();
+      }
+    });
+
+    el.speedBtns.forEach(btn => {
+      btn.addEventListener('click', () => setSpeed(parseFloat(btn.dataset.speed)));
+    });
+
+    // Voice Popover
+    el.voiceMenuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      el.voicePopover.classList.toggle('hidden');
+    });
+    document.addEventListener('click', (e) => {
+      if (!el.voicePopover.contains(e.target) && e.target !== el.voiceMenuBtn) {
+        el.voicePopover.classList.add('hidden');
+      }
+    });
+    el.voiceReceptionistSelect.addEventListener('change', (e) => {
+      state.voiceMap.Receptionist = state.voices[parseInt(e.target.value, 10)];
+      if (state.isPlaying && state.mode === 'tts') speakCurrentTTSLine();
+    });
+    el.voiceGuestSelect.addEventListener('change', (e) => {
+      state.voiceMap.Guest = state.voices[parseInt(e.target.value, 10)];
+      if (state.isPlaying && state.mode === 'tts') speakCurrentTTSLine();
+    });
+
+    // Local MP3 + VTT Modal
+    function closeLocalModal() {
+      el.localModal.classList.add('hidden');
+      el.localModalError.classList.add('hidden');
+    }
+    el.openLocalModalBtn.addEventListener('click', () => el.localModal.classList.remove('hidden'));
+    el.closeLocalModalBtn.addEventListener('click', closeLocalModal);
+    el.cancelLocalModalBtn.addEventListener('click', closeLocalModal);
+
+    el.loadLocalFilesBtn.addEventListener('click', async () => {
+      const mp3File = el.mp3FileInput.files[0];
+      const vttFile = el.vttFileInput.files[0];
+
+      if (!mp3File || !vttFile) {
+        el.localModalError.textContent = 'Por favor, selecciona tanto el archivo de audio (.mp3) como el archivo de subtítulos (.vtt).';
+        el.localModalError.classList.remove('hidden');
+        return;
+      }
+
+      try {
+        const vttText = await vttFile.text();
+        const cues = parseVTT(vttText);
+        if (cues.length === 0) {
+          el.localModalError.textContent = 'No se encontraron subtítulos válidos en el archivo .vtt.';
+          el.localModalError.classList.remove('hidden');
+          return;
+        }
+
+        stopPlayback();
+        if (state.localChapter && state.localChapter.audioUrl) {
+          URL.revokeObjectURL(state.localChapter.audioUrl);
+        }
+
+        const audioUrl = URL.createObjectURL(mp3File);
+        el.localAudio.src = audioUrl;
+        state.localChapter = {
+          title: mp3File.name.replace(/\.[^/.]+$/, ''),
+          lines: cues,
+          vocabulary: [],
+          audioUrl
+        };
+        state.mode = 'local';
+        state.currentLineIndex = 0;
+
+        closeLocalModal();
+        renderAll();
+        startPlayback();
+        showToast(`Cargado: ${state.localChapter.title}`);
+      } catch (err) {
+        el.localModalError.textContent = 'Error al leer los archivos locales.';
+        el.localModalError.classList.remove('hidden');
+      }
+    });
+
+    // Global Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (!el.localModal.classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLocalModal();
+        return;
+      }
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        togglePlayPause();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        jumpToLine(state.currentLineIndex - 1, state.isPlaying);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        jumpToLine(state.currentLineIndex + 1, state.isPlaying);
+      } else if (e.key.toLowerCase() === 'b') {
+        e.preventDefault();
+        toggleListenOnly();
+      }
+    });
+
+    // =========================================================================
+    // 10. INITIALIZATION
+    // =========================================================================
+    initTheme();
+    restoreChapterProgress();
+    renderAll();
+  </script>
+</body>
+</html>
