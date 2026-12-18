@@ -266,6 +266,19 @@
 
     /* ================= RESPONSIVE MÓVIL / PANTALLA VERTICAL ================= */
     @media (max-width: 900px) {
+      /* Permitir scroll nativo del documento para habilitar pull-to-refresh */
+      body {
+        height: auto;
+        min-height: 100dvh;
+        overflow-y: auto;
+        overflow-x: hidden;
+      }
+      .mobile-sticky-top {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background: var(--panel);
+      }
       header {
         height: auto;
         min-height: 52px;
@@ -278,6 +291,11 @@
       .header-actions { gap: 6px; }
       .mobile-only { display: inline-flex; align-items: center; justify-content: center; }
 
+      #mobileRefreshBtn {
+        padding: 6px 9px;
+        font-size: 14px;
+        line-height: 1;
+      }
       #blurBtn { padding: 6px 10px; font-size: 12px; }
       #blurBtn .desktop-label { display: none; }
 
@@ -335,17 +353,18 @@
         border-bottom-color: var(--accent);
       }
 
-      /* Una sola columna visible según pestaña activa */
+      /* Una sola columna visible, con espacio inferior para el reproductor fijo */
       .layout {
         display: block;
-        position: relative;
-        overflow: hidden;
+        overflow: visible;
+        padding-bottom: 112px;
       }
       .layout > aside,
       .layout > main {
         display: none;
         width: 100%;
-        height: 100%;
+        height: auto;
+        overflow: visible;
         border: none;
       }
       .layout > .mobile-active {
@@ -360,8 +379,13 @@
       .line-card { padding: 12px 14px; }
       .line-text { font-size: 16px; line-height: 1.55; }
 
-      /* Reproductor compacto en 2 filas */
+      /* Reproductor fijo abajo en 2 filas */
       footer.player {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
         height: auto;
         flex-direction: column;
         align-items: stretch;
@@ -390,6 +414,9 @@
     }
 
     @media (min-width: 901px) {
+      .mobile-sticky-top {
+        display: contents;
+      }
       .player-bottom-row {
         display: contents;
       }
@@ -398,37 +425,40 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <span class="brand-title">🎧 AudioRead Studio</span>
-      <span id="modeBadge" class="badge-mode">Cargando...</span>
-    </div>
-    <div class="header-actions">
-      <button id="mobileVoicesBtn" class="mobile-only" title="Seleccionar voces">🎙️ Voces</button>
-      <button id="blurBtn" title="Atajo: tecla B">
-        <span class="desktop-label">Modo solo escucha (B)</span>
-        <span class="mobile-label">👁️ Ocultar</span>
-      </button>
-    </div>
-    <div id="voiceControls" class="voice-controls">
-      <label class="voice-picker" title="Voz para el primer personaje del diálogo">
-        <span class="dot"></span>
-        <span>Voz 1:</span>
-        <select id="voice1Select"></select>
-      </label>
-      <label class="voice-picker" title="Voz para el segundo personaje del diálogo">
-        <span class="dot alt"></span>
-        <span>Voz 2:</span>
-        <select id="voice2Select"></select>
-      </label>
-    </div>
-  </header>
+  <div class="mobile-sticky-top">
+    <header>
+      <div class="brand">
+        <span class="brand-title">🎧 AudioRead Studio</span>
+        <span id="modeBadge" class="badge-mode">Cargando...</span>
+      </div>
+      <div class="header-actions">
+        <button id="mobileRefreshBtn" class="mobile-only" title="Recargar catálogo">🔄</button>
+        <button id="mobileVoicesBtn" class="mobile-only" title="Seleccionar voces">🎙️ Voces</button>
+        <button id="blurBtn" title="Atajo: tecla B">
+          <span class="desktop-label">Modo solo escucha (B)</span>
+          <span class="mobile-label">👁️ Ocultar</span>
+        </button>
+      </div>
+      <div id="voiceControls" class="voice-controls">
+        <label class="voice-picker" title="Voz para el primer personaje del diálogo">
+          <span class="dot"></span>
+          <span>Voz 1:</span>
+          <select id="voice1Select"></select>
+        </label>
+        <label class="voice-picker" title="Voz para el segundo personaje del diálogo">
+          <span class="dot alt"></span>
+          <span>Voz 2:</span>
+          <select id="voice2Select"></select>
+        </label>
+      </div>
+    </header>
 
-  <nav class="mobile-tabs" aria-label="Navegación móvil">
-    <button class="mobile-tab" data-panel="library">📚 Biblioteca</button>
-    <button class="mobile-tab active" data-panel="reader">📖 Lectura</button>
-    <button class="mobile-tab" data-panel="vocab">📝 Vocabulario</button>
-  </nav>
+    <nav class="mobile-tabs" aria-label="Navegación móvil">
+      <button class="mobile-tab" data-panel="library">📚 Biblioteca</button>
+      <button class="mobile-tab active" data-panel="reader">📖 Lectura</button>
+      <button class="mobile-tab" data-panel="vocab">📝 Vocabulario</button>
+    </nav>
+  </div>
 
   <div class="layout">
     <aside id="libraryPanel">
@@ -515,6 +545,7 @@
       prevBtn: document.getElementById('prevBtn'),
       nextBtn: document.getElementById('nextBtn'),
       blurBtn: document.getElementById('blurBtn'),
+      mobileRefreshBtn: document.getElementById('mobileRefreshBtn'),
       mobileVoicesBtn: document.getElementById('mobileVoicesBtn'),
       modeBadge: document.getElementById('modeBadge'),
       voiceControls: document.getElementById('voiceControls'),
@@ -545,6 +576,11 @@
     syncHeaderLayout();
     window.addEventListener('resize', syncHeaderLayout);
 
+    // Botón de recarga exclusivo de móvil (fuerza recarga real)
+    el.mobileRefreshBtn.onclick = () => {
+      window.location.reload();
+    };
+
     // Navegación por pestañas en móvil
     function switchMobilePanel(panelName) {
       const map = {
@@ -557,6 +593,9 @@
       document.querySelectorAll('.mobile-tab').forEach(tab => {
         tab.classList.toggle('active', tab.dataset.panel === panelName);
       });
+      if (window.innerWidth <= 900) {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
     }
 
     document.querySelectorAll('.mobile-tab').forEach(tab => {
@@ -669,7 +708,7 @@
 
     async function init() {
       try {
-        const res = await fetch('catalogo.json');
+        const res = await fetch(`catalogo.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         state.catalogo = data.libros || [];
@@ -722,7 +761,7 @@
     async function selectBook(bookEntry, capIndex = 0, switchToReader = false) {
       stopPlayback();
       state.carpetaActual = bookEntry.carpeta;
-      const res = await fetch(`${bookEntry.carpeta}/libro.json`);
+      const res = await fetch(`${bookEntry.carpeta}/libro.json?t=${Date.now()}`, { cache: 'no-store' });
       if (!res.ok) throw new Error(`No se encontró ${bookEntry.carpeta}/libro.json (HTTP ${res.status})`);
       state.libroActual = await res.json();
       renderBooks();
