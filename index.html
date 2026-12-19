@@ -53,18 +53,12 @@
       border: 1px solid rgba(59,130,246,0.35);
       white-space: nowrap;
     }
-    .badge-mode.mp3 {
-      background: rgba(16, 185, 129, 0.15);
-      color: #6ee7b7;
-      border-color: rgba(16, 185, 129, 0.35);
-    }
     .header-actions { display: flex; align-items: center; gap: 10px; }
     .voice-controls {
       display: flex;
       align-items: center;
       gap: 8px;
     }
-    .voice-controls.hidden { display: none; }
     .voice-picker {
       display: flex;
       align-items: center;
@@ -266,7 +260,6 @@
 
     /* ================= RESPONSIVE MÓVIL / PANTALLA VERTICAL ================= */
     @media (max-width: 900px) {
-      /* Permitir scroll nativo del documento para habilitar pull-to-refresh */
       body {
         height: auto;
         min-height: 100dvh;
@@ -291,15 +284,10 @@
       .header-actions { gap: 6px; }
       .mobile-only { display: inline-flex; align-items: center; justify-content: center; }
 
-      #mobileRefreshBtn {
-        padding: 6px 9px;
-        font-size: 14px;
-        line-height: 1;
-      }
+      #mobileRefreshBtn { padding: 6px 9px; font-size: 14px; line-height: 1; }
       #blurBtn { padding: 6px 10px; font-size: 12px; }
       #blurBtn .desktop-label { display: none; }
 
-      /* Panel desplegable de voces en móvil */
       .voice-controls {
         display: none;
         width: 100%;
@@ -310,24 +298,10 @@
         padding-top: 8px;
         border-top: 1px solid var(--border);
       }
-      .voice-controls.mobile-open {
-        display: flex;
-      }
-      .voice-controls.hidden {
-        display: none !important;
-      }
-      .voice-picker {
-        justify-content: space-between;
-        width: 100%;
-      }
-      .voice-picker select {
-        flex: 1;
-        max-width: none;
-        padding: 8px 10px;
-        font-size: 13px;
-      }
+      .voice-controls.mobile-open { display: flex; }
+      .voice-picker { justify-content: space-between; width: 100%; }
+      .voice-picker select { flex: 1; max-width: none; padding: 8px 10px; font-size: 13px; }
 
-      /* Barra de pestañas móvil */
       .mobile-tabs {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -346,19 +320,13 @@
         color: var(--muted);
         text-align: center;
       }
-      .mobile-tab:hover { background: rgba(255,255,255,0.03); }
       .mobile-tab.active {
         background: transparent;
         color: #93c5fd;
         border-bottom-color: var(--accent);
       }
 
-      /* Una sola columna visible, con espacio inferior para el reproductor fijo */
-      .layout {
-        display: block;
-        overflow: visible;
-        padding-bottom: 112px;
-      }
+      .layout { display: block; overflow: visible; padding-bottom: 112px; }
       .layout > aside,
       .layout > main {
         display: none;
@@ -367,9 +335,7 @@
         overflow: visible;
         border: none;
       }
-      .layout > .mobile-active {
-        display: block;
-      }
+      .layout > .mobile-active { display: block; }
 
       aside { padding: 14px 12px 24px; }
       main { padding: 16px 14px 28px; }
@@ -379,7 +345,6 @@
       .line-card { padding: 12px 14px; }
       .line-text { font-size: 16px; line-height: 1.55; }
 
-      /* Reproductor fijo abajo en 2 filas */
       footer.player {
         position: fixed;
         left: 0;
@@ -392,11 +357,7 @@
         padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
         gap: 10px;
       }
-      .progress-wrap {
-        width: 100%;
-        order: 1;
-        gap: 10px;
-      }
+      .progress-wrap { width: 100%; order: 1; gap: 10px; }
       .progress-bar { height: 8px; }
       .time-label { min-width: 78px; font-size: 11px; }
       .player-bottom-row {
@@ -406,20 +367,16 @@
         gap: 8px;
         order: 2;
       }
-      .controls { gap: 6px; }
-      .play-btn { min-width: 96px; padding: 8px 10px; font-size: 13px; }
-      #prevBtn, #nextBtn { padding: 8px 10px; }
-      .speed-group { gap: 3px; }
-      .speed-btn { padding: 6px 7px; font-size: 11px; }
+      .controls { gap: 5px; }
+      .play-btn { min-width: 92px; padding: 8px 10px; font-size: 13px; }
+      #restartBtn, #prevBtn, #nextBtn { padding: 8px 9px; }
+      .speed-group { gap: 4px; }
+      .speed-btn { padding: 6px 8px; font-size: 11px; }
     }
 
     @media (min-width: 901px) {
-      .mobile-sticky-top {
-        display: contents;
-      }
-      .player-bottom-row {
-        display: contents;
-      }
+      .mobile-sticky-top { display: contents; }
+      .player-bottom-row { display: contents; }
       #blurBtn .mobile-label { display: none; }
     }
   </style>
@@ -429,7 +386,7 @@
     <header>
       <div class="brand">
         <span class="brand-title">🎧 AudioRead Studio</span>
-        <span id="modeBadge" class="badge-mode">Cargando...</span>
+        <span id="modeBadge" class="badge-mode">Modo Voz Navegador</span>
       </div>
       <div class="header-actions">
         <button id="mobileRefreshBtn" class="mobile-only" title="Recargar catálogo">🔄</button>
@@ -480,7 +437,7 @@
     </aside>
 
     <main id="reader">
-      <div class="empty-state">Cargando catálogo...</div>
+      <div class="empty-state">Cargando biblioteca...</div>
     </main>
 
     <aside id="vocabPanel" class="right">
@@ -492,16 +449,16 @@
   <footer class="player">
     <div class="player-bottom-row">
       <div class="controls">
-        <button id="prevBtn" title="Anterior (←)">⏮</button>
+        <button id="restartBtn" title="Ir al principio y reproducir (R)">↺</button>
+        <button id="prevBtn" title="Frase anterior (←)">⏮</button>
         <button id="playBtn" class="play-btn" title="Reproducir / Pausar (Espacio)">▶ Reproducir</button>
-        <button id="nextBtn" title="Siguiente (→)">⏭</button>
+        <button id="nextBtn" title="Frase siguiente (→)">⏭</button>
       </div>
 
       <div class="speed-group">
-        <button class="speed-btn" data-rate="0.75">0.75x</button>
+        <button class="speed-btn" data-rate="0.85">0.85x</button>
         <button class="speed-btn active" data-rate="1">1x</button>
-        <button class="speed-btn" data-rate="1.25">1.25x</button>
-        <button class="speed-btn" data-rate="1.5">1.5x</button>
+        <button class="speed-btn" data-rate="1.15">1.15x</button>
       </div>
     </div>
 
@@ -509,23 +466,99 @@
       <div class="progress-bar" id="progressBar">
         <div class="progress-fill" id="progressFill"></div>
       </div>
-      <div class="time-label" id="timeLabel">0 / 0</div>
+      <div class="time-label" id="timeLabel">Frase 1 / 10</div>
     </div>
   </footer>
 
-  <audio id="audioEl" preload="metadata"></audio>
-
   <script>
+    // ================= DATOS INTEGRADOS PARA VISTA PREVIA =================
+    const MOCK_BOOKS = [
+      {
+        id: '28-enrolling-in-a-course',
+        titulo: 'Enrolling in a Course',
+        categoria: 'Educación y Aprendizaje',
+        nivel: 'B1+ / B2',
+        voces: {
+          Coordinator: { lang: 'en-GB', prefer: 'female' },
+          Student: { lang: 'en-GB', prefer: 'male' }
+        },
+        capitulos: [
+          {
+            titulo: 'Enrolling in a Course',
+            nivel: 'B1+ / B2',
+            escenario: 'Un estudiante acude a una academia de idiomas para informarse sobre un curso intensivo de inglés, la prueba de nivel, los horarios y las condiciones de matrícula.',
+            lineas: [
+              { speaker: 'Coordinator', text: 'Good afternoon! Welcome to BrightPath Academy. How can I help you today?' },
+              { speaker: 'Student', text: 'Hi, thanks. I am looking to enrol in an upper-intermediate English course starting next month.' },
+              { speaker: 'Coordinator', text: 'Great choice. Before we place you in a group, we ask every new student to take a short placement test so we can assess your current level accurately.' },
+              { speaker: 'Student', text: 'That makes sense. How long does the placement test take, and does it include a speaking section?' },
+              { speaker: 'Coordinator', text: 'It takes about thirty minutes online, followed by a ten-minute chat with one of our teachers. That way we make sure the syllabus matches your goals.' },
+              { speaker: 'Student', text: 'Perfect. I work full-time, so I would need evening classes. What is the maximum class size?' },
+              { speaker: 'Coordinator', text: 'We cap our evening groups at eight students so everyone gets plenty of speaking practice. Classes run on Tuesdays and Thursdays from seven to eight-thirty.' },
+              { speaker: 'Student', text: 'And what happens if I have to miss a session because of a work trip? Is there any way to catch up?' },
+              { speaker: 'Coordinator', text: 'Yes, you can attend a make-up class with another group that same week, or access the recorded summary and worksheets on our student portal.' },
+              { speaker: 'Student', text: 'That sounds very flexible. If I sign up today, can I pay the tuition fee in monthly instalments?' }
+            ],
+            vocabulario: [
+              { term: 'placement test', meaning: 'Prueba de nivel para asignar al estudiante al grupo adecuado.' },
+              { term: 'syllabus', meaning: 'Temario o programa oficial de un curso.' },
+              { term: 'cap (a group) at', meaning: 'Limitar el número máximo de plazas de un grupo.' },
+              { term: 'catch up', meaning: 'Ponerse al día tras haber faltado o quedarse atrás.' },
+              { term: 'make-up class', meaning: 'Clase de recuperación para compensar una ausencia.' },
+              { term: 'tuition fee / instalments', meaning: 'Matrícula o tasa académica / cuotas o pagos a plazos.' }
+            ]
+          }
+        ]
+      },
+      {
+        id: '29-lifelong-learning-reskilling',
+        titulo: 'Lifelong Learning & Reskilling',
+        categoria: 'Educación y Aprendizaje',
+        nivel: 'B2+ / C1',
+        voces: {
+          Recruiter: { lang: 'en-US', prefer: 'female' },
+          Professor: { lang: 'en-GB', prefer: 'male' }
+        },
+        capitulos: [
+          {
+            titulo: 'Lifelong Learning & Reskilling',
+            nivel: 'B2+ / C1',
+            escenario: 'Una directora de selección y un profesor universitario debaten en una mesa redonda sobre la reconversión profesional, el valor de los títulos tradicionales y la formación continua.',
+            lineas: [
+              { speaker: 'Recruiter', text: 'Five years ago, a four-year university degree was almost a non-negotiable filter for our technical roles. Today, we are shifting rapidly towards skills-based hiring.' },
+              { speaker: 'Professor', text: 'I understand why employers want immediate job readiness, yet I worry that dismissing traditional degrees overlooks critical thinking and foundational knowledge.' },
+              { speaker: 'Recruiter', text: 'We are not dismissing degrees altogether. Rather, we have realised that the half-life of technical skills is shrinking so fast that initial credentials quickly become outdated.' },
+              { speaker: 'Professor', text: 'That is a fair point. Universities are actually adapting by offering modular micro-credentials and executive fellowships designed specifically for mid-career reskilling.' },
+              { speaker: 'Recruiter', text: 'Those shorter programmes are far more appealing to hiring managers, especially when candidates can back them up with a tangible portfolio of real-world projects.' },
+              { speaker: 'Professor', text: 'Still, there is an elephant in the room: who should shoulder the financial burden of continuous reskilling—the individual worker, the employer, or the state?' },
+              { speaker: 'Recruiter', text: 'Forward-thinking companies are already subsidising internal mobility programmes. Retaining and upskilling an existing employee is almost always cheaper than recruiting from scratch.' },
+              { speaker: 'Professor', text: 'Provided the employee is given protected time during working hours to study. Expecting people to retrain exclusively on weekends leads straight to burnout.' },
+              { speaker: 'Recruiter', text: 'Completely agreed. Lifelong learning only works when it is embedded into the company culture rather than treated as an afterthought.' },
+              { speaker: 'Professor', text: 'In that case, higher education and industry have a clear mandate to collaborate instead of competing for relevance.' }
+            ],
+            vocabulario: [
+              { term: 'skills-based hiring', meaning: 'Contratación basada en competencias demostrables más que en títulos.' },
+              { term: 'half-life of skills', meaning: 'Vida útil o tiempo que tarda una habilidad en quedar obsoleta.' },
+              { term: 'micro-credentials', meaning: 'Microcredenciales o certificaciones cortas y especializadas.' },
+              { term: 'reskilling / upskilling', meaning: 'Reconversión profesional / actualización y mejora de competencias.' },
+              { term: 'shoulder the burden', meaning: 'Asumir el coste o la carga de algo.' },
+              { term: 'internal mobility', meaning: 'Movilidad interna para cambiar de puesto dentro de la misma empresa.' }
+            ]
+          }
+        ]
+      }
+    ];
+
+    // ================= ESTADO DE LA APLICACIÓN =================
     const state = {
-      catalogo: [],
+      catalogo: MOCK_BOOKS,
       libroActual: null,
-      carpetaActual: '',
       capIndex: 0,
       lineIndex: 0,
       rate: 1,
       playing: false,
-      mode: 'tts',
-      cues: [],
+      speechToken: 0,
+      speakTimer: null,
       voices: [],
       speakersOrder: [],
       voice1: localStorage.getItem('audioread_voice1') || 'AUTO',
@@ -541,23 +574,22 @@
       reader: document.getElementById('reader'),
       vocabPanel: document.getElementById('vocabPanel'),
       vocabList: document.getElementById('vocabList'),
+      restartBtn: document.getElementById('restartBtn'),
       playBtn: document.getElementById('playBtn'),
       prevBtn: document.getElementById('prevBtn'),
       nextBtn: document.getElementById('nextBtn'),
       blurBtn: document.getElementById('blurBtn'),
       mobileRefreshBtn: document.getElementById('mobileRefreshBtn'),
       mobileVoicesBtn: document.getElementById('mobileVoicesBtn'),
-      modeBadge: document.getElementById('modeBadge'),
       voiceControls: document.getElementById('voiceControls'),
       voice1Select: document.getElementById('voice1Select'),
       voice2Select: document.getElementById('voice2Select'),
       progressBar: document.getElementById('progressBar'),
       progressFill: document.getElementById('progressFill'),
-      timeLabel: document.getElementById('timeLabel'),
-      audio: document.getElementById('audioEl')
+      timeLabel: document.getElementById('timeLabel')
     };
 
-    // En escritorio, mantener voiceControls junto a blurBtn a la derecha del header
+    // En escritorio, colocar voiceControls junto a blurBtn a la derecha del header
     function syncHeaderLayout() {
       const actions = document.querySelector('.header-actions');
       const header = document.querySelector('header');
@@ -576,12 +608,8 @@
     syncHeaderLayout();
     window.addEventListener('resize', syncHeaderLayout);
 
-    // Botón de recarga exclusivo de móvil (fuerza recarga real)
-    el.mobileRefreshBtn.onclick = () => {
-      window.location.reload();
-    };
+    el.mobileRefreshBtn.onclick = () => window.location.reload();
 
-    // Navegación por pestañas en móvil
     function switchMobilePanel(panelName) {
       const map = {
         library: el.libraryPanel,
@@ -607,6 +635,7 @@
       el.mobileVoicesBtn.classList.toggle('active', isOpen);
     };
 
+    // ================= VOCES WEB SPEECH API =================
     function populateVoiceSelects() {
       const enVoices = state.voices
         .filter(v => v.lang && v.lang.toLowerCase().startsWith('en'))
@@ -640,12 +669,12 @@
     el.voice1Select.onchange = () => {
       state.voice1 = el.voice1Select.value;
       localStorage.setItem('audioread_voice1', state.voice1);
-      if (state.playing && state.mode === 'tts') speakCurrentLine();
+      if (state.playing) speakCurrentLine();
     };
     el.voice2Select.onchange = () => {
       state.voice2 = el.voice2Select.value;
       localStorage.setItem('audioread_voice2', state.voice2);
-      if (state.playing && state.mode === 'tts') speakCurrentLine();
+      if (state.playing) speakCurrentLine();
     };
 
     function pickVoice(speakerName) {
@@ -670,32 +699,7 @@
       return candidates.find(v => /sonia|libby|jenny|aria|samantha|female|hazel/i.test(v.name)) || candidates[0];
     }
 
-    function formatTime(sec) {
-      if (!isFinite(sec)) return '0:00';
-      const m = Math.floor(sec / 60);
-      const s = Math.floor(sec % 60).toString().padStart(2, '0');
-      return `${m}:${s}`;
-    }
-
-    function parseVTT(vttText) {
-      const blocks = vttText.replace(/\r/g, '').split(/\n\n+/);
-      const cues = [];
-      const toSec = t => {
-        const parts = t.split(':').map(Number);
-        return parts.length === 3 ? parts[0]*3600 + parts[1]*60 + parts[2] : parts[0]*60 + parts[1];
-      };
-      for (const b of blocks) {
-        const m = b.match(/(\d{2}:\d{2}:\d{2}\.\d{3}|\d{2}:\d{2}\.\d{3})\s+-->\s+(\d{2}:\d{2}:\d{2}\.\d{3}|\d{2}:\d{2}\.\d{3})/);
-        if (m) {
-          const lines = b.split('\n');
-          const idx = lines.findIndex(l => l.includes('-->'));
-          const text = lines.slice(idx + 1).join(' ').trim();
-          cues.push({ start: toSec(m[1]), end: toSec(m[2]), text });
-        }
-      }
-      return cues;
-    }
-
+    // ================= BIBLIOTECA Y RENDERIZADO =================
     function populateFilters() {
       const cats = [...new Set(state.catalogo.map(b => b.categoria).filter(Boolean))];
       const levels = [...new Set(state.catalogo.map(b => b.nivel).filter(Boolean))];
@@ -704,25 +708,6 @@
         cats.map(c => `<option value="${c}">${c}</option>`).join('');
       el.levelFilter.innerHTML = '<option value="ALL">Todos los niveles</option>' +
         levels.map(l => `<option value="${l}">${l}</option>`).join('');
-    }
-
-    async function init() {
-      try {
-        const res = await fetch(`catalogo.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
-        state.catalogo = data.libros || [];
-        populateFilters();
-        renderBooks();
-        if (state.catalogo.length) {
-          const saved = JSON.parse(localStorage.getItem('audioread_pos') || 'null');
-          const first = (saved && state.catalogo.find(b => b.id === saved.bookId)) || state.catalogo[0];
-          await selectBook(first, saved && saved.bookId === first.id ? saved.capIndex : 0, false);
-        }
-      } catch (err) {
-        el.modeBadge.textContent = 'Error de carga';
-        el.reader.innerHTML = `<div class="empty-state">No se pudo cargar <code>catalogo.json</code> (${err.message}). Comprueba que el archivo está en la raíz del repositorio.</div>`;
-      }
     }
 
     function renderBooks() {
@@ -758,22 +743,18 @@
     el.catFilter.onchange = renderBooks;
     el.levelFilter.onchange = renderBooks;
 
-    async function selectBook(bookEntry, capIndex = 0, switchToReader = false) {
+    function selectBook(book, capIndex = 0, switchToReader = false) {
       stopPlayback();
-      state.carpetaActual = bookEntry.carpeta;
-      const res = await fetch(`${bookEntry.carpeta}/libro.json?t=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) throw new Error(`No se encontró ${bookEntry.carpeta}/libro.json (HTTP ${res.status})`);
-      state.libroActual = await res.json();
+      state.libroActual = book;
       renderBooks();
-      await selectChapter(capIndex, switchToReader && state.libroActual.capitulos.length <= 1);
+      selectChapter(capIndex, switchToReader && book.capitulos.length <= 1);
     }
 
-    async function selectChapter(index, switchToReader = false) {
+    function selectChapter(index, switchToReader = false) {
       stopPlayback();
       state.capIndex = index;
       state.lineIndex = 0;
       const cap = state.libroActual.capitulos[index];
-      localStorage.setItem('audioread_pos', JSON.stringify({ bookId: state.libroActual.id, capIndex: index }));
 
       el.chapterList.innerHTML = '';
       state.libroActual.capitulos.forEach((c, i) => {
@@ -783,30 +764,6 @@
         div.onclick = () => selectChapter(i, true);
         el.chapterList.appendChild(div);
       });
-
-      state.cues = [];
-      if (cap.audio) {
-        state.mode = 'mp3';
-        el.audio.src = `${state.carpetaActual}/${cap.audio}`;
-        el.audio.playbackRate = state.rate;
-        if (cap.vtt) {
-          try {
-            const vttRes = await fetch(`${state.carpetaActual}/${cap.vtt}`);
-            if (vttRes.ok) state.cues = parseVTT(await vttRes.text());
-          } catch {}
-        }
-        el.modeBadge.textContent = 'Modo Audio MP3';
-        el.modeBadge.className = 'badge-mode mp3';
-        el.voiceControls.classList.add('hidden');
-        el.mobileVoicesBtn.style.display = 'none';
-      } else {
-        state.mode = 'tts';
-        el.audio.removeAttribute('src');
-        el.modeBadge.textContent = 'Modo Voz Navegador';
-        el.modeBadge.className = 'badge-mode';
-        el.voiceControls.classList.remove('hidden');
-        el.mobileVoicesBtn.style.display = '';
-      }
 
       let html = `<div class="chapter-header"><h1>${cap.titulo}</h1><p>${cap.escenario || ''}</p></div>`;
       const speakersSeen = [];
@@ -840,6 +797,7 @@
       }
     }
 
+    // ================= REPRODUCCIÓN Y CONTROLES =================
     function highlightLine(idx, scroll = true) {
       state.lineIndex = idx;
       const cards = el.reader.querySelectorAll('.line-card');
@@ -853,16 +811,9 @@
     function updateProgress() {
       const cap = state.libroActual && state.libroActual.capitulos[state.capIndex];
       if (!cap) return;
-      if (state.mode === 'mp3') {
-        const cur = el.audio.currentTime || 0;
-        const dur = el.audio.duration || 0;
-        el.progressFill.style.width = dur ? `${(cur / dur) * 100}%` : '0%';
-        el.timeLabel.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
-      } else {
-        const total = cap.lineas.length;
-        el.progressFill.style.width = total ? `${((state.lineIndex + 1) / total) * 100}%` : '0%';
-        el.timeLabel.textContent = `Frase ${state.lineIndex + 1} / ${total}`;
-      }
+      const total = cap.lineas.length;
+      el.progressFill.style.width = total ? `${((state.lineIndex + 1) / total) * 100}%` : '0%';
+      el.timeLabel.textContent = `Frase ${state.lineIndex + 1} / ${total}`;
     }
 
     function speakCurrentLine() {
@@ -873,40 +824,43 @@
       }
       const line = cap.lineas[state.lineIndex];
       highlightLine(state.lineIndex, true);
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(line.text);
-      const voice = pickVoice(line.speaker);
-      if (voice) utter.voice = voice;
-      utter.lang = (voice && voice.lang) || 'en-GB';
-      utter.rate = state.rate;
-      utter.onend = () => {
-        if (!state.playing) return;
-        if (state.lineIndex + 1 < cap.lineas.length) {
-          state.lineIndex++;
-          speakCurrentLine();
-        } else {
-          stopPlayback();
-        }
-      };
-      window.speechSynthesis.speak(utter);
+      if (window.speechSynthesis) {
+        const token = ++state.speechToken;
+        clearTimeout(state.speakTimer);
+        window.speechSynthesis.cancel();
+        state.speakTimer = setTimeout(() => {
+          if (token !== state.speechToken || !state.playing) return;
+          const utter = new SpeechSynthesisUtterance(line.text);
+          const voice = pickVoice(line.speaker);
+          if (voice) utter.voice = voice;
+          utter.lang = (voice && voice.lang) || 'en-GB';
+          utter.rate = state.rate;
+          utter.onend = () => {
+            if (token !== state.speechToken || !state.playing) return;
+            if (state.lineIndex + 1 < cap.lineas.length) {
+              state.lineIndex++;
+              speakCurrentLine();
+            } else {
+              stopPlayback();
+            }
+          };
+          window.speechSynthesis.speak(utter);
+        }, 55);
+      }
     }
 
     function startPlayback() {
       state.playing = true;
       el.playBtn.textContent = '⏸ Pausar';
-      if (state.mode === 'mp3') {
-        el.audio.playbackRate = state.rate;
-        el.audio.play();
-      } else {
-        speakCurrentLine();
-      }
+      speakCurrentLine();
     }
 
     function stopPlayback() {
       state.playing = false;
+      state.speechToken++;
+      clearTimeout(state.speakTimer);
       el.playBtn.textContent = '▶ Reproducir';
       if (window.speechSynthesis) window.speechSynthesis.cancel();
-      el.audio.pause();
     }
 
     function togglePlayback() {
@@ -919,25 +873,29 @@
       if (!cap) return;
       idx = Math.max(0, Math.min(idx, cap.lineas.length - 1));
       highlightLine(idx, true);
-      if (state.mode === 'mp3') {
-        if (state.cues[idx]) el.audio.currentTime = state.cues[idx].start;
-        if (!state.playing) startPlayback();
-      } else {
-        state.playing = true;
-        el.playBtn.textContent = '⏸ Pausar';
-        speakCurrentLine();
-      }
+      state.playing = true;
+      el.playBtn.textContent = '⏸ Pausar';
+      speakCurrentLine();
     }
 
+    function restartBook() {
+      if (!state.libroActual) return;
+      if (window.innerWidth <= 900) {
+        switchMobilePanel('reader');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        el.reader.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      highlightLine(0, false);
+      state.playing = true;
+      el.playBtn.textContent = '⏸ Pausar';
+      speakCurrentLine();
+    }
+
+    el.restartBtn.onclick = restartBook;
     el.playBtn.onclick = togglePlayback;
-    el.prevBtn.onclick = () => {
-      if (state.mode === 'mp3') el.audio.currentTime = Math.max(0, el.audio.currentTime - 5);
-      else jumpToLine(state.lineIndex - 1);
-    };
-    el.nextBtn.onclick = () => {
-      if (state.mode === 'mp3') el.audio.currentTime = Math.min(el.audio.duration || 0, el.audio.currentTime + 5);
-      else jumpToLine(state.lineIndex + 1);
-    };
+    el.prevBtn.onclick = () => jumpToLine(state.lineIndex - 1);
+    el.nextBtn.onclick = () => jumpToLine(state.lineIndex + 1);
     el.blurBtn.onclick = () => {
       document.body.classList.toggle('blur-mode');
       el.blurBtn.classList.toggle('active');
@@ -947,41 +905,31 @@
       btn.onclick = () => {
         state.rate = Number(btn.dataset.rate);
         document.querySelectorAll('.speed-btn').forEach(b => b.classList.toggle('active', b === btn));
-        if (state.mode === 'mp3') el.audio.playbackRate = state.rate;
-        else if (state.playing) speakCurrentLine();
+        if (state.playing) speakCurrentLine();
       };
     });
 
     el.progressBar.onclick = (e) => {
+      if (!state.libroActual) return;
       const rect = el.progressBar.getBoundingClientRect();
-      const ratio = (e.clientX - rect.left) / rect.width;
-      if (state.mode === 'mp3' && el.audio.duration) {
-        el.audio.currentTime = ratio * el.audio.duration;
-      } else if (state.libroActual) {
-        const total = state.libroActual.capitulos[state.capIndex].lineas.length;
-        jumpToLine(Math.floor(ratio * total));
-      }
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const total = state.libroActual.capitulos[state.capIndex].lineas.length;
+      jumpToLine(Math.min(total - 1, Math.floor(ratio * total)));
     };
-
-    el.audio.ontimeupdate = () => {
-      updateProgress();
-      if (state.cues.length) {
-        const t = el.audio.currentTime;
-        const idx = state.cues.findIndex(c => t >= c.start && t <= c.end);
-        if (idx !== -1 && idx !== state.lineIndex) highlightLine(idx, true);
-      }
-    };
-    el.audio.onended = stopPlayback;
 
     document.addEventListener('keydown', (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
       if (e.code === 'Space') { e.preventDefault(); togglePlayback(); }
       else if (e.code === 'ArrowLeft') el.prevBtn.click();
       else if (e.code === 'ArrowRight') el.nextBtn.click();
+      else if (e.key.toLowerCase() === 'r') restartBook();
       else if (e.key.toLowerCase() === 'b') el.blurBtn.click();
     });
 
-    init();
+    // Inicialización inmediata con datos integrados
+    populateFilters();
+    renderBooks();
+    selectBook(state.catalogo[0], 0, false);
   </script>
 </body>
 </html>
