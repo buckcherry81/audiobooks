@@ -229,6 +229,26 @@
       "idioma": "en-GB",
       "carpeta": "libros/23-urban-sustainability",
       "color": "#d97706"
+    },
+    {
+      "id": "24-family-gathering",
+      "titulo": "The Family Gathering",
+      "subtitulo": "Organising Dinner, Quirks & Family Dynamics",
+      "categoria": "Familia, Relaciones y Personalidad",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/24-family-gathering",
+      "color": "#2563eb"
+    },
+    {
+      "id": "25-setting-healthy-boundaries",
+      "titulo": "Setting Healthy Boundaries",
+      "subtitulo": "Navigating Personal Limits & Conflict",
+      "categoria": "Familia, Relaciones y Personalidad",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/25-setting-healthy-boundaries",
+      "color": "#d97706"
     }
   ]
 }

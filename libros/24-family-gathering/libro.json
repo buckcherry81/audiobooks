@@ -1,0 +1,148 @@
+{
+  "id": "24-family-gathering",
+  "titulo": "The Family Gathering",
+  "nivel": "B1+ / B2",
+  "descripcion": "Dos hermanos organizan la cena de aniversario de sus padres: repasan la lista de invitados, comentan el carácter y las manías de varios parientes y diseñan el reparto de sitios para evitar roces en la mesa.",
+  "voces": {
+    "Hannah": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Sam": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Planning the Seating Chart",
+      "nivel": "B1+ / B2",
+      "escenario": "Sábado por la tarde en la cocina de Hannah. Ella y su hermano Sam ultiman los preparativos de la cena sorpresa por el 40 aniversario de sus padres mientras intentan cuadrar quién se sienta con quién.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Hannah",
+          "text": "Okay, Sam, grab a pen—we need to sort out the seating plan for Mum and Dad's anniversary dinner before tonight. Including us, we've got fourteen people coming."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Fourteen? That's basically the whole extended family! Has Uncle Peter actually confirmed he's coming, or is he going to turn up unannounced as usual?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "He confirmed yesterday, surprisingly! Though you know what he's like—he's super outgoing and loves being the centre of attention, which is great until he starts talking over everyone else."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Ha, tell me about it. Whatever we do, we definitely shouldn't sit him next to Aunt Carol. She's really stubborn about politics, and last Christmas they ended up arguing before the starter was even cleared away."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Good point! Let's put Uncle Peter at the far end of the table near Cousin Leo. Leo is so easy-going and patient that he just smiles and nods through Peter's endless stories."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Smart move. What about Grandma? She's been a bit sensitive about her hearing lately, so we shouldn't put her right next to the kitchen door where it's noisy."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Definitely not. Let's seat Grandma right beside Mum and Dad in the middle of the table so she feels included and can follow the conversation easily."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That's really thoughtful. Oh, and is Leo bringing his new girlfriend, Maya? I haven't met her yet—what's she like?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I met her for coffee last week and she's lovely! A bit shy at first, quite reserved compared to our loud family, but once she warms up she has a brilliant sense of humour. We should sit her next to you so you can make her feel welcome."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Happy to! I remember how overwhelming our family dinners felt the first time my partner came over. Everyone talks at once and interrupts each other."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Speaking of which, how is Dad handling the fact that we're hosting at my place instead of his? You know how fussy he can be about how the roast is cooked."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Honestly, I think he's secretly relieved he doesn't have to do the washing-up! Though I wouldn't be surprised if he sneaks into the kitchen to check the oven temperature twice."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "If he does, I'm handing him a glass of wine and gently steering him back to the sofa. By the way, did you remind Cousin Chloe that we're eating at seven sharp? She's notoriously unreliable with time."
+        },
+        {
+          "speaker": "Sam",
+          "text": "I learned my lesson years ago—I told her dinner starts at six-thirty! That way she'll probably walk through the door right on time at seven."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Genius! You really know how to handle this family. Let's double-check the seating chart one last time, and then I'll start laying the table."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Looks solid to me—zero potential arguments in sight. Now let's just hope Uncle Peter doesn't decide to swap name cards when nobody's looking!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Extended family",
+          "meaning": "Familia extensa (tíos, primos, abuelos, etc.)."
+        },
+        {
+          "term": "Turn up unannounced",
+          "meaning": "Presentarse sin avisar."
+        },
+        {
+          "term": "Outgoing",
+          "meaning": "Extrovertido / sociable."
+        },
+        {
+          "term": "Talk over [someone]",
+          "meaning": "Hablar por encima de alguien / interrumpir pisándole la palabra."
+        },
+        {
+          "term": "Stubborn",
+          "meaning": "Cabezota / terco."
+        },
+        {
+          "term": "Easy-going",
+          "meaning": "De trato fácil / tranquilo y flexible."
+        },
+        {
+          "term": "Thoughtful",
+          "meaning": "Atento / considerado con los demás."
+        },
+        {
+          "term": "Reserved",
+          "meaning": "Reservado / discreto."
+        },
+        {
+          "term": "Warm up [to someone/a situation]",
+          "meaning": "Entrar en confianza / soltarse."
+        },
+        {
+          "term": "Fussy",
+          "meaning": "Quisquilloso / exigente con los detalles."
+        },
+        {
+          "term": "Seven sharp",
+          "meaning": "A las siete en punto."
+        },
+        {
+          "term": "Notoriously unreliable",
+          "meaning": "Con fama de ser poco puntual o poco fiable."
+        },
+        {
+          "term": "Lay the table",
+          "meaning": "Poner la mesa."
+        }
+      ]
+    }
+  ]
+}

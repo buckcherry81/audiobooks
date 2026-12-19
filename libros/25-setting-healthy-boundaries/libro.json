@@ -1,0 +1,144 @@
+{
+  "id": "25-setting-healthy-boundaries",
+  "titulo": "Setting Healthy Boundaries",
+  "nivel": "B2+ / C1",
+  "descripcion": "Dos amigos íntimos mantienen una conversación honesta sobre cómo poner límites sanos con familiares y personas cercanas sin dejarse llevar por la culpa ni romper el vínculo emocional.",
+  "voces": {
+    "Nadia": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Chris": {
+      "lang": "en-US",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Drawing the Line",
+      "nivel": "B2+ / C1",
+      "escenario": "Un paseo tranquilo por el parque un domingo por la mañana. Chris le cuenta a Nadia que se siente emocionalmente agotado porque su hermano mayor siempre recurre a él para resolverle cualquier crisis, y ambos reflexionan sobre cómo poner límites.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Nadia",
+          "text": "You've seemed a bit preoccupied all morning, Chris. Everything alright, or has work been piling up again?"
+        },
+        {
+          "speaker": "Chris",
+          "text": "Work's actually fine for once—it's my brother, Ben. He called me at eleven last night in a panic asking to borrow money for his car repair, after ignoring my advice all month to set aside an emergency fund. I ended up transferring it, and now I'm kicking myself."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Ah, I'm sorry. This isn't the first time he's leaned on you at the eleventh hour, is it?"
+        },
+        {
+          "speaker": "Chris",
+          "text": "Not even close—it's become a recurring pattern over the past three years. Whenever he hits a rough patch, he expects me to drop everything and bail him out. And the worst part is, if I hesitate for even a second, he gets defensive and makes me feel like I'm being cold or selfish."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "That's classic guilt-tripping, Chris, even if he isn't doing it maliciously. When people get used to you having zero boundaries, the moment you try to establish one, it feels like a rejection to them."
+        },
+        {
+          "speaker": "Chris",
+          "text": "That's exactly what stops me from saying no. I genuinely love my brother, and I don't want to estrange myself from him or turn every phone call into a confrontation. I just feel like I'm walking on eggshells all the time."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I completely get that—I used to be a chronic people-pleaser with my mum until I burned out. What finally clicked for me was realising that avoiding short-term awkwardness only breeds long-term resentment. If you keep bailing him out while silently fuming, that's actually far worse for your relationship than one honest conversation."
+        },
+        {
+          "speaker": "Chris",
+          "text": "Oof, that hits close to home. I already catch myself dreading his name popping up on my phone screen, which I hate. So how did you actually bring it up with your mum without it blowing up into a huge row?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Timing was everything. Don't try to set a boundary in the middle of a crisis when emotions are running high. Bring it up calmly over coffee when things are neutral. And frame it around what you can and cannot do, rather than lecturing him on what he's doing wrong."
+        },
+        {
+          "speaker": "Chris",
+          "text": "So instead of saying 'you're irresponsible with money,' something more like 'I care about you a lot, and I'm always happy to talk things through, but going forward I'm not in a position to lend money'?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Spot on! Keep it warm, clear, and non-negotiable—and resist the urge to over-explain or justify yourself. The more excuses you give, the more room you leave for someone to poke holes in your reasoning."
+        },
+        {
+          "speaker": "Chris",
+          "text": "And what if he still sulks or gives me the silent treatment for a couple of weeks?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Then you let him be disappointed. A healthy boundary isn't about controlling how the other person reacts; it's about deciding what behaviour you're willing to absorb. Usually, once the initial friction settles, people adapt and actually respect you more for being consistent."
+        },
+        {
+          "speaker": "Chris",
+          "text": "You're right—and honestly, I'm not doing him any favours by acting as his permanent safety net. I'll invite him for lunch next week when things have cooled off and have that talk properly. Thanks for being a sounding board, Nadia."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Anytime, Chris. You've got this—and let me know how it goes."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Kick oneself",
+          "meaning": "Arrepentirse muchísimo / darse de cabezazos por haber hecho algo."
+        },
+        {
+          "term": "At the eleventh hour",
+          "meaning": "En el último momento / sobre la bocina."
+        },
+        {
+          "term": "Hit a rough patch",
+          "meaning": "Pasar por una mala racha."
+        },
+        {
+          "term": "Bail [someone] out",
+          "meaning": "Sacar a alguien de un apuro (especialmente económico)."
+        },
+        {
+          "term": "Guilt-tripping",
+          "meaning": "Chantaje emocional / hacer sentir culpable a alguien."
+        },
+        {
+          "term": "Walk on eggshells",
+          "meaning": "Andar con pies de plomo (por miedo a provocar una mala reacción)."
+        },
+        {
+          "term": "People-pleaser",
+          "meaning": "Persona complaciente que no sabe decir que no."
+        },
+        {
+          "term": "Breed resentment",
+          "meaning": "Generar o alimentar resentimiento."
+        },
+        {
+          "term": "Hit close to home",
+          "meaning": "Dar en el clavo / tocar una fibra sensible o muy personal."
+        },
+        {
+          "term": "Blow up into a row",
+          "meaning": "Estallar y convertirse en una gran discusión."
+        },
+        {
+          "term": "Poke holes in [reasoning]",
+          "meaning": "Buscarle fisuras o rebatir un argumento."
+        },
+        {
+          "term": "Silent treatment",
+          "meaning": "Ley del hielo / dejar de hablar a alguien como castigo."
+        },
+        {
+          "term": "Sounding board",
+          "meaning": "Persona de confianza con la que contrastar ideas o desahogarse."
+        }
+      ]
+    }
+  ]
+}
