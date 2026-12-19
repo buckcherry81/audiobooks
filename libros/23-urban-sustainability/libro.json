@@ -1,0 +1,136 @@
+{
+  "id": "23-urban-sustainability",
+  "titulo": "Urban Sustainability",
+  "nivel": "B2+ / C1",
+  "descripcion": "Entrevista en un pódcast de actualidad con una arquitecta y urbanista sobre el futuro de las ciudades mediterráneas: gestión de la escasez de agua, transición a renovables y el equilibrio entre crecimiento económico y sostenibilidad.",
+  "voces": {
+    "Host": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    },
+    "Architect": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Designing Resilient Cities",
+      "nivel": "B2+ / C1",
+      "escenario": "Estudio de grabación de un pódcast sobre economía y medio ambiente. El presentador entrevista a Elena Vance, urbanista especializada en adaptación climática en el sur de Europa.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Host",
+          "text": "Welcome back to Future Cities. Today I'm joined by urban planner Elena Vance to tackle a tension that every municipal government is grappling with: how do we keep cities economically vibrant while adapting them to a hotter, drier climate? Elena, thanks for coming on the show."
+        },
+        {
+          "speaker": "Architect",
+          "text": "Thanks for having me, Owen. It's the defining question of modern urban planning—and frankly, we're well past the point where sustainability can be treated as a cosmetic add-on."
+        },
+        {
+          "speaker": "Host",
+          "text": "Let's start with the most pressing resource across southern Europe right now: water. Prolonged droughts have left reservoirs at historic lows in several regions. What can cities actually do beyond asking residents to take shorter showers?"
+        },
+        {
+          "speaker": "Architect",
+          "text": "Individual habits matter, of course, but the biggest wins are structural. In many European cities, ageing distribution networks lose twenty to thirty percent of treated water purely through underground leaks. Upgrading pipes with real-time pressure sensors pays for itself remarkably fast. Alongside that, we need to redesign urban surfaces as 'sponge cities'—using permeable pavements and bioswales so that when heavy downpours do hit, rainwater is captured and filtered back into aquifers rather than overwhelming storm drains."
+        },
+        {
+          "speaker": "Host",
+          "text": "That's a fascinating shift in mindset—treating stormwater as an asset rather than a nuisance. Now, what about energy? Solar adoption has surged, yet critics point out that the electricity grid struggles with intermittency and bottlenecks."
+        },
+        {
+          "speaker": "Architect",
+          "text": "They're right to flag that. Generating clean electricity on rooftops is only half the equation; the real bottleneck is storage and distribution. Forward-thinking municipalities are now piloting local energy communities, where public buildings like schools and sports centres share rooftop solar and neighbourhood-scale battery storage with surrounding flats. That takes enormous strain off the central grid during peak summer cooling demand."
+        },
+        {
+          "speaker": "Host",
+          "text": "Still, whenever city councils propose ambitious green retrofits—whether it's mandating building insulation or pedestrianising commercial districts—local business associations often push back, warning that compliance costs will stifle growth and drive away investment."
+        },
+        {
+          "speaker": "Architect",
+          "text": "That friction is completely predictable, and planners sometimes make it worse by rolling out regulations without adequate transition support. However, framing sustainability as the enemy of economic growth is a false dichotomy. Take pedestrianisation: time and again, retail footfall and hospitality revenue actually rise once streets become quieter, shaded, and pleasant to linger in. As for building retrofits, the upfront capital cost is real, which is why targeted subsidies and low-interest green loans are essential so smaller landlords aren't priced out."
+        },
+        {
+          "speaker": "Host",
+          "text": "Speaking of being priced out, there's also the risk of 'green gentrification'—where revitalising a neighbourhood with parks and clean transit sends rents skyrocketing and displaces long-standing residents."
+        },
+        {
+          "speaker": "Architect",
+          "text": "Spot on, and that's where environmental policy has to go hand in hand with housing policy. If we only invest in green infrastructure in wealthy districts—or fail to protect affordable housing stock when upgrading working-class areas—we end up deepening inequality under a green banner. True urban resilience means making sure the people most vulnerable to extreme heat and energy poverty are the first to benefit from the transition."
+        },
+        {
+          "speaker": "Host",
+          "text": "That's a powerful note to end on. Elena Vance, thank you for such a clear-eyed breakdown of what it takes to build cities that can actually weather the next fifty years."
+        },
+        {
+          "speaker": "Architect",
+          "text": "My pleasure, Owen—thanks for a great conversation."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Grapple with",
+          "meaning": "Lidiar con / enfrentarse a un problema complejo."
+        },
+        {
+          "term": "Prolonged drought",
+          "meaning": "Sequía prolongada."
+        },
+        {
+          "term": "Reservoir",
+          "meaning": "Embalse / pantano."
+        },
+        {
+          "term": "Pay for itself",
+          "meaning": "Amortizarse solo / resultar rentable por sí mismo."
+        },
+        {
+          "term": "Downpour",
+          "meaning": "Aguacero / lluvia torrencial."
+        },
+        {
+          "term": "Storm drains",
+          "meaning": "Alcantarillado pluvial / desagües de lluvia."
+        },
+        {
+          "term": "Bottleneck",
+          "meaning": "Cuello de botella / punto de atasco."
+        },
+        {
+          "term": "Take strain off",
+          "meaning": "Aliviar la carga o presión sobre (por ejemplo, la red eléctrica)."
+        },
+        {
+          "term": "Retrofit",
+          "meaning": "Rehabilitación o modernización energética de edificios existentes."
+        },
+        {
+          "term": "Stifle growth",
+          "meaning": "Frenar o asfixiar el crecimiento económico."
+        },
+        {
+          "term": "False dichotomy",
+          "meaning": "Falsa dicotomía (plantear dos opciones como excluyentes cuando no lo son)."
+        },
+        {
+          "term": "Retail footfall",
+          "meaning": "Afluencia de clientes a pie en comercios."
+        },
+        {
+          "term": "Upfront capital cost",
+          "meaning": "Coste inicial de inversión."
+        },
+        {
+          "term": "Priced out",
+          "meaning": "Expulsado del mercado por no poder asumir los precios."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "22-green-commute",
+  "titulo": "The Green Commute",
+  "nivel": "B1+ / B2",
+  "descripcion": "Dos compañeros charlan durante la pausa del café sobre cómo las zonas de bajas emisiones, los carriles bici y las olas de calor cada vez más frecuentes están cambiando su forma de moverse por la ciudad.",
+  "voces": {
+    "Emma": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Lucas": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Leaving the Car Behind",
+      "nivel": "B1+ / B2",
+      "escenario": "Pausa de media mañana en la oficina durante una semana de calor inusual en junio. Emma llega en bicicleta eléctrica y comenta con Lucas los cambios en el tráfico y el transporte público de la ciudad.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Lucas",
+          "text": "Wait—is that a bike helmet on your desk? Don't tell me you actually cycled in this morning in this heat!"
+        },
+        {
+          "speaker": "Emma",
+          "text": "I did, and honestly, it wasn't bad at all! I switched to an electric bike last month, so I barely break a sweat on the hills, and I left early before the sun got too fierce."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Fair play to you. I'm still stuck driving in from the suburbs, and between the roadworks and the new low-emission zone rules, my commute is turning into a nightmare."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Oh, right—did the council expand the low-emission zone to the ring road this week?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Yeah, starting Monday. My older diesel car doesn't meet the new standards anymore, so I have to park at the edge of town and catch a shuttle bus for the last twenty minutes. I'm thinking about just getting a monthly rail pass instead."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Honestly, I'd give the train a try. Even though the commuter line gets crowded at rush hour, at least you can read or listen to a podcast instead of sitting in bumper-to-bumper traffic."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "True, and parking downtown costs a small fortune now anyway. Have you noticed how much quieter the main avenue feels since they cut two car lanes and put in that wide cycle path?"
+        },
+        {
+          "speaker": "Emma",
+          "text": "Definitely! Not only is it quieter, the air actually feels cleaner when you're walking out at lunchtime. Before they restricted traffic, you could practically taste the exhaust fumes on hot days."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Speaking of hot days, isn't thirty-six degrees a bit extreme for mid-June? We used to get weather like this in late July or August, not in spring."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Tell me about it. My flat faces west, so by five in the afternoon it turns into an oven. I've started lowering the blinds before I leave for work and opening all the windows at night to cool the place down."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Smart move. I read that the city is planting two thousand new shade trees along the main shopping streets this autumn to reduce the urban heat island effect."
+        },
+        {
+          "speaker": "Emma",
+          "text": "It's about time! Wide concrete squares with zero shade are unbearable during a heatwave. If they add more green spaces and drinking fountains, getting around on foot or by bike will be way more pleasant."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Yeah, I have to admit I was sceptical about all the traffic restrictions at first, mostly because I worried it would just push congestion into the outer neighbourhoods. But seeing how nice the centre is becoming, I'm starting to come round."
+        },
+        {
+          "speaker": "Emma",
+          "text": "If you want, we can check the commuter train timetable together after lunch—and if you ever fancy testing an e-bike, the city's bike-share scheme lets you try one for a couple of euros."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "You know what? I might actually do that this Friday. Anything beats paying fifteen euros a day to sit in a traffic jam!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Break a sweat",
+          "meaning": "Sudar la gota gorda / hacer un esfuerzo físico notable."
+        },
+        {
+          "term": "Low-emission zone",
+          "meaning": "Zona de bajas emisiones (ZBE)."
+        },
+        {
+          "term": "Ring road",
+          "meaning": "Carretera de circunvalación."
+        },
+        {
+          "term": "Shuttle bus",
+          "meaning": "Autobús lanzadera."
+        },
+        {
+          "term": "Rush hour",
+          "meaning": "Hora punta."
+        },
+        {
+          "term": "Bumper-to-bumper traffic",
+          "meaning": "Tráfico denso / atasco parachoques con parachoques."
+        },
+        {
+          "term": "Exhaust fumes",
+          "meaning": "Gases de escape (de los vehículos)."
+        },
+        {
+          "term": "Lower the blinds",
+          "meaning": "Bajar las persianas."
+        },
+        {
+          "term": "Urban heat island effect",
+          "meaning": "Efecto isla de calor urbana."
+        },
+        {
+          "term": "Heatwave",
+          "meaning": "Ola de calor."
+        },
+        {
+          "term": "Come round",
+          "meaning": "Cambiar de opinión / acabar convenciéndose."
+        },
+        {
+          "term": "Bike-share scheme",
+          "meaning": "Sistema público de bicicletas compartidas."
+        }
+      ]
+    }
+  ]
+}

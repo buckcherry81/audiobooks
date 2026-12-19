@@ -209,6 +209,26 @@
       "idioma": "en-GB",
       "carpeta": "libros/21-cybersecurity-incident",
       "color": "#d97706"
+    },
+    {
+      "id": "22-green-commute",
+      "titulo": "The Green Commute",
+      "subtitulo": "Low-Emission Zones, Transit & Heatwaves",
+      "categoria": "Naturaleza, clima y ciudad",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/22-green-commute",
+      "color": "#2563eb"
+    },
+    {
+      "id": "23-urban-sustainability",
+      "titulo": "Urban Sustainability",
+      "subtitulo": "Water Scarcity, Renewables & City Growth",
+      "categoria": "Naturaleza, clima y ciudad",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/23-urban-sustainability",
+      "color": "#d97706"
     }
   ]
 }
