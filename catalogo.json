@@ -109,6 +109,26 @@
       "idioma": "en-GB",
       "carpeta": "libros/11-lease-negotiation",
       "color": "#d97706"
+    },
+    {
+      "id": "12-catching-up-over-coffee",
+      "titulo": "Catching Up Over Coffee",
+      "subtitulo": "Reconnecting, Work Updates & Weekend Plans",
+      "categoria": "Charla informal y Socializar",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/12-catching-up-over-coffee",
+      "color": "#2563eb"
+    },
+    {
+      "id": "13-networking-mixer",
+      "titulo": "The Networking Mixer",
+      "subtitulo": "Breaking the Ice & Building Rapport",
+      "categoria": "Charla informal y Socializar",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/13-networking-mixer",
+      "color": "#d97706"
     }
   ]
 }

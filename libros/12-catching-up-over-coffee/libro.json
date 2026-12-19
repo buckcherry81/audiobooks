@@ -1,0 +1,164 @@
+{
+  "id": "12-catching-up-over-coffee",
+  "titulo": "Catching Up Over Coffee",
+  "nivel": "B1+ / B2",
+  "descripcion": "Dos antiguos compañeros de trabajo coinciden en una cafetería tras más de un año sin verse y se ponen al día sobre cambios laborales, viajes recientes y planes para el fin de semana.",
+  "voces": {
+    "Laura": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Mark": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Long Time No See",
+      "nivel": "B1+ / B2",
+      "escenario": "Sábado por la mañana en una cafetería del centro. Laura y Mark, que trabajaron juntos hace dos años, se encuentran por casualidad en la cola y deciden sentarse a charlar.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Laura",
+          "text": "Mark? Mark Evans! I can't believe it—what are you doing in this part of town?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Laura! No way! It must be over a year since we last bumped into each other. How have you been?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "I'm doing really well, thanks! Are you in a rush, or do you have time to grab a table and catch up properly?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "I've got plenty of time—I was just about to sit down with a flat white and read the news anyway. Let's grab that table by the window."
+        },
+        {
+          "speaker": "Laura",
+          "text": "Perfect. So, tell me everything! Are you still at the logistics company, or did you end up making that move you were thinking about?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "I actually left about six months ago. To be honest, the daily commute was starting to wear me out, and I wanted something with a bit more flexibility. I'm working for a smaller tech firm now, and I get to work from home three days a week."
+        },
+        {
+          "speaker": "Laura",
+          "text": "Oh, good for you! That sounds like a massive upgrade. How are you getting on with the new team?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Really well, actually. Everyone's pretty laid-back, and the workload is much more manageable. What about you? Still leading the marketing projects at your old place?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "Yes, still there, though my role has changed quite a bit. I moved over to the international accounts side in the spring, which means a bit more travel, but I'm really enjoying the variety."
+        },
+        {
+          "speaker": "Mark",
+          "text": "That sounds exciting! Have you been anywhere interesting lately, either for work or on holiday?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "For work it's mostly been quick trips to Amsterdam and Milan—hotel, office, airport, you know how it goes. But last month I finally took two weeks off and went to Portugal with my sister. We rented a car and drove down the coast from Porto to Lisbon."
+        },
+        {
+          "speaker": "Mark",
+          "text": "I'm jealous! I've been meaning to visit Porto for ages. Was the weather on your side?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "Mostly sunny, just a bit windy by the sea, and the food was unbelievable. What about you—any trips lined up for this year?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Nothing booked yet, though I'm hoping to take a long weekend in Scotland next month to do some hiking. Speaking of which, do you still keep in touch with anyone from our old office?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "I still see Sarah every few weeks for dinner, and I occasionally text David, though he moved to Manchester last autumn. Sarah was actually asking about you the other day!"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Really? Say hi to her from me next time you see her. In fact, we should all get together for drinks one evening—it'd be great to have a mini reunion."
+        },
+        {
+          "speaker": "Laura",
+          "text": "I'd love that! Let's definitely make it happen. Are you up to anything fun for the rest of the weekend?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Nothing too crazy. I'm meeting my brother later to watch the football, and tomorrow I really need to tackle some chores around the flat. How about you?"
+        },
+        {
+          "speaker": "Laura",
+          "text": "Pretty quiet too—just a bit of shopping now, and then a friend is having a small barbecue tonight if the rain holds off. Hey, let me make sure I still have your current number so we can sort out those drinks with Sarah."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Sure, it's the same number as before. Drop me a message next week and we'll find a date that works for everyone!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Bump into [someone]",
+          "meaning": "Encontrarse con alguien por casualidad."
+        },
+        {
+          "term": "In a rush",
+          "meaning": "Con prisa."
+        },
+        {
+          "term": "Catch up",
+          "meaning": "Ponerse al día (con alguien)."
+        },
+        {
+          "term": "Wear [someone] out",
+          "meaning": "Agotar o desgastar a alguien."
+        },
+        {
+          "term": "Good for you!",
+          "meaning": "¡Me alegro por ti! / ¡Qué bien!"
+        },
+        {
+          "term": "Laid-back",
+          "meaning": "Relajado, tranquilo, sin tensiones."
+        },
+        {
+          "term": "Take [time] off",
+          "meaning": "Cogerse días libres / vacaciones."
+        },
+        {
+          "term": "Been meaning to",
+          "meaning": "Llevar tiempo queriendo hacer algo."
+        },
+        {
+          "term": "Lined up",
+          "meaning": "Planeado / en agenda / previsto."
+        },
+        {
+          "term": "Keep in touch",
+          "meaning": "Mantener el contacto."
+        },
+        {
+          "term": "Up to anything fun?",
+          "meaning": "¿Tienes algún plan divertido?"
+        },
+        {
+          "term": "Hold off [rain]",
+          "meaning": "Aguantar sin llover / retrasarse la lluvia."
+        },
+        {
+          "term": "Drop [someone] a message",
+          "meaning": "Mandarle un mensaje rápido a alguien."
+        }
+      ]
+    }
+  ]
+}

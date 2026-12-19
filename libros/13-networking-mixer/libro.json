@@ -1,0 +1,152 @@
+{
+  "id": "13-networking-mixer",
+  "titulo": "The Networking Mixer",
+  "nivel": "B2+ / C1",
+  "descripcion": "En un cóctel tras una conferencia en Londres, dos asistentes que no se conocen rompen el hielo con humor, encuentran puntos en común más allá del trabajo e intercambian contactos con naturalidad.",
+  "voces": {
+    "Elena": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "James": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Breaking the Ice",
+      "nivel": "B2+ / C1",
+      "escenario": "Terraza de un hotel tras una jornada de charlas sobre diseño e innovación. Elena y James coinciden junto a la mesa de bebidas intentando escapar brevemente del bullicio de la sala principal.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "James",
+          "text": "I'm going to go out on a limb and guess you're also hiding from the aggressively loud jazz band inside?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Guilty as charged! Don't get me wrong, they're talented, but trying to hold a conversation in there felt like shouting over a jet engine. I'm Elena, by the way."
+        },
+        {
+          "speaker": "James",
+          "text": "Nice to meet you, Elena—I'm James. And yes, my voice is already giving out after two hours of nodding politely and pretending I heard what people were saying."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Ah, the classic networking nod. You smile, say 'that's fascinating,' and pray they didn't just ask you a direct question."
+        },
+        {
+          "speaker": "James",
+          "text": "Exactly! Though I have to admit, the afternoon panel on sustainable architecture was genuinely thought-provoking. Did you manage to catch that one, or were you in the other track?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "I did, actually—it was the highlight of the day for me. I loved how candid the speaker from Copenhagen was about the projects that completely flopped. You rarely hear people own up to their mistakes at these events; it's usually all polished success stories."
+        },
+        {
+          "speaker": "James",
+          "text": "Couldn't agree more. A bit of self-deprecation goes a long way. So, what brings you to the conference—are you in architecture yourself, or more on the design side?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "A bit of a tangent, actually. I run a small consultancy that helps mid-sized companies rethink their physical workspaces for hybrid teams. So I'm always scouting for fresh ideas without getting bogged down in corporate jargon."
+        },
+        {
+          "speaker": "James",
+          "text": "That sounds far more interesting than the usual 'digital transformation' pitch I've been hearing all afternoon. I'm in urban planning—mostly working with local councils on public transport corridors—so our worlds overlap more than you'd think."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Oh, definitely! Half the reason my clients struggle to get people back into the office is that the commute is miserable. You're basically trying to solve the other half of the puzzle."
+        },
+        {
+          "speaker": "James",
+          "text": "Ha, I like that framing—it makes my job sound much more heroic than sitting through four-hour committee meetings! Are you based here in London, or did you travel in for the event?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "I'm based in Bristol, so it's an easy train ride in. Much better pace of life, though I do miss the sheer variety of exhibitions and food here. What about you?"
+        },
+        {
+          "speaker": "James",
+          "text": "Born and bred in South London, though I'm starting to wonder if I've got another ten years of tube delays left in me. Bristol has been popping up on my radar a lot lately—everyone I know who's moved there seems suspiciously happy."
+        },
+        {
+          "speaker": "Elena",
+          "text": "We're practically a cult at this point, I won't lie. If you ever make it down for a weekend, I'd be happy to send you a proper list of places that aren't in the tourist guides."
+        },
+        {
+          "speaker": "James",
+          "text": "I might actually take you up on that. Look, I don't want to monopolise your whole evening—I can see a few people heading back towards the terrace—but it's been genuinely refreshing chatting with someone who isn't trying to sell me software."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Likewise, James! Tell you what, let's connect on LinkedIn while we remember—that way I can send you those Bristol recommendations, and I'd also love to pick your brain sometime about that Copenhagen report."
+        },
+        {
+          "speaker": "James",
+          "text": "Sounds great. Here's my QR code... Got it. Enjoy the rest of the evening, Elena, and good luck surviving the jazz band if you brave the main room again!"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Thanks, James—great meeting you. Take care!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Go out on a limb",
+          "meaning": "Arriesgarse a decir o suponer algo."
+        },
+        {
+          "term": "Guilty as charged",
+          "meaning": "Me declaro culpable / me has pillado (en tono distendido)."
+        },
+        {
+          "term": "Give out [voice]",
+          "meaning": "Fallar / quedarse sin voz."
+        },
+        {
+          "term": "Thought-provoking",
+          "meaning": "Sugerente / que da que pensar."
+        },
+        {
+          "term": "Candid",
+          "meaning": "Sincero, franco, sin rodeos."
+        },
+        {
+          "term": "Own up to [mistakes]",
+          "meaning": "Reconocer o admitir (errores)."
+        },
+        {
+          "term": "Self-deprecation",
+          "meaning": "Sentido del humor autocrítico / reírse de uno mismo."
+        },
+        {
+          "term": "Get bogged down in",
+          "meaning": "Atascarse o enredarse en detalles innecesarios."
+        },
+        {
+          "term": "Born and bred",
+          "meaning": "Nacido y criado (en un lugar)."
+        },
+        {
+          "term": "Pop up on [one's] radar",
+          "meaning": "Empezar a llamar la atención / aparecer en el radar."
+        },
+        {
+          "term": "Take [someone] up on [an offer]",
+          "meaning": "Tomarle la palabra a alguien / aceptar su oferta."
+        },
+        {
+          "term": "Pick [someone's] brain",
+          "meaning": "Pedir consejo o consultar la opinión experta de alguien."
+        }
+      ]
+    }
+  ]
+}
