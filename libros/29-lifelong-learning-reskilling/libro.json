@@ -1,0 +1,124 @@
+{
+  "id": "29-lifelong-learning-reskilling",
+  "titulo": "Lifelong Learning & Reskilling",
+  "nivel": "B2+ / C1",
+  "descripcion": "Debate en profundidad entre una profesora universitaria y un responsable de selección de talento sobre la reconversión profesional, el valor real de los títulos tradicionales frente a las microcredenciales y el auge del autoaprendizaje.",
+  "voces": {
+    "Recruiter": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Professor": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Degrees vs. Skills",
+      "nivel": "B2+ / C1",
+      "escenario": "Mesa redonda en un foro sobre el futuro del empleo. Un director de selección tecnológica y una catedrática debaten si el modelo universitario tradicional sigue preparando bien a los profesionales para un mercado cambiante.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Recruiter",
+          "text": "Let's be candid, Margaret: the old model where you spend four years at university in your early twenties and coast on that single degree for the rest of your career is effectively dead. In tech and operations, the half-life of technical skills is now under five years."
+        },
+        {
+          "speaker": "Professor",
+          "text": "I wouldn't disagree with you on the pace of change, Andrew. Continuous reskilling is undeniably essential. Where I push back is the growing narrative that formal degrees have become obsolete and can simply be replaced by a handful of six-week online bootcamps."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "I'm not saying universities have no value—far from it. What I'm seeing from employers, though, is a decisive shift towards skills-based hiring. A candidate who is self-taught, maintains a strong portfolio of real projects, and picks up targeted certifications often outperforms a recent graduate who only knows abstract theory."
+        },
+        {
+          "speaker": "Professor",
+          "text": "In the short term, perhaps—especially for narrowly defined roles. However, a rigorous degree isn't just about memorising today's software tools; it teaches you how to evaluate evidence, synthesise complex information, and learn independently. If you only train people on narrow vocational frameworks, they struggle the moment the underlying paradigm shifts."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "That's a fair point in principle, though in practice many university curricula lag years behind industry reality. By the time a new syllabus gets approved by an academic board, the workplace has already moved on. That's why micro-credentials and modular learning have gained so much traction."
+        },
+        {
+          "speaker": "Professor",
+          "text": "You're right that academia can be painfully slow to adapt—we've been far too rigid about how we structure programmes. Rather than pitting degrees against self-directed learning, I think the real future lies in a hybrid model: foundational education early on, followed by stackable, accredited short courses throughout a person's working life."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "I'd love to see more universities embrace that. There's also an elephant in the room we haven't mentioned yet: who actually pays for all this lifelong learning? Companies constantly preach 'continuous upskilling,' yet the moment budgets tighten, training is the very first line item to get axed."
+        },
+        {
+          "speaker": "Professor",
+          "text": "Spot on. Placing the entire burden of reskilling onto individual workers—expecting them to fund expensive courses and study late at night after a full shift—simply widens the gap between those with time and resources and those without."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "Exactly. The smartest organisations I work with now ring-fence dedicated learning hours during the working week and treat internal mobility as a retention strategy. It's far cheaper to reskill a loyal employee who already understands your business than to keep hiring from scratch every two years."
+        },
+        {
+          "speaker": "Professor",
+          "text": "That's something we can wholeheartedly agree on. Ultimately, whether you learn in a lecture hall or through self-study, the most valuable trait in any career today is intellectual curiosity—and the humility to stay a beginner whenever the landscape changes."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "Well said, Margaret. Learning how to learn might just be the only truly future-proof skill left."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Coast on [a degree]",
+          "meaning": "Vivir de las rentas de (un título o logro pasado) sin esforzarse más."
+        },
+        {
+          "term": "Half-life [of skills]",
+          "meaning": "Vida útil / periodo de vigencia antes de quedar obsoleto."
+        },
+        {
+          "term": "Reskilling / Upskilling",
+          "meaning": "Reconversión profesional / actualización o mejora de competencias."
+        },
+        {
+          "term": "Skills-based hiring",
+          "meaning": "Contratación basada en habilidades prácticas (más allá de los títulos)."
+        },
+        {
+          "term": "Self-taught",
+          "meaning": "Autodidacta."
+        },
+        {
+          "term": "Lag behind",
+          "meaning": "Quedarse rezagado / ir por detrás."
+        },
+        {
+          "term": "Gain traction",
+          "meaning": "Ganar impulso / cobrar fuerza o aceptación."
+        },
+        {
+          "term": "Pit [A] against [B]",
+          "meaning": "Enfrentar dos conceptos como si fueran rivales."
+        },
+        {
+          "term": "Elephant in the room",
+          "meaning": "Problema evidente del que nadie quiere hablar."
+        },
+        {
+          "term": "Get axed",
+          "meaning": "Ser recortado o eliminado de golpe (un presupuesto o proyecto)."
+        },
+        {
+          "term": "Internal mobility",
+          "meaning": "Movilidad interna (cambiar de puesto o crecer dentro de la misma empresa)."
+        },
+        {
+          "term": "Future-proof",
+          "meaning": "A prueba de futuro / preparado para seguir vigente ante los cambios."
+        }
+      ]
+    }
+  ]
+}

@@ -269,6 +269,26 @@
       "idioma": "en-GB",
       "carpeta": "libros/27-mortgage-consultation",
       "color": "#d97706"
+    },
+    {
+      "id": "28-enrolling-in-a-course",
+      "titulo": "Enrolling in a Course",
+      "subtitulo": "Placement Test, Schedule & Certification",
+      "categoria": "Educación y Aprendizaje",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/28-enrolling-in-a-course",
+      "color": "#2563eb"
+    },
+    {
+      "id": "29-lifelong-learning-reskilling",
+      "titulo": "Lifelong Learning & Reskilling",
+      "subtitulo": "Degrees vs. Continuous Self-Education",
+      "categoria": "Educación y Aprendizaje",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/29-lifelong-learning-reskilling",
+      "color": "#d97706"
     }
   ]
 }

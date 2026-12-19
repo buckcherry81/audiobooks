@@ -1,0 +1,148 @@
+{
+  "id": "28-enrolling-in-a-course",
+  "titulo": "Enrolling in a Course",
+  "nivel": "B1+ / B2",
+  "descripcion": "Una persona acude a una academia para matricularse en un curso intensivo de preparación de idiomas: pregunta por la prueba de nivel, el tamaño de los grupos, los horarios de tarde, el temario y el certificado final.",
+  "voces": {
+    "Coordinator": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Student": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Signing Up at the Academy",
+      "nivel": "B1+ / B2",
+      "escenario": "Recepción de una academia de idiomas y formación para adultos. El alumno trabaja a jornada completa y busca un curso práctico de tarde para mejorar su fluidez oral y preparar un examen oficial.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good afternoon! Welcome to Bridge Academy. How can I help you today?"
+        },
+        {
+          "speaker": "Student",
+          "text": "Hi! I'm interested in enrolling in one of your evening English courses. I've been studying on my own for a while, but I really want to work on my speaking and prepare for an official B2 exam."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "You've come to the right place. We have a new twelve-week term starting next Monday, with both general fluency classes and dedicated exam-prep groups."
+        },
+        {
+          "speaker": "Student",
+          "text": "Great! How do I know which group is the right fit for me? Do I need to take a placement test first?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Yes, everyone takes a short placement test before signing up. It's a twenty-minute online grammar and reading quiz, followed by a ten-minute informal chat with one of our teachers so we can assess your speaking level accurately."
+        },
+        {
+          "speaker": "Student",
+          "text": "That sounds very thorough. What's the schedule like for the evening classes? I usually finish work at six."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Our evening groups run twice a week, either Mondays and Wednesdays or Tuesdays and Thursdays, from 6:45 to 8:15. That gives you plenty of time to get here after work."
+        },
+        {
+          "speaker": "Student",
+          "text": "Tuesdays and Thursdays at 6:45 would work really well for me. How many students are there in each class? I'd rather avoid huge groups where you barely get to speak."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We cap all our classes at a maximum of eight students. That way, the teacher can give you proper feedback and everyone gets plenty of speaking time in every single session."
+        },
+        {
+          "speaker": "Student",
+          "text": "Eight people is ideal. What does the syllabus actually cover? Is it mostly textbook exercises, or is there a lot of practical conversation?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "It's about sixty percent speaking and listening—using real-world topics, role-plays, and mock exam tasks—and forty percent structured grammar and vocabulary. We also include two full practice exams halfway through and at the end of the term so you can track your progress."
+        },
+        {
+          "speaker": "Student",
+          "text": "What happens if I have to miss a class because of a work trip?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "All our lesson materials and homework are uploaded to our online portal right after class. Plus, if you give us twenty-four hours' notice, you can join another group of the same level that week as a catch-up session, or attend online via video call."
+        },
+        {
+          "speaker": "Student",
+          "text": "Oh, having that flexibility is a huge plus. And how much are the tuition fees? Are the coursebooks included?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "The full twelve-week course is 340 euros, which you can pay in one go or split into three monthly instalments. The digital materials are included, and the printed textbook is an extra thirty-five euros. At the end of the term, you also receive a certificate of completion showing your attendance and final level."
+        },
+        {
+          "speaker": "Student",
+          "text": "Everything sounds really well organised. Can I book the placement test for tomorrow afternoon?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Of course! Let me take your name and email address, and I'll send you the link for the online quiz right now so we can do the speaking chat tomorrow at five."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Enrol in a course",
+          "meaning": "Matricularse en un curso."
+        },
+        {
+          "term": "Placement test",
+          "meaning": "Prueba de nivel."
+        },
+        {
+          "term": "Assess [a level]",
+          "meaning": "Evaluar o valorar (un nivel)."
+        },
+        {
+          "term": "Cap [classes] at",
+          "meaning": "Limitar el aforo o cupo máximo a."
+        },
+        {
+          "term": "Syllabus",
+          "meaning": "Temario / programa del curso."
+        },
+        {
+          "term": "Mock exam",
+          "meaning": "Simulacro de examen."
+        },
+        {
+          "term": "Track your progress",
+          "meaning": "Hacer seguimiento de tu progreso."
+        },
+        {
+          "term": "Catch-up session",
+          "meaning": "Clase de recuperación."
+        },
+        {
+          "term": "Tuition fees",
+          "meaning": "Matrícula / tasas académicas."
+        },
+        {
+          "term": "In one go",
+          "meaning": "De una sola vez / en un único pago."
+        },
+        {
+          "term": "Monthly instalments",
+          "meaning": "Cuotas mensuales / pagos a plazos."
+        },
+        {
+          "term": "Certificate of completion",
+          "meaning": "Certificado de aprovechamiento o finalización."
+        }
+      ]
+    }
+  ]
+}
