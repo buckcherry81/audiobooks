@@ -1,0 +1,160 @@
+{
+  "id": "18-project-kick-off",
+  "titulo": "The Project Kick-off",
+  "nivel": "B1+ / B2",
+  "descripcion": "Reunión de arranque entre una coordinadora de proyectos y el responsable técnico para definir el alcance de una migración de portal, repartir tareas, acordar plazos realistas y prever posibles bloqueos.",
+  "voces": {
+    "Rachel": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Daniel": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Setting the Roadmap",
+      "nivel": "B1+ / B2",
+      "escenario": "Videollamada de inicio de proyecto un lunes por la mañana. Rachel (Project Manager) y Daniel (Lead Engineer) repasan los requisitos del cliente antes de abrir las tareas en el tablero del equipo.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Rachel",
+          "text": "Morning, Daniel! Thanks for jumping on this call so early. I know we're both keen to get the client portal migration moving without wasting time."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Morning, Rachel. Absolutely—I've had a chance to read through the brief you sent over on Friday, and overall the scope looks pretty clear. I do have a couple of questions about the timeline, though."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Great, let's get straight into it. Management wants us to go live by the end of next month, which gives us roughly six weeks. Do you think that's realistic for your team?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Six weeks is doable, provided we freeze the requirements by this Wednesday. If the client keeps adding new features halfway through, we'll definitely fall behind schedule."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Fair point. I'll send them an email today making it clear that any extra requests after Wednesday will go into phase two. Now, how should we split the workload across the first two weeks?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "First, my team needs to set up the staging environment and audit the current database. I'll take the lead on the migration script myself, while Carlos and Mia handle the user authentication and permissions."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Sounds solid. Do you anticipate any blockers right off the bat?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "One big one: we still don't have admin access to the client's legacy servers. Without those credentials, we can't run our initial backup or test the data transfer."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Good catch—I'll chase their IT contact right after this call and flag it as urgent. Anything else holding you up?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Just the final design assets for the login page. The design team promised them by Thursday, so as long as they don't slip, we're fine."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "I'll check in with design this afternoon to make sure they're on track. Once everything is up and running in staging, how long do you need for testing?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "I'd like to ring-fence at least five full working days for quality assurance and bug fixing. Rushing the testing phase always comes back to bite us after launch."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Couldn't agree more. Let's build a five-day testing buffer into the schedule, plus a couple of days for final client sign-off. That still leaves us comfortable for the end-of-month launch."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Perfect. How do you want to handle progress updates? I'd rather avoid daily hour-long meetings if we can."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Don't worry, nobody wants that! Let's keep all tasks updated on the project board and do a quick fifteen-minute stand-up every Tuesday and Thursday morning to clear blockers. If anything urgent pops up in between, just ping me directly."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "That works really well for us. Should I write up the technical milestones in the shared folder today so everyone can see who owns what?"
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Yes, please—that would be super helpful. I'll circulate the meeting notes and action items by lunchtime so we're all on the same page."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Brilliant. I'll get started on the milestone breakdown right now. Speak soon, Rachel!"
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Thanks, Daniel—have a great rest of your Monday!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Kick-off [meeting]",
+          "meaning": "Reunión de arranque o inicio de un proyecto."
+        },
+        {
+          "term": "Scope",
+          "meaning": "Alcance (del proyecto, qué incluye y qué no)."
+        },
+        {
+          "term": "Go live",
+          "meaning": "Salir a producción / lanzarse oficialmente."
+        },
+        {
+          "term": "Fall behind schedule",
+          "meaning": "Retrasarse respecto al calendario previsto."
+        },
+        {
+          "term": "Staging environment",
+          "meaning": "Entorno de pruebas o preproducción."
+        },
+        {
+          "term": "Right off the bat",
+          "meaning": "De entrada / desde el primer momento."
+        },
+        {
+          "term": "Blocker",
+          "meaning": "Bloqueo / impedimento que frena el avance de una tarea."
+        },
+        {
+          "term": "Chase [someone]",
+          "meaning": "Insistir o hacer seguimiento a alguien para que responda o entregue algo."
+        },
+        {
+          "term": "On track",
+          "meaning": "Según lo previsto / en plazo."
+        },
+        {
+          "term": "Ring-fence [time]",
+          "meaning": "Reservar o proteger (tiempo o presupuesto) para un fin concreto."
+        },
+        {
+          "term": "Sign-off",
+          "meaning": "Aprobación final / visto bueno oficial."
+        },
+        {
+          "term": "Stand-up",
+          "meaning": "Reunión breve de seguimiento (normalmente de 10–15 minutos)."
+        },
+        {
+          "term": "Action items",
+          "meaning": "Tareas concretas asignadas tras una reunión."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "19-salary-review",
+  "titulo": "The Salary Review",
+  "nivel": "B2+ / C1",
+  "descripcion": "Durante su evaluación anual de desempeño, un coordinador de operaciones negocia una subida salarial y una promoción a Senior Lead, respaldando su petición con métricas y manejando objeciones de presupuesto.",
+  "voces": {
+    "Director": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Employee": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Making the Case",
+      "nivel": "B2+ / C1",
+      "escenario": "Sala de reuniones durante la revisión anual. La directora de operaciones acaba de dar una valoración muy positiva del año y ahora el empleado plantea formalmente un ajuste salarial y un cambio de categoría.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Director",
+          "text": "Overall, Liam, it's been a standout year for you. The transition to the new monitoring workflow went remarkably smoothly, and the feedback from both your direct reports and the European clients has been glowing."
+        },
+        {
+          "speaker": "Employee",
+          "text": "Thank you, Sarah—I really appreciate that feedback. It's been an intense twelve months, and I'm proud of what the team pulled off. Since we're reviewing my performance and objectives for next year, I'd like to have an open conversation about my compensation and role progression."
+        },
+        {
+          "speaker": "Director",
+          "text": "Of course, that's what this review is for. What did you have in mind?"
+        },
+        {
+          "speaker": "Employee",
+          "text": "Over the past year, my remit has expanded well beyond my original job description. I've taken on full coordination of a ten-person team, reduced critical incident response times by thirty-five percent, and led the onboarding of two major enterprise accounts. Given that added responsibility—and current market benchmarks for this level—I'd like to discuss moving to a Senior Coordinator title with a twelve-percent salary adjustment."
+        },
+        {
+          "speaker": "Director",
+          "text": "I won't dispute your contribution for a second, Liam—those numbers speak for themselves, and you're already operating at a senior level in practice. My main constraint right now is budgetary. Finance has capped standard annual merit increases at four percent across the board this cycle."
+        },
+        {
+          "speaker": "Employee",
+          "text": "I understand the pressure Finance is under, and I appreciate you being upfront about the cap. That said, I'm not really talking about a standard cost-of-living adjustment. Because this reflects a structural change in scope and a formal promotion, wouldn't it fall under a separate re-banding budget rather than the general merit pool?"
+        },
+        {
+          "speaker": "Director",
+          "text": "That's a sharp distinction—and yes, promotions are handled through a different approval track, though the bar is high and HR requires a solid business case. Even with a re-banding, twelve percent might raise eyebrows with the CFO in the current climate. I could probably get eight percent over the line without too much pushback."
+        },
+        {
+          "speaker": "Employee",
+          "text": "Eight percent is a meaningful step in the right direction, and I'm keen to find a figure that works for both of us. However, even at eight percent, my base salary would still sit noticeably below the midpoint for Senior Coordinator roles in the market. What if we looked at a ten-percent increase on the base now, or structured a phased increase—eight percent effective immediately, with a guaranteed four-percent step-up in six months tied to clear KPIs?"
+        },
+        {
+          "speaker": "Director",
+          "text": "I actually like the phased approach—it makes it much easier for me to sell to Finance because it links the second tranche directly to measurable deliverables, such as completing the automation rollout in Q2."
+        },
+        {
+          "speaker": "Employee",
+          "text": "I'm completely comfortable tying the second step to the Q2 rollout, provided we put the criteria and the review date in writing now so it doesn't get lost in the next budget freeze."
+        },
+        {
+          "speaker": "Director",
+          "text": "Fair enough, that's entirely reasonable. Let me draft the promotion business case this week using the metrics you've shared—especially the thirty-five-percent drop in incident response times. I'll also check if we can include a one-off performance bonus or an extra couple of days of annual leave if Finance digs its heels in on the second tranche."
+        },
+        {
+          "speaker": "Employee",
+          "text": "That sounds very constructive, Sarah. When do you think we'll have a concrete answer from HR and Finance?"
+        },
+        {
+          "speaker": "Director",
+          "text": "I meet with the HR director every Wednesday, so I'll put this on the agenda for next week and circle back to you by Friday with a formal proposal."
+        },
+        {
+          "speaker": "Employee",
+          "text": "Brilliant—I'll send you a brief one-page summary of my key achievements from this afternoon so you have all the figures to hand for that meeting. Thanks for hearing me out, Sarah."
+        },
+        {
+          "speaker": "Director",
+          "text": "My pleasure, Liam. You've more than earned this conversation."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Standout year",
+          "meaning": "Año sobresaliente / excepcional."
+        },
+        {
+          "term": "Direct reports",
+          "meaning": "Personas que reportan directamente a ti / equipo a tu cargo."
+        },
+        {
+          "term": "Remit",
+          "meaning": "Ámbito de responsabilidad / competencias de un puesto."
+        },
+        {
+          "term": "Market benchmarks",
+          "meaning": "Referencias salariales o estándares del mercado."
+        },
+        {
+          "term": "Across the board",
+          "meaning": "De forma generalizada / para toda la empresa por igual."
+        },
+        {
+          "term": "Upfront",
+          "meaning": "Franco, directo, transparente desde el principio."
+        },
+        {
+          "term": "Re-banding",
+          "meaning": "Recategorización salarial (cambio de banda o nivel retributivo)."
+        },
+        {
+          "term": "Raise eyebrows",
+          "meaning": "Generar recelo, sorpresa o escepticismo."
+        },
+        {
+          "term": "Get [something] over the line",
+          "meaning": "Conseguir sacar adelante o aprobar algo."
+        },
+        {
+          "term": "Phased increase",
+          "meaning": "Subida escalonada / por fases."
+        },
+        {
+          "term": "Tranche",
+          "meaning": "Tramo o parte (de un pago o subida)."
+        },
+        {
+          "term": "Dig [one's] heels in",
+          "meaning": "Plantarse / mantenerse inflexible en una negociación."
+        },
+        {
+          "term": "Circle back",
+          "meaning": "Volver a contactar / retomar un tema más adelante."
+        },
+        {
+          "term": "Hear [someone] out",
+          "meaning": "Escuchar a alguien hasta el final con atención."
+        }
+      ]
+    }
+  ]
+}
