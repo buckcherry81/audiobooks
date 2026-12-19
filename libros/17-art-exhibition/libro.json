@@ -1,0 +1,132 @@
+{
+  "id": "17-art-exhibition",
+  "titulo": "The Art Exhibition",
+  "nivel": "B2+ / C1",
+  "descripcion": "Al salir de una gran retrospectiva de arte contemporáneo, dos amigos analizan la exposición con ojo crítico y derivan hacia una charla sobre la masificación del turismo cultural y la mercantilización del deporte profesional.",
+  "voces": {
+    "Oliver": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Clara": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Beyond the Gallery Walls",
+      "nivel": "B2+ / C1",
+      "escenario": "Cafetería junto a un museo nacional en Londres. Oliver y Clara acaban de salir de una esperada retrospectiva y comentan sus impresiones mientras descansan los pies.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Clara",
+          "text": "Well, I'm glad we finally made it before the exhibition closed, though I have to admit I came out with slightly mixed feelings. What did you make of it?"
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Honestly, I'm in much the same boat. The early sketches and the landscapes from the seventies were genuinely striking—there was a rawness to them that really drew you in. By the final two rooms, though, the conceptual installations felt a bit self-indulgent."
+        },
+        {
+          "speaker": "Clara",
+          "text": "That's exactly how I felt! Half the time I found myself reading the wall plaques twice as long as I looked at the actual artwork, just trying to decipher what the curator wanted me to feel. If a piece needs a three-hundred-word essay to justify its existence, something has got lost along the way."
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Ha, spot on. To be fair, I don't think the crowd helped either. Even with timed-entry tickets, it was practically shoulder-to-shoulder in front of the main canvases. Half the people weren't even looking at the paintings—they were just holding up their phones to snap a photo and move straight on."
+        },
+        {
+          "speaker": "Clara",
+          "text": "It's become a real pet peeve of mine across major European galleries. Cultural tourism has turned visiting a museum into a box-ticking exercise. People queue for two hours to get a ten-second selfie with a masterpiece, rather than actually taking the time to absorb it."
+        },
+        {
+          "speaker": "Oliver",
+          "text": "True, though I suppose museums are caught between a rock and a hard place. Blockbuster exhibitions are what keep the lights on and fund the free permanent collections, so they have a financial incentive to pack in as many visitors as possible."
+        },
+        {
+          "speaker": "Clara",
+          "text": "I get the economic reality, of course—it's the same commercialisation you see creeping into almost every form of leisure now. Look at professional football, for instance. Going to a match used to be a grounded, community-driven weekend ritual, and now half the stadiums feel like corporate theme parks."
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Oh, don't get me started on modern football! Between the astronomical ticket prices, the endless fixture congestion, and matches being shifted to awkward kick-off times purely for overseas television broadcasts, the match-going fan is treated as an afterthought."
+        },
+        {
+          "speaker": "Clara",
+          "text": "And yet the viewing figures keep climbing, so the governing bodies have zero reason to pump the brakes. It's fascinating how both high culture and mass sport are dealing with the exact same tension: accessibility versus authenticity."
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Well put. Mind you, there's still plenty of authenticity out there if you're willing to look slightly off the beaten track. Some of the best evenings I've had this year were at tiny independent theatres and local lower-league matches where nobody's trying to manufacture a viral moment."
+        },
+        {
+          "speaker": "Clara",
+          "text": "You're right—maybe that's the antidote. Next time we plan a cultural afternoon, let's skip the hyped blockbuster show and find one of those smaller galleries where you can actually hear yourself think."
+        },
+        {
+          "speaker": "Oliver",
+          "text": "Deal! And speaking of places where we can hear ourselves think, let's grab another coffee before we brave the rain outside."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Mixed feelings",
+          "meaning": "Sentimientos encontrados."
+        },
+        {
+          "term": "In the same boat",
+          "meaning": "En la misma situación / pensar igual."
+        },
+        {
+          "term": "Self-indulgent",
+          "meaning": "Autocomplaciente / pretencioso (en arte o escritura)."
+        },
+        {
+          "term": "Spot on",
+          "meaning": "Exacto / en el clavo."
+        },
+        {
+          "term": "Shoulder-to-shoulder",
+          "meaning": "Hombro con hombro / abarrotado de gente."
+        },
+        {
+          "term": "Pet peeve",
+          "meaning": "Manía personal / algo concreto que te saca de quicio."
+        },
+        {
+          "term": "Box-ticking exercise",
+          "meaning": "Un mero trámite / hacer algo solo para tacharlo de la lista."
+        },
+        {
+          "term": "Caught between a rock and a hard place",
+          "meaning": "Entre la espada y la pared."
+        },
+        {
+          "term": "Blockbuster exhibition",
+          "meaning": "Gran exposición taquillera / de masas."
+        },
+        {
+          "term": "Fixture congestion",
+          "meaning": "Saturación del calendario deportivo (demasiados partidos seguidos)."
+        },
+        {
+          "term": "Treated as an afterthought",
+          "meaning": "Tratado como algo secundario o sin importancia."
+        },
+        {
+          "term": "Pump the brakes",
+          "meaning": "Pisar el freno / bajar el ritmo."
+        },
+        {
+          "term": "Off the beaten track",
+          "meaning": "Fuera de las rutas habituales / poco masificado."
+        }
+      ]
+    }
+  ]
+}

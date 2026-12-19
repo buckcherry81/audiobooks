@@ -1,0 +1,164 @@
+{
+  "id": "16-weekend-plans-cinema",
+  "titulo": "Weekend Plans & Cinema",
+  "nivel": "B1+ / B2",
+  "descripcion": "Dos amigos organizan su fin de semana: deciden entre cine o concierto el sábado, comentan las series que están viendo y planifican una ruta de senderismo para el domingo.",
+  "voces": {
+    "Sophie": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Alex": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Sorting Out the Weekend",
+      "nivel": "B1+ / B2",
+      "escenario": "Viernes por la tarde tras salir del trabajo. Sophie y Alex toman algo rápido mientras miran la cartelera de cine y comprueban la previsión del tiempo para el domingo.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Sophie",
+          "text": "Thank goodness it's finally Friday! Have you thought any more about what we should do tomorrow night?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "I have, actually. I checked the local listings earlier, and we've got two solid options: either we catch that new sci-fi thriller at the cinema, or there's an indie band playing at The Vault."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Ooh, both sound tempting. Is the gig sold out, or are there still tickets left?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "There are a few standing tickets left, though they're forty pounds each plus booking fees. To be honest, I've only heard two of their songs, so I'm not sure it's worth forty quid unless you're a massive fan."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Fair point—I don't even know their name! Let's save the live music for a band we actually love and go to the cinema instead. Have the reviews for that thriller been any good?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Really good, actually. Everyone says the plot keeps you guessing right up until the final twist, and the soundtrack is supposed to be incredible on a proper cinema screen."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "I'm sold! What time are the evening screenings?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "There's one at 7:15 and another at 9:30. If we book the 7:15 showing, we could grab some tapas afterwards without eating at midnight."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "7:15 is ideal. Let's book seats near the middle—I hate sitting in the front row and craning my neck for two hours."
+        },
+        {
+          "speaker": "Alex",
+          "text": "Done, I'll reserve two seats right now. By the way, did you end up finishing that crime series you were binge-watching last week?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Yes, I watched the last three episodes back-to-back on Wednesday night! I was completely hooked, though I have to admit the ending felt a little rushed."
+        },
+        {
+          "speaker": "Alex",
+          "text": "Ah, that's always disappointing when a great show doesn't quite stick the landing. I'm between series at the moment, so I need something new to watch."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Even with the rushed finale, it's still well worth watching—the lead actor's performance is brilliant. Anyway, what about Sunday? Are we still on for that hike in the hills?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Definitely! I checked the weather forecast this morning: it's going to be crisp and sunny, around twelve degrees, with virtually no chance of rain."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "That sounds like perfect hiking weather. Which trail were you thinking of doing?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "I found a circular twelve-kilometre route starting from the valley car park. It's got a steady climb up to the ridge for the views, then an easy walk down through the forest. It should take us about three and a half hours at a relaxed pace."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Twelve kilometres is just right—challenging enough to feel like a proper workout, without ruining our legs for Monday morning. What time should we set off?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "If I pick you up at 8:30, we'll get to the trailhead before the car park fills up, and we'll be back down in time for a well-earned Sunday roast at the village pub."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Now you're talking! Cinema and tapas on Saturday, hiking and pub lunch on Sunday—that might be the best weekend plan we've made all year."
+        },
+        {
+          "speaker": "Alex",
+          "text": "Agreed! Just make sure you pack your waterproof jacket anyway—you know how quickly the weather can turn up on the ridge."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Listings",
+          "meaning": "Cartelera / programación de eventos."
+        },
+        {
+          "term": "Gig",
+          "meaning": "Concierto (coloquial, especialmente en salas pequeñas)."
+        },
+        {
+          "term": "Sold out",
+          "meaning": "Entradas agotadas."
+        },
+        {
+          "term": "Quid",
+          "meaning": "Libra esterlina (coloquial en Reino Unido)."
+        },
+        {
+          "term": "Final twist",
+          "meaning": "Giro final inesperado (en una película o serie)."
+        },
+        {
+          "term": "I'm sold!",
+          "meaning": "¡Me has convencido! / ¡Me apunto!"
+        },
+        {
+          "term": "Screenings / Showing",
+          "meaning": "Sesiones o pases de cine."
+        },
+        {
+          "term": "Binge-watch",
+          "meaning": "Hacerse un maratón de una serie (ver varios capítulos seguidos)."
+        },
+        {
+          "term": "Hooked",
+          "meaning": "Enganchado (a una serie o libro)."
+        },
+        {
+          "term": "Stick the landing",
+          "meaning": "Rematar bien el final (de una serie, película o proyecto)."
+        },
+        {
+          "term": "Trailhead",
+          "meaning": "Punto de inicio de un sendero o ruta de montaña."
+        },
+        {
+          "term": "Set off",
+          "meaning": "Salir / ponerse en marcha (de viaje o excursión)."
+        },
+        {
+          "term": "Well-earned",
+          "meaning": "Bien merecido."
+        }
+      ]
+    }
+  ]
+}
