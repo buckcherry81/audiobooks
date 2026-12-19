@@ -1,0 +1,132 @@
+{
+  "id": "34-reconnecting-at-wedding",
+  "titulo": "Reconnecting at a Wedding",
+  "nivel": "B2",
+  "descripcion": "Dos antiguos compañeros de universidad que llevan cinco años sin verse coinciden en la boda de un amigo común: se ponen al día sobre cambios de carrera, la vida en otra ciudad y cómo mantener el contacto real.",
+  "voces": {
+    "Tom": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    },
+    "Claire": {
+      "lang": "en-US",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Five Years Later",
+      "nivel": "B2",
+      "escenario": "Cóctel al aire libre tras la ceremonia de boda de un amigo de la universidad. Tom y Claire se reconocen junto a la barra y aprovechan para ponerse al día sin prisas.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Tom",
+          "text": "Wait a second—Claire? I thought that was you! It must be at least five years since we last ran into each other!"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Tom! Oh, it's so good to see you! I think the last time was at Alex's graduation party, wasn't it? You look great—how have you been?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Really well, thanks! A lot has changed since then. Last I heard, you were working in marketing in London. Are you still down there, or have you moved?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "I actually left London two years ago. I loved the energy in my twenties, but between the commute and the rent, I started feeling worn out. When my company offered permanent remote contracts, I took the leap and moved up to Bristol."
+        },
+        {
+          "speaker": "Tom",
+          "text": "No way! How are you finding it up there? Moving to a new city in your thirties can be tricky when it comes to building a social circle from scratch."
+        },
+        {
+          "speaker": "Claire",
+          "text": "To be honest, the first six months were a bit lonely—I definitely underestimated how much effort it takes to make friends outside of university or an office. Once I joined a local running club and a pottery class, though, things really clicked. Now I can't imagine moving back."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That sounds brilliant—good for you for putting yourself out there. I actually made a bit of a career pivot myself about eighteen months ago."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Oh really? Weren't you doing technical support for a telecoms firm? What made you switch?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I was, yeah. I enjoyed the team, but I felt like I'd hit a ceiling and wasn't learning much anymore. So I spent a year studying in the evenings and moved into project coordination. It's busier, for sure, but it's way more rewarding."
+        },
+        {
+          "speaker": "Claire",
+          "text": "That takes real discipline to study after work—congratulations! It's funny how everyone from our old university group has ended up doing something completely different from what they studied."
+        },
+        {
+          "speaker": "Tom",
+          "text": "So true. Speaking of the old group, have you stayed in touch with many people besides the groom?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Honestly, just a couple. Life gets so busy that we end up only exchanging happy-birthday messages once a year, even though we genuinely like each other. Weddings are basically our unofficial reunion now!"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Ha, you're not wrong. Look, instead of doing the classic 'we should definitely grab coffee sometime' and then disappearing for another five years, let's actually put a date in the diary. I'm visiting a client near Bristol next month—are you free on the third Thursday?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "I love that! Let me check my phone... Yes, I'm completely free that evening. Let's swap numbers right now—I know a great little tapas place by the harbour that you'll love."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Run into [someone]",
+          "meaning": "Encontrarse por casualidad con alguien."
+        },
+        {
+          "term": "Worn out",
+          "meaning": "Agotado / desgastado física o mentalmente."
+        },
+        {
+          "term": "Take the leap",
+          "meaning": "Dar el salto / atreverse a dar un gran paso."
+        },
+        {
+          "term": "From scratch",
+          "meaning": "Desde cero."
+        },
+        {
+          "term": "Things clicked",
+          "meaning": "Las cosas encajaron / empezaron a fluir."
+        },
+        {
+          "term": "Put oneself out there",
+          "meaning": "Lanzarse / abrirse a conocer gente o nuevas oportunidades."
+        },
+        {
+          "term": "Career pivot",
+          "meaning": "Giro profesional / cambio de rumbo laboral."
+        },
+        {
+          "term": "Hit a ceiling",
+          "meaning": "Tocar techo (no poder crecer o aprender más en un puesto)."
+        },
+        {
+          "term": "Rewarding",
+          "meaning": "Gratificante / satisfactorio."
+        },
+        {
+          "term": "Stay in touch",
+          "meaning": "Mantener el contacto."
+        },
+        {
+          "term": "Put a date in the diary",
+          "meaning": "Fijar una fecha concreta en la agenda."
+        }
+      ]
+    }
+  ]
+}

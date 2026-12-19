@@ -289,6 +289,56 @@
       "idioma": "en-GB",
       "carpeta": "libros/29-lifelong-learning-reskilling",
       "color": "#d97706"
+    },
+    {
+      "id": "30-car-rental-pickup",
+      "titulo": "The Car Rental Pick-up",
+      "subtitulo": "Vehicle Alternatives, Insurance Excess & Fuel Policy",
+      "categoria": "Viajes y Transporte",
+      "nivel": "B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/30-car-rental-pickup",
+      "color": "#10b981"
+    },
+    {
+      "id": "31-planning-group-dinner",
+      "titulo": "Planning a Group Dinner",
+      "subtitulo": "Set Menus, Dietary Needs & Cancellation Terms",
+      "categoria": "Comida y Restaurantes",
+      "nivel": "B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/31-planning-group-dinner",
+      "color": "#10b981"
+    },
+    {
+      "id": "32-upgrading-home-setup",
+      "titulo": "Upgrading the Home Setup",
+      "subtitulo": "Comparing Laptops, Cloud Storage & Wi-Fi",
+      "categoria": "Tecnología e internet",
+      "nivel": "B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/32-upgrading-home-setup",
+      "color": "#10b981"
+    },
+    {
+      "id": "33-managing-shared-budget",
+      "titulo": "Managing a Shared Budget",
+      "subtitulo": "Joint Accounts, Fair Splits & Emergency Savings",
+      "categoria": "Dinero, Bancos y Finanzas",
+      "nivel": "B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/33-managing-shared-budget",
+      "color": "#10b981"
+    },
+    {
+      "id": "34-reconnecting-at-wedding",
+      "titulo": "Reconnecting at a Wedding",
+      "subtitulo": "Career Changes, Moving Cities & Staying in Touch",
+      "categoria": "Charla informal y Socializar",
+      "nivel": "B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/34-reconnecting-at-wedding",
+      "color": "#10b981"
     }
   ]
 }

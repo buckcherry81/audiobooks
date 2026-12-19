@@ -1,0 +1,136 @@
+{
+  "id": "31-planning-group-dinner",
+  "titulo": "Planning a Group Dinner",
+  "nivel": "B2",
+  "descripcion": "Una organizadora habla con el encargado de un restaurante para reservar una cena de 14 personas: comparan menú cerrado frente a carta, ajustan platos para intolerancias y aclaran la señal y la política de cancelación.",
+  "voces": {
+    "Manager": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Organiser": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Booking for Fourteen",
+      "nivel": "B2",
+      "escenario": "Llamada telefónica con el encargado de un bistró dos semanas antes de una cena de despedida de un compañero de trabajo. La organizadora necesita cerrar presupuesto, menú y condiciones de reserva.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Manager",
+          "text": "Good afternoon, Olive Tree Bistro, Marco speaking. How can I help you?"
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Hi Marco, my name's Laura. I'm organising a farewell dinner for a colleague on Friday the twentieth, and I wanted to check whether you can accommodate a group of fourteen people around eight-thirty."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Let me check our floor plan for the twentieth... Yes, we actually have a semi-private area at the back of the dining room that seats up to sixteen comfortably. It's a bit quieter than the main room, which is ideal if you want to give a short speech."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "That sounds ideal! How does ordering work for a table of fourteen? Can people choose freely from the main menu, or do we need to pick a set menu in advance?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "For groups over ten, we strongly recommend one of our sharing set menus. It keeps the kitchen running smoothly so everyone gets their food at the same time, and it also makes splitting the bill much simpler at the end of the night."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Honestly, I'd much rather have a fixed price per person so nobody gets an unpleasant surprise. What options do you have, and what's included?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Our most popular option is thirty-eight euros per head. It includes four starters to share down the centre of the table, a choice of three main courses—grilled sea bass, slow-cooked beef cheeks, or wild mushroom risotto—plus dessert, bread, and two drinks each."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Thirty-eight euros with two drinks included is very reasonable. The only thing is, we have two vegetarians and one person who is strictly gluten-free. Would the kitchen be able to adapt the starters for them?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Of course, that's no trouble at all. We can serve a separate vegetarian and gluten-free platter at their end of the table, and our risotto is naturally gluten-free as long as we know in advance to prepare it in a separate pan. We just ask for everyone's main course choices at least forty-eight hours before the dinner."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "That works well—I'll send a quick poll to the group this week and email you the final breakdown by Tuesday. What about drinks beyond the two included—can people pay for extra cocktails separately at the bar?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes, that's usually the easiest approach. We keep the set menu on one main tab, and anyone who wants extra drinks or coffee can just settle those directly at the bar."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Great. Do you require a deposit to secure the booking, and what happens if one or two people drop out at the last minute?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "We take a deposit of ten euros per person, which is deducted from your final bill on the night. As long as you confirm the final headcount twenty-four hours in advance, we'll only charge you for the people who actually attend. If someone cancels on the day itself without notice, we do have to charge for their menu."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "That's completely fair. If you send me the menu PDF and the payment link for the deposit, I'll confirm everything with my colleagues and get back to you before tomorrow afternoon."
+        },
+        {
+          "speaker": "Manager",
+          "text": "I'll email that over in five minutes, Laura, and I'll hold the back area for you until tomorrow evening."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Accommodate [a group]",
+          "meaning": "Dar cabida o alojar (a un grupo en un restaurante u hotel)."
+        },
+        {
+          "term": "Set menu",
+          "meaning": "Menú cerrado / menú de grupo."
+        },
+        {
+          "term": "Per head",
+          "meaning": "Por persona / por comensal."
+        },
+        {
+          "term": "Dietary needs",
+          "meaning": "Necesidades o restricciones alimentarias."
+        },
+        {
+          "term": "Platter",
+          "meaning": "Bandeja o fuente para compartir."
+        },
+        {
+          "term": "Final breakdown",
+          "meaning": "Desglose final (por ejemplo, de platos elegidos)."
+        },
+        {
+          "term": "Main tab",
+          "meaning": "Cuenta principal."
+        },
+        {
+          "term": "Settle [a bill]",
+          "meaning": "Pagar o saldar (una cuenta)."
+        },
+        {
+          "term": "Drop out",
+          "meaning": "Caerse del plan / cancelar la asistencia."
+        },
+        {
+          "term": "Headcount",
+          "meaning": "Número final de asistentes."
+        },
+        {
+          "term": "Hold [a table/area]",
+          "meaning": "Mantener reservado o bloqueado temporalmente."
+        }
+      ]
+    }
+  ]
+}

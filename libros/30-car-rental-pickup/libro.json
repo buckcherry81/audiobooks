@@ -1,0 +1,132 @@
+{
+  "id": "30-car-rental-pickup",
+  "titulo": "The Car Rental Pick-up",
+  "nivel": "B2",
+  "descripcion": "Un viajero recoge un coche de alquiler en el aeropuerto y descubre que su modelo no está disponible: compara alternativas entre un eléctrico y un híbrido, revisa la franquicia del seguro y aclara la política de combustible.",
+  "voces": {
+    "Agent": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Traveller": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "At the Rental Desk",
+      "nivel": "B2",
+      "escenario": "Mostrador de alquiler de coches en la terminal de llegadas. El viajero tiene una reserva prepagada de cinco días para recorrer zonas rurales y quiere evitar cargos sorpresa antes de firmar el contrato.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Agent",
+          "text": "Good afternoon! Welcome to EuroDrive. Could I see your booking reference, driving licence, and a credit card in the main driver's name, please?"
+        },
+        {
+          "speaker": "Traveller",
+          "text": "Sure, here you go. I booked a compact petrol car for five days, returning it here on Sunday evening."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Thank you—let me pull up your reservation... Alright, I see everything is already paid in advance. However, we're slightly short on compact petrol models this afternoon because two cars were returned late. I can offer you a free upgrade to either a fully electric hatchback or a mid-size hybrid SUV."
+        },
+        {
+          "speaker": "Traveller",
+          "text": "A free upgrade sounds nice, though I need to think about my route first. I'm driving out to a few small villages in the mountains, and I'm not sure how reliable the charging network is out there. What's the real-world range on the electric car?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "On motorways and hills, you'd realistically get around 320 kilometres on a full charge. If you're staying in rural areas without a charger at your hotel, the hybrid SUV is probably the safer bet—it's economical, automatic, and you can just refuel at any petrol station."
+        },
+        {
+          "speaker": "Traveller",
+          "text": "That makes a lot of sense. Let's go with the hybrid SUV, as long as there's definitely no extra daily charge for the upgrade."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Zero extra cost—it's complimentary on our end. Now, before I print the agreement, let's quickly go over the insurance. Your booking includes standard collision cover with a 1,200-euro excess, which we hold as a temporary deposit on your credit card. Would you like to add our full zero-excess protection for twenty-four euros a day?"
+        },
+        {
+          "speaker": "Traveller",
+          "text": "Thanks for explaining that clearly, but I'll pass on the extra cover. I already have annual car-hire excess insurance through my travel policy, so I'm comfortable leaving the temporary deposit on my card."
+        },
+        {
+          "speaker": "Agent",
+          "text": "No problem at all—just make sure you inspect the car carefully in the car park and take photos of any existing scratches before you drive out. If you spot anything that isn't marked on the condition sheet, let the attendant at the exit booth know."
+        },
+        {
+          "speaker": "Traveller",
+          "text": "Will do, I always take a quick walk-around video just in case. And what's the fuel policy on the hybrid?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "It's full-to-full. You'll receive it with a full tank, and as long as you bring it back full—there's a petrol station two minutes from the airport entrance—you won't pay any refuelling fees. Also, mileage is unlimited within the country, though please let us know if you plan to cross the border."
+        },
+        {
+          "speaker": "Traveller",
+          "text": "I'm staying within the country the whole trip, so that's ideal. One last thing: my flight back on Sunday is at eight in the morning. Is the desk open at six, or is there a key drop-off box?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The desk opens at seven, so for a six o'clock return you just park in the designated EuroDrive bays, lock the car, and drop the keys into the secure slot beside the office door. We'll email you the final inspection receipt by nine."
+        },
+        {
+          "speaker": "Traveller",
+          "text": "Perfect, everything is crystal clear. Where do I sign?"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Pull up [a reservation]",
+          "meaning": "Buscar o abrir (una reserva en el sistema)."
+        },
+        {
+          "term": "Short on [something]",
+          "meaning": "Escaso de / con poca disponibilidad de algo."
+        },
+        {
+          "term": "Real-world range",
+          "meaning": "Autonomía real (en condiciones normales de conducción)."
+        },
+        {
+          "term": "Safer bet",
+          "meaning": "Apuesta más segura / opción menos arriesgada."
+        },
+        {
+          "term": "Complimentary",
+          "meaning": "Gratuito / de cortesía."
+        },
+        {
+          "term": "Excess",
+          "meaning": "Franquicia del seguro (importe máximo que cubre el cliente en caso de daño)."
+        },
+        {
+          "term": "Pass on [something]",
+          "meaning": "Rechazar o prescindir de algo educadamente."
+        },
+        {
+          "term": "Condition sheet",
+          "meaning": "Hoja de estado o inspección del vehículo."
+        },
+        {
+          "term": "Full-to-full",
+          "meaning": "Política de depósito lleno-lleno."
+        },
+        {
+          "term": "Unlimited mileage",
+          "meaning": "Kilometraje ilimitado."
+        },
+        {
+          "term": "Key drop-off box",
+          "meaning": "Buzón de devolución de llaves fuera de horario."
+        }
+      ]
+    }
+  ]
+}

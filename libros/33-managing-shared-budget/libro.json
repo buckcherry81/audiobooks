@@ -1,0 +1,124 @@
+{
+  "id": "33-managing-shared-budget",
+  "titulo": "Managing a Shared Budget",
+  "nivel": "B2",
+  "descripcion": "Una pareja que acaba de mudarse junta acuerda cómo organizar sus gastos comunes: evalúan si repartir al 50 % o de forma proporcional a sus ingresos, abrir una cuenta conjunta y crear un pequeño colchón para imprevistos.",
+  "voces": {
+    "Maya": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Daniel": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Finding a Fair System",
+      "nivel": "B2",
+      "escenario": "Domingo por la tarde en el salón de su piso recién alquilado. Con las primeras facturas de luz, internet y compra sobre la mesa, Maya y Daniel diseñan un sistema sencillo para gestionar los gastos sin roces.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Maya",
+          "text": "Now that we've survived our first month living together, I think we should set up a proper system for shared bills. Tracking every supermarket receipt in a messaging app is already getting messy."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Agreed—half the time I forget who paid for the internet or the cleaning supplies. What do you think is the easiest way to handle it? Should we open a joint account just for household expenses?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Yes, a dedicated joint account makes total sense. We each keep our personal accounts for our own spending and savings, and on the first of every month we transfer a fixed amount into the joint one for rent, utilities, groceries, and eating out together."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "I like that—it keeps things transparent without feeling like we have to justify buying a new pair of trainers or a coffee. Now, how should we split the monthly contribution? Straight down the middle, fifty-fifty?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Let's be honest about the numbers. Since I earn roughly twenty percent more than you do at the moment, splitting everything fifty-fifty would leave you with much less disposable income at the end of the month. Wouldn't it feel fairer to contribute proportionally to what we each bring home?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "I really appreciate you bringing that up, Maya. At first I felt a bit awkward not paying an exact half, because I never want to feel like I'm not pulling my weight. On the other hand, if we split it proportionally—say fifty-five / forty-five—we're both contributing the same percentage of our salaries, so we can actually save at a similar pace."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Exactly! And if our salaries change next year, we simply adjust the ratio. Let's list the fixed monthly costs first: rent is 1,100 euros, electricity, water, and fibre come to around 160, and groceries are roughly 440. That's 1,700 euros in total."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "What if we round the monthly target up to 1,900 euros? That extra 200 a month would build a small joint buffer for things that pop up unexpectedly—like replacing a broken kettle, winter heating spikes, or booking a weekend trip."
+        },
+        {
+          "speaker": "Maya",
+          "text": "That's a brilliant idea. Having a dedicated buffer means we won't have to scramble or dip into our personal savings whenever a higher electricity bill arrives in January."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Should we check which online bank offers a free joint account with two debit cards and zero maintenance fees?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Yes, let's compare two or three tonight. And how about we do a quick ten-minute check-in after three months just to make sure the 1,900-euro estimate is accurate and neither of us feels stretched?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Deal. Honestly, talking about money is never the most romantic Sunday activity, but sorting it out early is going to save us a lot of headaches later."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Joint account",
+          "meaning": "Cuenta bancaria conjunta."
+        },
+        {
+          "term": "Household expenses",
+          "meaning": "Gastos del hogar."
+        },
+        {
+          "term": "Straight down the middle",
+          "meaning": "A partes iguales / al cincuenta por ciento."
+        },
+        {
+          "term": "Disposable income",
+          "meaning": "Ingresos disponibles (dinero libre tras pagar gastos fijos)."
+        },
+        {
+          "term": "Bring home [a salary]",
+          "meaning": "Ganar neto / llevar a casa (de sueldo)."
+        },
+        {
+          "term": "Pull one's weight",
+          "meaning": "Arrimar el hombro / aportar lo que corresponde."
+        },
+        {
+          "term": "Round up",
+          "meaning": "Redondear al alza."
+        },
+        {
+          "term": "Buffer",
+          "meaning": "Colchón financiero / margen de seguridad."
+        },
+        {
+          "term": "Heating spikes",
+          "meaning": "Picos de gasto en calefacción."
+        },
+        {
+          "term": "Dip into [savings]",
+          "meaning": "Echar mano de / tirar de (los ahorros)."
+        },
+        {
+          "term": "Feel stretched",
+          "meaning": "Ir justo o apurado de dinero."
+        }
+      ]
+    }
+  ]
+}

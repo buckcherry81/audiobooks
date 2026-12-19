@@ -1,0 +1,124 @@
+{
+  "id": "32-upgrading-home-setup",
+  "titulo": "Upgrading the Home Setup",
+  "nivel": "B2",
+  "descripcion": "Dos amigos charlan sobre renovar el equipo informático de casa: comparan portátiles según batería y memoria RAM, debaten entre discos duros locales y almacenamiento en la nube, y comentan cómo mejorar el Wi-Fi.",
+  "voces": {
+    "Elena": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Mark": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Specs, Backups & Wi-Fi",
+      "nivel": "B2",
+      "escenario": "Charla tomando un café. Elena quiere jubilar su portátil de seis años antes de que falle del todo y le pide opinión práctica a Mark para no gastar de más en características que no necesita.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Elena",
+          "text": "I think my old laptop is finally on its last legs, Mark. Yesterday the fan sounded like a jet engine just from opening ten browser tabs, and the battery barely lasts an hour off the charger."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Six years is a pretty decent run, to be fair. Are you looking to replace it with something lightweight for travelling, or does it mostly stay on your desk at home?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Mostly at home, plugged into an external monitor, though I do take it to coffee shops or on train journeys a couple of times a month. I'm torn between spending around seven hundred euros on a mid-range model or stretching my budget to a thousand for something that'll last another six years."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Honestly, it comes down to two specs that actually affect day-to-day speed: RAM and storage. Whatever you pick, don't settle for eight gigabytes of RAM anymore—sixteen is the bare minimum if you want it to stay snappy for the next five years."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Good to know, because the cheaper model I was eyeing only had eight gigabytes soldered onto the board, so I wouldn't even be able to upgrade it later. What about storage? Is 512 gigabytes enough, or should I pay extra for a full terabyte?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "Unless you're editing big video files or storing thousands of raw photos, 512 gigabytes is plenty—especially if you keep your archive on an external SSD or in the cloud."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Speaking of the cloud, I'm still a bit hesitant to keep everything online. On the one hand, automatic syncing is super convenient; on the other hand, I hate the idea of paying a monthly subscription forever just to access my own files."
+        },
+        {
+          "speaker": "Mark",
+          "text": "I get that. What I do is a mix of both: I keep my active work documents synced in the cloud so I can reach them from anywhere, and once a month I back up my photos and personal folders onto a small encrypted hard drive at home. That way, if one fails, I'm still covered."
+        },
+        {
+          "speaker": "Elena",
+          "text": "That's a really sensible balance—I might copy that system. Oh, and while I'm upgrading my desk setup, do you have any tips for weak Wi-Fi in the back bedroom? Video calls keep freezing whenever I close the door."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Before you spend money on a faster internet plan, check where your router is sitting. People often hide it inside a cabinet or behind the TV, which kills the signal. If moving it out into the open doesn't fix it, a simple two-node mesh system works much better than those cheap wall plug-in extenders."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Guilty as charged—my router is literally tucked behind the bookshelf! I'll move it out onto the hallway table tonight and see if that solves the dropouts before buying anything else."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Give that a go first, and send me the links to the two laptops you're considering later—I'll happily check the specs and tell you which one gives you better value for money."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "On its last legs",
+          "meaning": "En las últimas / a punto de estropearse del todo."
+        },
+        {
+          "term": "Be torn between [A and B]",
+          "meaning": "Dudar o debatirse entre dos opciones."
+        },
+        {
+          "term": "Stretch [one's] budget",
+          "meaning": "Estirar el presupuesto."
+        },
+        {
+          "term": "Bare minimum",
+          "meaning": "El mínimo imprescindible."
+        },
+        {
+          "term": "Snappy",
+          "meaning": "Ágil / rápido y fluido (al referirse a un ordenador o app)."
+        },
+        {
+          "term": "Upgrade",
+          "meaning": "Ampliar o mejorar (componentes o equipo)."
+        },
+        {
+          "term": "Back up [files]",
+          "meaning": "Hacer copia de seguridad."
+        },
+        {
+          "term": "Encrypted",
+          "meaning": "Cifrado / protegido mediante encriptación."
+        },
+        {
+          "term": "Guilty as charged",
+          "meaning": "Me declaro culpable / tienes toda la razón (en tono informal)."
+        },
+        {
+          "term": "Dropouts",
+          "meaning": "Cortes o caídas puntuales de conexión."
+        },
+        {
+          "term": "Value for money",
+          "meaning": "Relación calidad-precio."
+        }
+      ]
+    }
+  ]
+}
