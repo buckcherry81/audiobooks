@@ -69,6 +69,46 @@
       "idioma": "en-GB",
       "carpeta": "libros/07-insurance-dispute",
       "color": "#d97706"
+    },
+    {
+      "id": "08-walk-in-clinic",
+      "titulo": "At the Walk-in Clinic",
+      "subtitulo": "Describing Symptoms & Prescription",
+      "categoria": "Salud y Emergencias",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/08-walk-in-clinic",
+      "color": "#2563eb"
+    },
+    {
+      "id": "09-specialist-consultation",
+      "titulo": "The Specialist Consultation",
+      "subtitulo": "Test Results & Treatment Options",
+      "categoria": "Salud y Emergencias",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/09-specialist-consultation",
+      "color": "#d97706"
+    },
+    {
+      "id": "10-moving-in",
+      "titulo": "Moving In",
+      "subtitulo": "Flat Viewing, Utilities & House Rules",
+      "categoria": "Casa y Rutina Diaria",
+      "nivel": "B1+ / B2",
+      "idioma": "en-GB",
+      "carpeta": "libros/10-moving-in",
+      "color": "#2563eb"
+    },
+    {
+      "id": "11-lease-negotiation",
+      "titulo": "The Lease Negotiation",
+      "subtitulo": "Rent Increase, Repairs & Deposit Clauses",
+      "categoria": "Casa y Rutina Diaria",
+      "nivel": "B2+ / C1",
+      "idioma": "en-GB",
+      "carpeta": "libros/11-lease-negotiation",
+      "color": "#d97706"
     }
   ]
 }

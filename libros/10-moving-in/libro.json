@@ -1,0 +1,160 @@
+{
+  "id": "10-moving-in",
+  "titulo": "Moving In",
+  "nivel": "B1+ / B2",
+  "descripcion": "Visita a un piso de alquiler recién reformado: revisión de suministros, calefacción, normas de la comunidad y condiciones básicas antes de firmar.",
+  "voces": {
+    "Landlord": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    },
+    "Tenant": {
+      "lang": "en-US",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Viewing the Flat",
+      "nivel": "B1+ / B2",
+      "escenario": "Un piso luminoso de dos habitaciones en una tercera planta. La posible inquilina recorre la vivienda con el propietario para comprobar el estado de las instalaciones y aclarar los gastos.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Landlord",
+          "text": "Welcome! Come on in and take your time looking around. This is the main living area, and as you can see, it gets plenty of natural light in the afternoon."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Oh, it's much brighter than it looked in the photos! The wooden floors are in great shape, too. Has the flat been renovated recently?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Yes, we repainted the whole place last month and fitted a new kitchen worktop and dishwasher. Let me show you the kitchen and the utility balcony just off it."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "That's really handy. Is the washing machine included, or do I need to bring my own appliances?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "All the main appliances stay—fridge-freezer, oven, dishwasher, and washing machine. The flat is rented semi-furnished, so the sofa, dining table, and bed frame are included, though you'll need your own mattress topper or desk if you work from home."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "I actually do work remotely most days, so the second smaller bedroom would make a great home office. Speaking of which, is there fibre-optic internet already wired into the building?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Yes, there's a fibre socket right next to the TV point in the living room. The previous tenant had a 600-megabit connection and never had any issues with video calls."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Good to know. How do the utilities work here? Are any bills included in the monthly rent?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "The building community fees and council rubbish collection are included in the rent, so you don't have to worry about those. Electricity, gas, water, and internet are paid separately based on your own usage."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Makes sense. What kind of heating does the flat have? Winters can get pretty cold around here."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "It has individual gas central heating with a programmable thermostat in the hallway. All the windows are double-glazed, too, which keeps the heat in and blocks out street noise."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "That's a huge plus. Are there any specific building rules I should be aware of—like quiet hours or recycling?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Nothing out of the ordinary. Quiet hours run from eleven at night until eight in the morning, and there's a shared courtyard downstairs with clearly labelled bins for glass, paper, and plastics."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Sounds very reasonable. What about the deposit and the minimum stay?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "I ask for a one-month refundable security deposit, which is registered with the regional housing authority, and a standard twelve-month contract. After the first six months, you can give thirty days' notice if your plans change."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "That's very fair. When would the flat be available to move in?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "It's ready from the first of next month. If you'd like to go ahead, I just need proof of income and a copy of your ID so I can draw up the contract."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "I really like the place, and it ticks all my boxes. I can email you the documents tonight if that works for you."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Perfect. Once I receive them, I'll send over the draft contract tomorrow morning so you can read it through carefully before we sign."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "In great shape",
+          "meaning": "En muy buen estado."
+        },
+        {
+          "term": "Kitchen worktop",
+          "meaning": "Encimera de la cocina."
+        },
+        {
+          "term": "Appliances",
+          "meaning": "Electrodomésticos."
+        },
+        {
+          "term": "Semi-furnished",
+          "meaning": "Semiamueblado."
+        },
+        {
+          "term": "Wired into the building",
+          "meaning": "Con instalación/cableado ya tirado en el edificio."
+        },
+        {
+          "term": "Utilities / Bills",
+          "meaning": "Suministros (luz, agua, gas) / Facturas."
+        },
+        {
+          "term": "Community fees",
+          "meaning": "Gastos de comunidad."
+        },
+        {
+          "term": "Double-glazed",
+          "meaning": "De doble acristalamiento (ventanas)."
+        },
+        {
+          "term": "Quiet hours",
+          "meaning": "Horario de silencio / descanso vecinal."
+        },
+        {
+          "term": "Security deposit",
+          "meaning": "Fianza de alquiler."
+        },
+        {
+          "term": "Give thirty days' notice",
+          "meaning": "Avisar con treinta días de antelación."
+        },
+        {
+          "term": "Draw up the contract",
+          "meaning": "Redactar el contrato."
+        },
+        {
+          "term": "Tick all the boxes",
+          "meaning": "Cumplir todos los requisitos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "11-lease-negotiation",
+  "titulo": "The Lease Negotiation",
+  "nivel": "B2+ / C1",
+  "descripcion": "Al acercarse la renovación anual del contrato, un inquilino se reúne con su casero para negociar una subida de alquiler, exigir la reparación de humedades y la caldera, y aclarar las cláusulas de la fianza.",
+  "voces": {
+    "Tenant": {
+      "lang": "en-GB",
+      "pitch": 0.95,
+      "prefer": "male"
+    },
+    "Landlord": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Renewing the Contract",
+      "nivel": "B2+ / C1",
+      "escenario": "Reunión en una cafetería para revisar la renovación del contrato de alquiler. La propietaria ha propuesto subir la renta un diez por ciento, pero el inquilino señala reparaciones pendientes y pide condiciones más equilibradas.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Landlord",
+          "text": "Thanks for meeting up, Daniel. Since your current lease is up for renewal at the end of next month, I wanted to go over the new terms in person rather than just firing off an email."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "I appreciate that, Margaret. I've really enjoyed living in the flat over the past two years, and I'd certainly like to stay on. That said, I was a bit taken aback by the ten-percent rent increase you mentioned in your message."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "I completely understand why it feels steep. Unfortunately, my mortgage payments and building insurance have both gone up sharply this year, and comparable two-bedroom flats in the neighbourhood are now going for at least that much."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "I've been keeping an eye on local listings too, and while asking prices are high, the properties fetching those rates are either newly refurbished or include a parking space. In our flat, there are still two unresolved maintenance issues that we discussed back in the autumn."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "You mean the damp patch in the bathroom ceiling and the boiler pressure?"
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Exactly. The damp has spread slightly despite keeping the extractor fan running, and the boiler still loses pressure twice a week, which means I have to top it up manually before I can get hot water. Asking for a ten-percent hike while those repairs are still outstanding doesn't feel entirely fair."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "That's a fair point, Daniel—I should have chased the plumber harder. Let's separate the two things: I'll book a certified heating engineer next week to service or replace the faulty valve on the boiler, and I'll have a decorator treat and repaint the bathroom ceiling properly."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "That would make a big difference. If we can get both of those scheduled in writing as part of the renewal, I'm happy to meet you halfway on the rent. Rather than ten percent, would you consider a four-percent increase—bringing it from 1,100 to 1,145 euros—in exchange for a two-year commitment?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Four percent is a bit lower than I'd budgeted for, honestly. What if we settle on five percent—1,155 euros—and I lock that rate in for twenty-four months with no further inflation adjustments during that period?"
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Having a locked-in rate for two years is definitely worth something to me, especially with how unpredictable the market is. I can agree to 1,155 euros, provided the boiler and damp repairs are completed within thirty days of signing."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Deal. I'll add a specific maintenance addendum to the renewal agreement so it's down in black and white."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "One last thing before we wrap up: I noticed in the draft renewal that there's a new clause requiring a professional end-of-tenancy deep clean deducted automatically from the deposit."
+        },
+        {
+          "speaker": "Landlord",
+          "text": "Ah, that's just standard wording from the template my letting agent sent over—it's meant to ensure the flat is handed back in the same condition."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "I have no problem returning the flat spotless, as I always keep it well looked after, but an automatic deduction from the deposit isn't actually enforceable if the property is already clean. Could we reword that to say the flat must be returned in the same standard of cleanliness as at check-in, subject to normal wear and tear?"
+        },
+        {
+          "speaker": "Landlord",
+          "text": "You're right, there's no need to be heavy-handed about it—you've been a model tenant and always paid on the dot. I'll amend that clause and send the revised renewal over by Friday."
+        },
+        {
+          "speaker": "Tenant",
+          "text": "Brilliant, Margaret. Thanks for being so reasonable about all of this."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Up for renewal",
+          "meaning": "Próximo a renovarse (un contrato)."
+        },
+        {
+          "term": "Taken aback",
+          "meaning": "Desconcertado / pillado por sorpresa."
+        },
+        {
+          "term": "Steep [increase/price]",
+          "meaning": "Elevado / pronunciado (una subida o precio)."
+        },
+        {
+          "term": "Fetch [a rate/price]",
+          "meaning": "Alcanzar o conseguir un determinado precio en el mercado."
+        },
+        {
+          "term": "Damp patch",
+          "meaning": "Mancha de humedad."
+        },
+        {
+          "term": "Outstanding [repairs]",
+          "meaning": "Pendientes (reparaciones o asuntos sin resolver)."
+        },
+        {
+          "term": "Meet [someone] halfway",
+          "meaning": "Llegar a un punto intermedio / ceder ambos."
+        },
+        {
+          "term": "Lock in a rate",
+          "meaning": "Congelar o fijar una tarifa durante un periodo."
+        },
+        {
+          "term": "In black and white",
+          "meaning": "Por escrito / negro sobre blanco."
+        },
+        {
+          "term": "End-of-tenancy",
+          "meaning": "De fin de contrato de alquiler."
+        },
+        {
+          "term": "Enforceable",
+          "meaning": "Legalmente exigible / aplicable."
+        },
+        {
+          "term": "Heavy-handed",
+          "meaning": "Excesivamente estricto o severo."
+        },
+        {
+          "term": "On the dot",
+          "meaning": "Con total puntualidad / clavado."
+        }
+      ]
+    }
+  ]
+}
