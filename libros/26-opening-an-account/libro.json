@@ -1,0 +1,144 @@
+{
+  "id": "26-opening-an-account",
+  "titulo": "Opening an Account",
+  "nivel": "B1+ / B2",
+  "descripcion": "Un cliente acude a una sucursal bancaria para abrir una cuenta corriente: pregunta por comisiones de mantenimiento, transferencias internacionales, domiciliación de recibos y activación de la tarjeta de débito.",
+  "voces": {
+    "Clerk": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Customer": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "At the Bank Branch",
+      "nivel": "B1+ / B2",
+      "escenario": "Sucursal bancaria un miércoles por la mañana. El cliente acaba de empezar un nuevo trabajo y quiere abrir una cuenta sin comisiones para domiciliar su nómina y gestionar pagos diarios.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Clerk",
+          "text": "Good morning! Welcome to MetroBank. Please take a seat. How can I help you today?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Good morning. I'd like to open a standard current account. I'm starting a new job next week, and I want to have my salary paid directly into it."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Certainly, I'd be happy to set that up for you. Have you brought a valid photo ID and proof of address with you today?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, I've got my passport and my recent rental contract right here. Before we fill out the forms, could you walk me through the fees? I want to make sure there are no hidden charges."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. Our Everyday Account has zero monthly maintenance fees, as long as you have a regular monthly income of at least 800 euros paid in, or you make at least three card payments a month."
+        },
+        {
+          "speaker": "Customer",
+          "text": "That won't be a problem at all. What about cash withdrawals from ATMs?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Withdrawals are completely free at all MetroBank cash machines and at partner networks across the country. If you use a third-party ATM, the operator might charge a small fee, which will always show up on screen before you confirm."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Good to know. I also send money abroad to my family a few times a year. How do international transfers work with this account?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Standard euro transfers within the SEPA zone are completely free and usually arrive the same day. For transfers in other currencies—like British pounds or US dollars—we charge a flat fee of five euros plus a small exchange-rate markup."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Okay, that's pretty clear. Can I also set up direct debits for my electricity and internet bills through online banking?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, once your account is active, you can manage all your direct debits and standing orders straight from the website or the app. You can also set up instant alerts whenever money leaves your account."
+        },
+        {
+          "speaker": "Customer",
+          "text": "That's really useful. Does the account come with a debit card straight away?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, a contactless debit card is included at no extra cost. It takes about five working days to arrive by post, and your PIN will be sent separately for security—though you can also view your PIN in your online banking portal."
+        },
+        {
+          "speaker": "Customer",
+          "text": "And what if I ever accidentally spend more than I have in the account? Is there an overdraft?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "By default, we keep overdrafts switched off so you can't accidentally go into the red and pay interest. If you ever want an arranged overdraft buffer later on, you can apply for one online."
+        },
+        {
+          "speaker": "Customer",
+          "text": "I'd definitely rather keep it switched off for now. Everything sounds straightforward—let's go ahead and open the account."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Wonderful. Let me scan your passport and rental contract, and I'll print out your IBAN straight away so you can give it to your employer today."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Current account",
+          "meaning": "Cuenta corriente (en inglés US: checking account)."
+        },
+        {
+          "term": "Proof of address",
+          "meaning": "Justificante de domicilio."
+        },
+        {
+          "term": "Hidden charges",
+          "meaning": "Comisiones o cargos ocultos."
+        },
+        {
+          "term": "Maintenance fees",
+          "meaning": "Comisiones de mantenimiento."
+        },
+        {
+          "term": "Cash withdrawals",
+          "meaning": "Retiradas de efectivo (en cajero)."
+        },
+        {
+          "term": "Flat fee",
+          "meaning": "Tarifa fija / comisión fija."
+        },
+        {
+          "term": "Exchange-rate markup",
+          "meaning": "Margen o recargo sobre el tipo de cambio."
+        },
+        {
+          "term": "Direct debit",
+          "meaning": "Domiciliación bancaria (recibos)."
+        },
+        {
+          "term": "Standing order",
+          "meaning": "Transferencia periódica programada."
+        },
+        {
+          "term": "Overdraft",
+          "meaning": "Descubierto bancario (quedarse en números rojos)."
+        },
+        {
+          "term": "Go into the red",
+          "meaning": "Quedarse en números rojos / en saldo negativo."
+        }
+      ]
+    }
+  ]
+}

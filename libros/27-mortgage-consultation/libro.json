@@ -1,0 +1,128 @@
+{
+  "id": "27-mortgage-consultation",
+  "titulo": "The Mortgage Consultation",
+  "nivel": "B2+ / C1",
+  "descripcion": "Reunión con un asesor hipotecario para evaluar la compra de una vivienda: comparación entre tipo fijo y variable, productos vinculados, comisiones de amortización anticipada y ratio de endeudamiento.",
+  "voces": {
+    "Advisor": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Buyer": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Weighing the Terms",
+      "nivel": "B2+ / C1",
+      "escenario": "Despacho de un asesor hipotecario independiente. La compradora tiene ahorrado el 25 % del valor de un piso y quiere comparar ofertas antes de firmar las arras.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Advisor",
+          "text": "Thanks for sending over your payslips and tax returns in advance, Sofia. I've run the affordability numbers, and you're in a strong position—your debt-to-income ratio sits comfortably under thirty percent, and having a twenty-five-percent deposit gives us access to the best loan-to-value tiers."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "That's reassuring to hear, David. My main dilemma right now is deciding between a fixed-rate mortgage and a variable one. With interest rates having fluctuated so much over the last few years, I'm wary of locking in at the wrong moment."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "It's the classic trade-off between predictability and potential savings. Right now, our most competitive thirty-year fixed rate is 2.95 percent APR—provided you meet a couple of bundling conditions. A variable mortgage starts slightly lower, at Euribor plus 0.65 percent, but your monthly repayments will reset every twelve months."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Honestly, I'd rather pay a tiny premium for peace of mind than lie awake worrying about central bank announcements. What exactly are those bundling conditions you mentioned? I've heard banks often claw back the discount through overpriced insurance."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "You've done your homework—and you're right to scrutinise the fine print. To get the 2.95 percent headline rate, this lender requires salary direct deposit, home insurance, and a life insurance policy. Without the life insurance, the rate bumps up by 0.30 percent. We should run the total cost side by side, because sometimes taking the slightly higher rate and buying cheaper independent cover saves you thousands over the life of the loan."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Definitely—let's compare the true APR including all linked products. Another priority for me is flexibility: I'm hoping to make lump-sum overpayments every couple of years to shave time off the term. Are there steep early repayment penalties?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "On a fixed-rate mortgage, lenders are legally allowed to charge an early repayment fee, but only if the bank actually suffers a financial loss due to market rates having dropped below your contract rate. Even then, it's capped by law. Some lenders waive partial overpayment fees altogether up to twenty-five percent of the outstanding principal per year."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Having a penalty-free overpayment allowance would be a huge plus. And just to be completely clear on upfront costs: besides the deposit, how much extra cash should I ring-fence for closing costs?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "As a rule of thumb, set aside roughly ten percent of the purchase price to cover property transfer tax, notary fees, land registry charges, and the independent property valuation. The lender covers the mortgage deed fees, so you won't be hit with those."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Okay, I've factored in ten percent for taxes and fees, so my cash buffer is intact. What's the next step if I want to get an agreement in principle before making a formal offer on the flat?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "I'll put together a side-by-side comparison of three lenders by tomorrow morning—showing both the bundled and unbundled scenarios. Once you pick your preferred option, we can submit the formal application and usually have a binding offer within ten working days."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Brilliant, David. That gives me a much clearer picture to negotiate with the estate agent."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Debt-to-income ratio",
+          "meaning": "Ratio de endeudamiento (porcentaje de ingresos destinado a pagar deudas)."
+        },
+        {
+          "term": "Loan-to-value (LTV)",
+          "meaning": "Porcentaje de financiación sobre el valor de tasación o compra."
+        },
+        {
+          "term": "Fixed-rate / Variable-rate",
+          "meaning": "A tipo fijo / a tipo variable."
+        },
+        {
+          "term": "APR (Annual Percentage Rate)",
+          "meaning": "TAE (Tasa Anual Equivalente)."
+        },
+        {
+          "term": "Bundling conditions",
+          "meaning": "Condiciones de vinculación (contratar seguros o productos extra para bajar el interés)."
+        },
+        {
+          "term": "Claw back",
+          "meaning": "Recuperar por otro lado (lo que se rebaja inicialmente)."
+        },
+        {
+          "term": "Scrutinise the fine print",
+          "meaning": "Examinar con lupa la letra pequeña."
+        },
+        {
+          "term": "Lump-sum overpayment",
+          "meaning": "Amortización anticipada (aportación extraordinaria de capital)."
+        },
+        {
+          "term": "Early repayment penalty",
+          "meaning": "Comisión por amortización anticipada."
+        },
+        {
+          "term": "Outstanding principal",
+          "meaning": "Capital pendiente de amortizar."
+        },
+        {
+          "term": "Closing costs",
+          "meaning": "Gastos de compraventa y formalización (impuestos, notaría, registro)."
+        },
+        {
+          "term": "Agreement in principle",
+          "meaning": "Preaprobación hipotecaria."
+        }
+      ]
+    }
+  ]
+}
