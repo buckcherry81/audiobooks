@@ -1,0 +1,164 @@
+{
+  "id": "08-walk-in-clinic",
+  "titulo": "At the Walk-in Clinic",
+  "nivel": "B1+ / B2",
+  "descripcion": "Un paciente acude a una clínica sin cita previa con tos persistente, fiebre y congestión en el pecho; explica sus síntomas, pasa la exploración y recibe las indicaciones de la receta.",
+  "voces": {
+    "Doctor": {
+      "lang": "en-GB",
+      "pitch": 1.0,
+      "prefer": "female"
+    },
+    "Patient": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Checking the Symptoms",
+      "nivel": "B1+ / B2",
+      "escenario": "Consulta de medicina general en una clínica sin cita previa. El paciente lleva cinco días encontrándose mal y decidió acudir porque la tos empeoró anoche.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Doctor",
+          "text": "Good morning, please come in and take a seat. I'm Dr. Patel. What brings you into the clinic today?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Good morning, doctor. I've been feeling pretty rough since Monday, and I thought it was just a common cold, but it's actually getting worse instead of better."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "I see. Could you talk me through your main symptoms?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Well, it started with a sore throat and a runny nose, which have mostly cleared up now. The main problem is a deep, heavy cough that keeps me awake at night. My chest feels quite tight, and I've had a mild fever on and off for the last two days."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Right. When you cough, is it a dry cough, or are you bringing anything up?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "It was dry at first, but since yesterday morning it's been quite chesty. I also feel completely exhausted, even after sleeping for nine hours."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Are you having any shortness of breath when you walk around, or any sharp pain in your chest when you take a deep breath?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "No sharp pain, thankfully. I do feel a bit out of breath if I climb the stairs quickly, though, which isn't normal for me."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Okay, let's check your temperature and listen to your lungs. First, I'll just pop this thermometer in your ear... Thirty-eight point one, so you do have a slight fever. Now, could you sit up straight and take slow, deep breaths through your mouth while I listen to your chest?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Sure, no problem."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Breathe in... and out. One more time, please... Okay, you can breathe normally now. I can hear a bit of crackling in your lower left lung, which points to a mild chest infection, likely acute bronchitis."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Oh, I'm glad I came in then. Do I need antibiotics for that?"
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Because your fever has lasted over forty-eight hours and I can hear congestion in your lung, I am going to prescribe a five-day course of antibiotics. Before I write it out, do you have any drug allergies, or are you taking any regular medication?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "No allergies that I know of, and I'm not on any regular medication. I've just been taking over-the-counter paracetamol for the fever and some cough syrup."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "That's fine—you can keep taking paracetamol every six hours if your temperature goes up or you have body aches. As for the antibiotics, you need to take one capsule three times a day, ideally with food so it doesn't upset your stomach."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Got it. Should I stop taking them as soon as I start feeling better?"
+        },
+        {
+          "speaker": "Doctor",
+          "text": "No, that's really important: make sure you finish the entire five-day course, even if you feel completely fine after three days. Otherwise, the infection can come back stronger."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Understood. Is there a pharmacy nearby where I can pick up the prescription?"
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Yes, there's one right across the street from the clinic entrance. I've sent the prescription electronically, so you just need to give them your name and date of birth. Drink plenty of fluids, get some proper rest, and if you don't start improving within three days—or if your breathing gets worse—come straight back to see us."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Will do. Thank you very much for your help, doctor."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "You're welcome. Take care and hope you feel better soon."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Walk-in clinic",
+          "meaning": "Clínica de atención sin cita previa."
+        },
+        {
+          "term": "Feeling rough",
+          "meaning": "Encontrarse fatal / hecho polvo (coloquial)."
+        },
+        {
+          "term": "Talk [someone] through",
+          "meaning": "Explicar algo paso a paso o en detalle."
+        },
+        {
+          "term": "Sore throat / Runny nose",
+          "meaning": "Dolor de garganta / Moqueo nasal."
+        },
+        {
+          "term": "Chesty cough",
+          "meaning": "Tos productiva / con flema (frente a dry cough, tos seca)."
+        },
+        {
+          "term": "Shortness of breath",
+          "meaning": "Falta de aire / dificultad para respirar."
+        },
+        {
+          "term": "Chest infection",
+          "meaning": "Infección respiratoria / de pecho."
+        },
+        {
+          "term": "Course of antibiotics",
+          "meaning": "Ciclo o tratamiento completo de antibióticos."
+        },
+        {
+          "term": "Over-the-counter",
+          "meaning": "De venta libre (medicamentos sin receta)."
+        },
+        {
+          "term": "Upset your stomach",
+          "meaning": "Sentar mal al estómago / provocar molestias gástricas."
+        },
+        {
+          "term": "Pick up a prescription",
+          "meaning": "Recoger los medicamentos de una receta en la farmacia."
+        },
+        {
+          "term": "Drink plenty of fluids",
+          "meaning": "Beber abundantes líquidos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "09-specialist-consultation",
+  "titulo": "The Specialist Consultation",
+  "nivel": "B2+ / C1",
+  "descripcion": "En la consulta de un especialista, una paciente revisa los resultados de una resonancia magnética y unos análisis de sangre, pregunta por posibles efectos secundarios y evalúa las opciones de tratamiento.",
+  "voces": {
+    "Specialist": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Patient": {
+      "lang": "en-US",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Reviewing the MRI Results",
+      "nivel": "B2+ / C1",
+      "escenario": "Consulta de neurología en un hospital privado. La paciente acude a una cita de seguimiento para comentar los resultados de una resonancia cervical tras sufrir hormigueo y entumecimiento en el brazo derecho.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Specialist",
+          "text": "Good afternoon, Ms. Navarro. Please take a seat. Thank you for coming back in so promptly. I've reviewed both your cervical MRI scan and the blood panel we ordered last month."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Good afternoon, Dr. Collins. To be honest, I've been a little on edge waiting for the results, especially since the numbness in my right hand hasn't really eased up."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Completely understandable, so let me put your mind at rest straight away: there is nothing sinister on the scan. Your blood work came back entirely within normal ranges, which rules out vitamin deficiencies or underlying inflammatory conditions."
+        },
+        {
+          "speaker": "Patient",
+          "text": "That's a huge relief to hear. So what's actually causing the tingling and numbness down my arm?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "The MRI shows a mild-to-moderate disc herniation between the C5 and C6 vertebrae in your neck. Essentially, the disc is bulging slightly and pressing on the nerve root that travels down into your right shoulder and fingers. That compression explains the pins and needles and the occasional weakness when you grip objects."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Right, that makes a lot of sense—it always flares up after I spend a long day hunched over my laptop. Does a herniated disc usually mean I'm looking at surgery?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Not at all, and I want to reassure you on that front. In roughly eighty-five percent of cases like yours, we achieve a full or near-full recovery through conservative, non-surgical management. Surgery is strictly a last resort if there is progressive nerve damage or if pain remains debilitating after several months."
+        },
+        {
+          "speaker": "Patient",
+          "text": "I'm very glad to hear that. What would the conservative treatment plan look like in practice?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "We'd take a two-pronged approach. First, I'm going to refer you to a specialist physiotherapist for targeted cervical traction and posture rehabilitation. Second, to calm down the nerve irritation in the short term, I'd recommend a low dose of a nerve-pain medication alongside a short course of anti-inflammatories."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Before we go ahead with the nerve medication, could you walk me through the potential side effects? I drive every day and need to stay sharp for work, so I'm wary of anything that causes heavy drowsiness."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "That's a very valid concern. The medication can cause mild drowsiness or light-headedness during the first week while your body adjusts. That's why we start on a very low dose taken strictly at bedtime, and only titrate it upwards if necessary. Most patients tolerate it well without any daytime grogginess."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Okay, taking it at night sounds manageable. And what if the physiotherapy and medication don't relieve the numbness after six or eight weeks?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "If your symptoms plateau, the next intermediate step before ever considering surgery would be a targeted steroid injection under imaging guidance to reduce the swelling directly around the nerve root. However, given how mild the compression looks on the scan, I'm optimistic you'll respond well to physio."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Are there any red-flag symptoms I should watch out for in the meantime?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Yes—if you notice sudden, significant loss of strength in your arm, difficulty with fine motor tasks like buttoning a shirt, or any numbness spreading to your legs, you should contact my office immediately rather than waiting for our follow-up."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Understood, I'll keep a close eye on that. Thank you for explaining everything so clearly, doctor—I feel much more in control of this now."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "My pleasure. I'll print out the physiotherapy referral and your treatment summary right now, and we'll book a follow-up appointment in six weeks to track your progress."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "On edge",
+          "meaning": "Nervioso, tenso o intranquilo."
+        },
+        {
+          "term": "Put [one's] mind at rest",
+          "meaning": "Tranquilizar a alguien / quitarle la preocupación."
+        },
+        {
+          "term": "Blood work / Blood panel",
+          "meaning": "Análisis de sangre / analítica completa."
+        },
+        {
+          "term": "Underlying condition",
+          "meaning": "Afección o enfermedad subyacente."
+        },
+        {
+          "term": "Pins and needles",
+          "meaning": "Hormigueo (en manos, brazos o piernas)."
+        },
+        {
+          "term": "Flare up",
+          "meaning": "Empeorar de repente / tener un brote o repunte de síntomas."
+        },
+        {
+          "term": "Conservative management",
+          "meaning": "Tratamiento conservador (no quirúrgico)."
+        },
+        {
+          "term": "Two-pronged approach",
+          "meaning": "Enfoque doble / en dos frentes."
+        },
+        {
+          "term": "Wary of",
+          "meaning": "Receloso o cauteloso respecto a algo."
+        },
+        {
+          "term": "Drowsiness / Grogginess",
+          "meaning": "Somnolencia / aturdimiento."
+        },
+        {
+          "term": "Titrate [a dose]",
+          "meaning": "Ajustar gradualmente la dosis de un medicamento."
+        },
+        {
+          "term": "Plateau",
+          "meaning": "Estancarse (dejar de mejorar)."
+        },
+        {
+          "term": "Red-flag symptoms",
+          "meaning": "Síntomas de alarma / señales de alerta médica."
+        }
+      ]
+    }
+  ]
+}
