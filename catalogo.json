@@ -5,7 +5,7 @@
       "titulo": "The Grand Horizon Hotel",
       "subtitulo": "Check-in & Room Issue",
       "categoria": "Viajes y Transporte",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/01-grand-horizon-hotel",
       "color": "#2563eb"
@@ -15,7 +15,7 @@
       "titulo": "The Missed Connection",
       "subtitulo": "Rebooking & Checked Luggage",
       "categoria": "Viajes y Transporte",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/02-missed-connection",
       "color": "#2563eb"
@@ -25,7 +25,7 @@
       "titulo": "The Compensation Claim",
       "subtitulo": "Flight Delay & Passenger Rights",
       "categoria": "Viajes y Transporte",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/03-compensation-claim",
       "color": "#d97706"
@@ -35,7 +35,7 @@
       "titulo": "Dinner for Four",
       "subtitulo": "Ordering, Allergies & Splitting the Bill",
       "categoria": "Comida y Restaurantes",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/04-dinner-for-four",
       "color": "#2563eb"
@@ -45,7 +45,7 @@
       "titulo": "A Disappointing Evening",
       "subtitulo": "Handling a Poor Dish & Billing Error",
       "categoria": "Comida y Restaurantes",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/05-disappointing-evening",
       "color": "#d97706"
@@ -55,7 +55,7 @@
       "titulo": "The Faulty Laptop",
       "subtitulo": "Returns, Warranty & Replacement",
       "categoria": "Compras y Servicios",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/06-faulty-laptop",
       "color": "#2563eb"
@@ -65,7 +65,7 @@
       "titulo": "The Insurance Dispute",
       "subtitulo": "Contesting a Rejected Coverage Claim",
       "categoria": "Compras y Servicios",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/07-insurance-dispute",
       "color": "#d97706"
@@ -75,7 +75,7 @@
       "titulo": "At the Walk-in Clinic",
       "subtitulo": "Describing Symptoms & Prescription",
       "categoria": "Salud y Emergencias",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/08-walk-in-clinic",
       "color": "#2563eb"
@@ -85,7 +85,7 @@
       "titulo": "The Specialist Consultation",
       "subtitulo": "Test Results & Treatment Options",
       "categoria": "Salud y Emergencias",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/09-specialist-consultation",
       "color": "#d97706"
@@ -95,7 +95,7 @@
       "titulo": "Moving In",
       "subtitulo": "Flat Viewing, Utilities & House Rules",
       "categoria": "Casa y Rutina Diaria",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/10-moving-in",
       "color": "#2563eb"
@@ -105,7 +105,7 @@
       "titulo": "The Lease Negotiation",
       "subtitulo": "Rent Increase, Repairs & Deposit Clauses",
       "categoria": "Casa y Rutina Diaria",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/11-lease-negotiation",
       "color": "#d97706"
@@ -115,7 +115,7 @@
       "titulo": "Catching Up Over Coffee",
       "subtitulo": "Reconnecting, Work Updates & Weekend Plans",
       "categoria": "Charla informal y Socializar",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/12-catching-up-over-coffee",
       "color": "#2563eb"
@@ -125,7 +125,7 @@
       "titulo": "The Networking Mixer",
       "subtitulo": "Breaking the Ice & Building Rapport",
       "categoria": "Charla informal y Socializar",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/13-networking-mixer",
       "color": "#d97706"
@@ -135,7 +135,7 @@
       "titulo": "City vs. Countryside",
       "subtitulo": "Weighing Lifestyle, Stress & Convenience",
       "categoria": "Emociones, Opiniones y Debates",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/14-city-vs-countryside",
       "color": "#2563eb"
@@ -145,7 +145,7 @@
       "titulo": "The AI Dilemma",
       "subtitulo": "Automation, Creativity & Nuanced Debate",
       "categoria": "Emociones, Opiniones y Debates",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/15-ai-dilemma",
       "color": "#d97706"
@@ -155,7 +155,7 @@
       "titulo": "Weekend Plans & Cinema",
       "subtitulo": "Movies, TV Series & Hiking Route",
       "categoria": "Ocio, Cultura y Deporte",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/16-weekend-plans-cinema",
       "color": "#2563eb"
@@ -165,7 +165,7 @@
       "titulo": "The Art Exhibition",
       "subtitulo": "Cultural Critique, Tourism & Modern Sport",
       "categoria": "Ocio, Cultura y Deporte",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/17-art-exhibition",
       "color": "#d97706"
@@ -175,7 +175,7 @@
       "titulo": "The Project Kick-off",
       "subtitulo": "Task Allocation, Deadlines & Blockers",
       "categoria": "Trabajo y reuniones",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/18-project-kick-off",
       "color": "#2563eb"
@@ -185,7 +185,7 @@
       "titulo": "The Salary Review",
       "subtitulo": "Negotiating a Raise & Promotion",
       "categoria": "Trabajo y reuniones",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/19-salary-review",
       "color": "#d97706"
@@ -195,7 +195,7 @@
       "titulo": "The IT Helpdesk Call",
       "subtitulo": "VPN Access, Permissions & Cloud Sync",
       "categoria": "Tecnología e internet",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/20-it-helpdesk-call",
       "color": "#2563eb"
@@ -205,7 +205,7 @@
       "titulo": "The Cybersecurity Incident",
       "subtitulo": "Phishing Breach, Mitigation & Prevention",
       "categoria": "Tecnología e internet",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/21-cybersecurity-incident",
       "color": "#d97706"
@@ -215,7 +215,7 @@
       "titulo": "The Green Commute",
       "subtitulo": "Low-Emission Zones, Transit & Heatwaves",
       "categoria": "Naturaleza, clima y ciudad",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/22-green-commute",
       "color": "#2563eb"
@@ -225,7 +225,7 @@
       "titulo": "Urban Sustainability",
       "subtitulo": "Water Scarcity, Renewables & City Growth",
       "categoria": "Naturaleza, clima y ciudad",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/23-urban-sustainability",
       "color": "#d97706"
@@ -235,7 +235,7 @@
       "titulo": "The Family Gathering",
       "subtitulo": "Organising Dinner, Quirks & Family Dynamics",
       "categoria": "Familia, Relaciones y Personalidad",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/24-family-gathering",
       "color": "#2563eb"
@@ -245,7 +245,7 @@
       "titulo": "Setting Healthy Boundaries",
       "subtitulo": "Navigating Personal Limits & Conflict",
       "categoria": "Familia, Relaciones y Personalidad",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/25-setting-healthy-boundaries",
       "color": "#d97706"
@@ -255,7 +255,7 @@
       "titulo": "Opening an Account",
       "subtitulo": "Fees, International Transfers & Card Setup",
       "categoria": "Dinero, Bancos y Finanzas",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/26-opening-an-account",
       "color": "#2563eb"
@@ -265,7 +265,7 @@
       "titulo": "The Mortgage Consultation",
       "subtitulo": "Fixed vs. Variable Rates & Affordability",
       "categoria": "Dinero, Bancos y Finanzas",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/27-mortgage-consultation",
       "color": "#d97706"
@@ -275,7 +275,7 @@
       "titulo": "Enrolling in a Course",
       "subtitulo": "Placement Test, Schedule & Certification",
       "categoria": "Educación y Aprendizaje",
-      "nivel": "B1+ / B2",
+      "nivel": "B1+",
       "idioma": "en-GB",
       "carpeta": "libros/28-enrolling-in-a-course",
       "color": "#2563eb"
@@ -285,7 +285,7 @@
       "titulo": "Lifelong Learning & Reskilling",
       "subtitulo": "Degrees vs. Continuous Self-Education",
       "categoria": "Educación y Aprendizaje",
-      "nivel": "B2+ / C1",
+      "nivel": "C1",
       "idioma": "en-GB",
       "carpeta": "libros/29-lifelong-learning-reskilling",
       "color": "#d97706"
