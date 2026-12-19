@@ -1,0 +1,132 @@
+{
+  "id": "15-ai-dilemma",
+  "titulo": "The AI Dilemma",
+  "nivel": "B2+ / C1",
+  "descripcion": "Dos profesionales con puntos de vista opuestos debaten sobre el impacto de la inteligencia artificial en el empleo y la creatividad, defendiendo sus argumentos con matices y diplomacia.",
+  "voces": {
+    "David": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "Hannah": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Tool or Threat?",
+      "nivel": "B2+ / C1",
+      "escenario": "Charla tras una cena entre amigos. David, ingeniero de software, ve la IA como un multiplicador de productividad inevitable; Hannah, editora y escritora, expresa su preocupación por la pérdida de criterio humano y el empleo.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Hannah",
+          "text": "I'll be honest, David—every time I read another headline about generative AI replacing entire departments, I find it hard to share your optimism. To me, it feels less like a helpful assistant and more like a race to the bottom on quality."
+        },
+        {
+          "speaker": "David",
+          "text": "I hear where you're coming from, Hannah, and I don't think those concerns are unfounded at all. That said, I think we tend to conflate poor implementation by short-sighted companies with the technology itself. Used properly, it's a force multiplier that strips away tedious grunt work."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "In theory, yes—nobody misses formatting spreadsheets or transcribing three-hour meetings. My issue is that companies aren't stopping at grunt work. They're using it to churn out generic articles, illustrations, and customer support scripts, and then wondering why everything feels hollow."
+        },
+        {
+          "speaker": "David",
+          "text": "That's a completely fair criticism. There's definitely a flood of low-effort content out there right now. However, I'd argue that's a temporary phase. Once audiences get tired of bland, automated output, genuine human perspective and originality will actually become more valuable, not less."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I wish I were as convinced as you are. My worry is about the pipeline of talent. If entry-level roles—the junior copywriters, analysts, and programmers—are automated away, how is the next generation supposed to learn the craft and develop senior-level judgement?"
+        },
+        {
+          "speaker": "David",
+          "text": "Now that's a point I genuinely wrestle with. You're right: if you only ever review AI-generated drafts without ever having struggled to build something from scratch, your critical thinking can easily atrophy. Companies will have to rethink how they train juniors rather than just slashing headcount."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Exactly! And there's also the question of accountability. When an algorithm makes a biased decision in hiring or lending, everyone shrugs and blames 'the system.' Convenience shouldn't come at the expense of transparency."
+        },
+        {
+          "speaker": "David",
+          "text": "On that, we're completely on the same page. Regulation and human oversight are non-negotiable, especially in high-stakes fields like healthcare or finance. Where we probably differ is that I don't see slowing down adoption as a realistic option—the genie is already out of the bottle."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I'm not arguing we should smash the machines and go back to typewriters. I just think we need to be far more deliberate about where we draw the line. Just because we can automate a task doesn't automatically mean we should."
+        },
+        {
+          "speaker": "David",
+          "text": "Well put. Perhaps the real divide isn't between optimists and pessimists, but between people who treat AI as a shortcut to cut corners and those who use it to elevate the standard of their work."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "That's a framing I can actually get behind—as long as the people holding the purse strings see it the same way!"
+        },
+        {
+          "speaker": "David",
+          "text": "Ha, fair enough—I won't hold my breath on every CEO suddenly discovering nuance overnight, but it's a debate worth keeping alive."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Race to the bottom",
+          "meaning": "Carrera hacia el abismo / competencia bajando calidad o precios al mínimo."
+        },
+        {
+          "term": "Unfounded",
+          "meaning": "Infundado / sin base."
+        },
+        {
+          "term": "Conflate [A with B]",
+          "meaning": "Confundir o mezclar dos conceptos distintos como si fueran lo mismo."
+        },
+        {
+          "term": "Grunt work",
+          "meaning": "Trabajo pesado, repetitivo y mecánico."
+        },
+        {
+          "term": "Churn out",
+          "meaning": "Producir en masa y sin cuidado."
+        },
+        {
+          "term": "Wrestle with [a point]",
+          "meaning": "Darle vueltas a un dilema / costar resolver una cuestión."
+        },
+        {
+          "term": "From scratch",
+          "meaning": "Desde cero."
+        },
+        {
+          "term": "Slash headcount",
+          "meaning": "Recortar plantilla drásticamente."
+        },
+        {
+          "term": "At the expense of",
+          "meaning": "A costa de / en detrimento de."
+        },
+        {
+          "term": "High-stakes",
+          "meaning": "De alto riesgo / donde hay mucho en juego."
+        },
+        {
+          "term": "The genie is out of the bottle",
+          "meaning": "Ya no hay marcha atrás (algo irreversible ha sido liberado)."
+        },
+        {
+          "term": "Cut corners",
+          "meaning": "Tomar atajos / abaratar sacrificando calidad."
+        },
+        {
+          "term": "Hold the purse strings",
+          "meaning": "Controlar el presupuesto / tener la sartén por el mango en lo económico."
+        }
+      ]
+    }
+  ]
+}

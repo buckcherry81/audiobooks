@@ -1,0 +1,136 @@
+{
+  "id": "14-city-vs-countryside",
+  "titulo": "City vs. Countryside",
+  "nivel": "B1+ / B2",
+  "descripcion": "Dos amigos debaten sobre si merece la pena dejar la gran ciudad para mudarse a un pueblo tranquilo, comparando el coste de vida, el estrés diario, el ocio y la sensación de comunidad.",
+  "voces": {
+    "Claire": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    },
+    "Tom": {
+      "lang": "en-US",
+      "pitch": 0.95,
+      "prefer": "male"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "A Change of Pace",
+      "nivel": "B1+ / B2",
+      "escenario": "Sobremesa un domingo por la tarde. Tom está planteándose seriamente mudarse a un pueblo pequeño ahora que teletrabaja, pero Claire no está nada convencida de que sea tan idílico como parece.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Tom",
+          "text": "Honestly, Claire, I'm seriously thinking about moving out of the city when my lease ends in September. I've been looking at houses in a small town about an hour away, and I can't stop thinking about it."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Really? You've always loved living right in the centre! What's suddenly made you change your mind?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I think I've just reached a breaking point with the noise and the cost of everything. I'm paying a fortune for a tiny one-bedroom flat where I can hear traffic at three in the morning. For the exact same money in the countryside, I could rent a proper house with a garden."
+        },
+        {
+          "speaker": "Claire",
+          "text": "I totally get the frustration with rent prices—they're ridiculous right now. And I admit a garden sounds lovely. Still, don't you think you'd get bored after the first couple of months?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I used to worry about that, too, but think about my actual routine. Since I work remotely, I spend most weekdays at my desk anyway. At least out there I could go for a walk in the hills after work instead of fighting through crowded streets."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Fair point, it's great for peace and quiet. On the other hand, living in a small town means you have to drive everywhere. Here, you can walk to the gym, grab dinner at ten different places, or catch a train without even checking the timetable."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That's true, I'd definitely have to rely on a car more, which is a downside. But I feel like the convenience of the city comes at a hidden cost: I'm constantly rushed, and I feel drained by the end of the week without even knowing why."
+        },
+        {
+          "speaker": "Claire",
+          "text": "I know what you mean—city life can definitely feel overwhelming sometimes. Have you thought about the social side, though? Most of your friends are here, and making new friends in a quiet village isn't always easy."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Yeah, that's honestly my biggest hesitation. I wouldn't want to feel isolated, especially during the winter when it gets dark at five. That's why I'm not looking at the middle of nowhere—the town I'm considering has a direct train line back into the city in fifty minutes."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Ah, okay, fifty minutes by train is a completely different story. That way you'd still be able to come in for concerts or meet up with us at weekends without it feeling like a major expedition."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Exactly! And I also like the idea of knowing my neighbours and supporting local shops. In my current building, I've lived next door to the same guy for two years and I still don't know his name."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Ha, that's so true. I suppose it really comes down to what you value most at this stage of your life. Maybe you should rent a place there for a couple of weeks first as a trial run before committing to a full move."
+        },
+        {
+          "speaker": "Tom",
+          "text": "You know what? That's actually a brilliant idea. A two-week test would tell me straight away if I love the quiet or if I'm climbing the walls by day four!"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Let me know if you do—I'll happily come visit for a weekend and see if you manage to convert me!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Reach a breaking point",
+          "meaning": "Llegar al límite / no aguantar más."
+        },
+        {
+          "term": "Pay a fortune",
+          "meaning": "Pagar una fortuna / muchísimo dinero."
+        },
+        {
+          "term": "Peace and quiet",
+          "meaning": "Paz y tranquilidad."
+        },
+        {
+          "term": "Rely on [something]",
+          "meaning": "Depender de algo."
+        },
+        {
+          "term": "Downside",
+          "meaning": "Inconveniente / lado negativo."
+        },
+        {
+          "term": "Feel drained",
+          "meaning": "Sentirse agotado / sin energía."
+        },
+        {
+          "term": "Overwhelming",
+          "meaning": "Abrumador / agobiante."
+        },
+        {
+          "term": "Biggest hesitation",
+          "meaning": "Mayor duda o reparo."
+        },
+        {
+          "term": "In the middle of nowhere",
+          "meaning": "En medio de la nada / lejísimos."
+        },
+        {
+          "term": "Come down to",
+          "meaning": "Reducirse a / depender en última instancia de."
+        },
+        {
+          "term": "Trial run",
+          "meaning": "Prueba piloto / ensayo previo."
+        },
+        {
+          "term": "Climb the walls",
+          "meaning": "Subirse por las paredes (de aburrimiento o desesperación)."
+        }
+      ]
+    }
+  ]
+}
