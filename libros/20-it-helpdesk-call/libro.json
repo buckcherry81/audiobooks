@@ -1,0 +1,152 @@
+{
+  "id": "20-it-helpdesk-call",
+  "titulo": "The IT Helpdesk Call",
+  "nivel": "B1+ / B2",
+  "descripcion": "Un empleado que trabaja en remoto llama al soporte técnico de la empresa porque no logra conectarse a la VPN, tiene problemas de permisos en una carpeta compartida y su almacenamiento en la nube ha dejado de sincronizar.",
+  "voces": {
+    "Support": {
+      "lang": "en-GB",
+      "pitch": 1.0,
+      "prefer": "male"
+    },
+    "User": {
+      "lang": "en-US",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Troubleshooting Remote Access",
+      "nivel": "B1+ / B2",
+      "escenario": "Llamada al servicio interno de soporte IT un martes por la mañana. La usuaria intenta acceder a los archivos de un cliente antes de una reunión y se encuentra bloqueada fuera de la red corporativa.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "Support",
+          "text": "IT Service Desk, Ben speaking. How can I help you this morning?"
+        },
+        {
+          "speaker": "User",
+          "text": "Hi Ben, it's Marta from the finance team. I'm working from home today and I'm completely locked out of the company VPN. Every time I try to connect, it just spins for thirty seconds and then times out."
+        },
+        {
+          "speaker": "Support",
+          "text": "Morning, Marta. Let's get that sorted for you. First, just to rule out the basics, is your normal home internet working fine for regular websites?"
+        },
+        {
+          "speaker": "User",
+          "text": "Yes, my Wi-Fi is totally fine—I can browse the web and my emails are coming through without any trouble. It's only the VPN client that refuses to connect."
+        },
+        {
+          "speaker": "Support",
+          "text": "Okay, good to know. Have you updated your corporate password recently, or did your authenticator app ask you to approve a login?"
+        },
+        {
+          "speaker": "User",
+          "text": "Actually, yes! I had to change my Windows password yesterday afternoon because it was about to expire. Could that be what's causing it?"
+        },
+        {
+          "speaker": "Support",
+          "text": "Almost certainly. The VPN client often caches your old credentials and fails silently instead of asking for the new ones. Let me check your account status on our end... Yes, I can see three failed login attempts, which temporarily locked your remote access token."
+        },
+        {
+          "speaker": "User",
+          "text": "Oh, that makes total sense. Can you unlock it from your side?"
+        },
+        {
+          "speaker": "Support",
+          "text": "Already done—I've just reset your token. Now, could you right-click the VPN icon in the bottom-right corner of your taskbar, select 'Sign Out', and then log back in with your new password?"
+        },
+        {
+          "speaker": "User",
+          "text": "Bear with me a second... Okay, I've signed out and typed in the new password. I just got the two-factor prompt on my phone... Approved! Wait—yes, the green tick is up! I'm connected!"
+        },
+        {
+          "speaker": "Support",
+          "text": "Brilliant! Is there anything else I can check while I've got you on the line?"
+        },
+        {
+          "speaker": "User",
+          "text": "Actually, yes, two quick things if you don't mind. I moved to the Q4 audit project last week, and when I try to open the shared folder on the network drive, it says 'Access Denied'."
+        },
+        {
+          "speaker": "Support",
+          "text": "Let me look up your user groups... Right, I see you're still only listed under the standard finance group. To access the Q4 audit folder, we need quick written approval from your manager. If you forward me an email from them—or have them approve the ticket I'm opening now—I can grant you read-and-write permissions in two minutes."
+        },
+        {
+          "speaker": "User",
+          "text": "Great, I'll message my manager right after we hang up. The last thing is my cloud storage app: it's showing a little red cross on the icon and says 'Sync Paused'."
+        },
+        {
+          "speaker": "Support",
+          "text": "That's also tied to yesterday's password change. Click on the cloud icon, go to Settings, and hit 'Re-authenticate'. Once you enter the new password, it should pick up where it left off and sync all your local files automatically."
+        },
+        {
+          "speaker": "User",
+          "text": "Let me try that now... Yep, it's signing back in and the status just changed to 'Updating files'. What a relief!"
+        },
+        {
+          "speaker": "Support",
+          "text": "Glad we got everything back up and running. I'll email you the ticket reference number for the folder permissions right now. Have a productive day, Marta!"
+        },
+        {
+          "speaker": "User",
+          "text": "Thanks so much for your patience, Ben. Have a great day!"
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Locked out of [a system]",
+          "meaning": "Bloqueado fuera de una cuenta o sistema."
+        },
+        {
+          "term": "Time out",
+          "meaning": "Agotar el tiempo de espera (una conexión)."
+        },
+        {
+          "term": "Rule out the basics",
+          "meaning": "Descartar lo más básico / lo obvio."
+        },
+        {
+          "term": "Cache [credentials]",
+          "meaning": "Guardar en memoria caché (credenciales o datos antiguos)."
+        },
+        {
+          "term": "Taskbar",
+          "meaning": "Barra de tareas (en Windows)."
+        },
+        {
+          "term": "Two-factor prompt",
+          "meaning": "Aviso de verificación en dos pasos (2FA)."
+        },
+        {
+          "term": "Shared folder / Network drive",
+          "meaning": "Carpeta compartida / Unidad de red."
+        },
+        {
+          "term": "Access Denied",
+          "meaning": "Acceso denegado."
+        },
+        {
+          "term": "Read-and-write permissions",
+          "meaning": "Permisos de lectura y escritura."
+        },
+        {
+          "term": "Sync Paused",
+          "meaning": "Sincronización en pausa."
+        },
+        {
+          "term": "Pick up where it left off",
+          "meaning": "Retomar algo justo donde se quedó."
+        },
+        {
+          "term": "Back up and running",
+          "meaning": "De nuevo en marcha y funcionando."
+        }
+      ]
+    }
+  ]
+}

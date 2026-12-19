@@ -1,0 +1,140 @@
+{
+  "id": "21-cybersecurity-incident",
+  "titulo": "The Cybersecurity Incident",
+  "nivel": "B2+ / C1",
+  "descripcion": "Reunión de urgencia entre el responsable de sistemas y la directora de operaciones tras un ataque de phishing que comprometió una cuenta corporativa y provocó una caída parcial de servicios.",
+  "voces": {
+    "SysAdmin": {
+      "lang": "en-GB",
+      "pitch": 0.92,
+      "prefer": "male"
+    },
+    "COO": {
+      "lang": "en-GB",
+      "pitch": 1.05,
+      "prefer": "female"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "titulo": "Containment and Post-Mortem",
+      "nivel": "B2+ / C1",
+      "escenario": "Sala de crisis en la sede central, dos horas después de detectar actividad anómala en los servidores de correo y facturación. El responsable de sistemas presenta el alcance real del incidente y el plan de contención.",
+      "audio": null,
+      "vtt": null,
+      "lineas": [
+        {
+          "speaker": "COO",
+          "text": "Thanks for getting here so quickly, Martin. Give me the unvarnished truth: how bad is the breach, and are our customer databases affected?"
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "Let me start with the most reassuring news, Catherine: based on our forensic logs so far, there is zero evidence of lateral movement into the production customer database. We contained the incident within forty minutes of the initial alert."
+        },
+        {
+          "speaker": "COO",
+          "text": "That's a huge relief. Walk me through what actually happened and why the billing portal went offline for an hour."
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "At around 8:15 this morning, an employee in the accounts department clicked on a highly convincing spear-phishing email disguised as an urgent supplier invoice. They entered their single sign-on credentials on a spoofed login page, and the attacker immediately hijacked the session token."
+        },
+        {
+          "speaker": "COO",
+          "text": "Wait—I thought we rolled out multi-factor authentication across the entire company last year. How did they bypass it?"
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "They used a reverse-proxy phishing kit that intercepts the session cookie in real time right after the user approves the MFA prompt. Once inside, the attacker attempted to set up email forwarding rules and query our internal billing API. That unusual traffic spike tripped our intrusion detection system."
+        },
+        {
+          "speaker": "COO",
+          "text": "So the billing portal didn't actually crash—you took it offline deliberately?"
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "Precisely. As a precautionary measure, we isolated the affected subnet, revoked all active session tokens for the finance group, and temporarily took the billing portal down while we verified that no unauthorised transfers or API keys had been created. It's back online now and operating normally."
+        },
+        {
+          "speaker": "COO",
+          "text": "Good call—better an hour of scheduled downtime than a full-blown data exfiltration. Do we have any legal obligation to notify the data protection regulator under GDPR?"
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "We're still completing a full audit of the compromised mailbox to determine whether any personal data—like client bank details or ID copies—was accessed or downloaded. Our seventy-two-hour reporting window starts from the moment we became aware of the breach, so Legal and I will have a definitive assessment on your desk by five o'clock today."
+        },
+        {
+          "speaker": "COO",
+          "text": "Understood. Beyond putting out today's fire, what structural gaps did this expose, and how do we prevent a repeat?"
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "Two clear takeaways. First, standard push-notification MFA is no longer bulletproof against sophisticated phishing; we should transition high-privilege departments like Finance and IT to hardware security keys, which are phishing-resistant by design. Second, we need stricter conditional access policies so logins from unrecognised IP ranges or non-corporate devices are blocked automatically."
+        },
+        {
+          "speaker": "COO",
+          "text": "Draft a budget proposal for the hardware keys by Monday—I'll fast-track the sign-off with the board. And let's run a company-wide phishing simulation next month without naming and shaming anyone from today's incident."
+        },
+        {
+          "speaker": "SysAdmin",
+          "text": "Completely agree—a blame-free post-mortem is the only way people will report suspicious emails quickly next time. I'll get straight back to the log audit and update you at five."
+        }
+      ],
+      "vocabulario": [
+        {
+          "term": "Unvarnished truth",
+          "meaning": "La verdad sin filtros ni adornos."
+        },
+        {
+          "term": "Lateral movement",
+          "meaning": "Movimiento lateral (propagación de un atacante dentro de una red)."
+        },
+        {
+          "term": "Spear-phishing",
+          "meaning": "Phishing dirigido y personalizado a un empleado o departamento concreto."
+        },
+        {
+          "term": "Spoofed [login page]",
+          "meaning": "Página falsa o suplantada que imita a una legítima."
+        },
+        {
+          "term": "Hijack [a session]",
+          "meaning": "Secuestrar o robar una sesión activa."
+        },
+        {
+          "term": "Trip [an alarm/system]",
+          "meaning": "Activar o hacer saltar (una alerta o sistema de detección)."
+        },
+        {
+          "term": "Full-blown",
+          "meaning": "En toda regla / a gran escala."
+        },
+        {
+          "term": "Data exfiltration",
+          "meaning": "Exfiltración o robo masivo de datos."
+        },
+        {
+          "term": "Put out a fire",
+          "meaning": "Apagar un fuego / resolver una crisis urgente."
+        },
+        {
+          "term": "Bulletproof",
+          "meaning": "A prueba de balas / completamente infalible."
+        },
+        {
+          "term": "Fast-track",
+          "meaning": "Agilizar o tramitar por vía rápida."
+        },
+        {
+          "term": "Name and shame",
+          "meaning": "Señalar públicamente para avergonzar a alguien."
+        },
+        {
+          "term": "Blame-free post-mortem",
+          "meaning": "Análisis posterior a un incidente centrado en soluciones y no en buscar culpables."
+        }
+      ]
+    }
+  ]
+}
